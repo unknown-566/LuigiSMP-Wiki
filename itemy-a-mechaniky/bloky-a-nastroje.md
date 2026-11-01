@@ -70,7 +70,8 @@ Polštáře jako v Minecraftu 26.3, ve všech 16 barvách vlny.
 | polštář + barvivo | polštář v barvě barviva |
 
 * Polož ho na zem a **pravým klikem si na něj sedneš**. Vstaneš Shiftem.
-* Jde položit i na spodní stupeň schodu nebo na spodní půlblok.
+* Lehne si přesně na povrch, na který klikneš: i na koberec, spodní půlblok nebo spodní stupeň schodu. Na trávu ani květiny nejde.
+* Vždycky je zarovnaný s bloky, otočí se jen do 4 směrů podle toho, kam se díváš.
 * Jde přes něj projít, nemá kolizi.
 * Rozbiješ ho jedním úderem a vždycky vypadne celý.
 * Když rozbiješ blok pod ním, polštář spadne jako item.
