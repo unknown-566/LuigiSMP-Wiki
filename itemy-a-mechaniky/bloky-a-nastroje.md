@@ -10,6 +10,7 @@ Položený vypadá jako obyčejný dispenser (v inventáři ho poznáš podle d�
 * Pokládá jen **bloky**. Když v něm žádný není (nebo je před ním překážka), jen cvakne. Neumí bloky, které by přišly o obsah nebo jsou dvoublokové (shulker boxy, bannery, hlavy, postele, dveře, vysoké květiny). Umí i custom bloky ze serveru.
 * Bloky se směrem (kmeny, schody, pozorovatele, písty…) natočí stejně jako autoplacer.
 * Položí jen to, co by na tom místě vydrželo: pochodeň, květinu nebo kaktus do vzduchu nedá a vezme jiný slot. Do vody pokládá schody, ploty, lucerny… zatopené, jako když je položíš rukou.
+* Umí položit i další **autoplacer** a ten pak funguje normálně.
 * **Shift + pravý klik prázdnou rukou** otevře menu, kde vybereš, ze kterého slotu bere (aktuální režim ukáže i lišta nad hotbarem, když autoplacer otevřeš):
 
 | Režim | Co dělá |
