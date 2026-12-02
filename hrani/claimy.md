@@ -14,6 +14,8 @@ Založí nový claim na chunku, kde stojíš. Jestli stojíš hned vedle **svéh
 ```
 To samé, ale rovnou dáš claimu jméno (funguje stejně chytře, vedle vlastního claimu rozšíří místo založení nového).
 
+Když založíš **nový** claim, dostaneš k němu automaticky i **domov se stejným jménem** na místě, kde stojíš (u `/claim` bez jména se jmenuje jako claim, např. `Claim_Jmeno_1`). Počítá se do limitu domovů: když ho máš plný, domov se nepřidá. Domov se stejným jménem, který už máš, se nepřepíše. Rozšíření claimu o chunk domov nepřidává.
+
 ```
 /claim addchunk
 ```

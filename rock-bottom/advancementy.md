@@ -1,6 +1,6 @@
 # Rock Bottom, advancementy
 
-Rock Bottom má vlastní větev v menu advancementů (**Rock Bottom, Těžba hlubin**). Každý se dá splnit **jen jednou**, odměna přijde sama a v chatu se ti objeví, co jsi dostal. Statistiky (vytěžené rudy, zabití, rebirthy) se kontrolují každých 30 sekund, dokud jsi v Rock Bottom, ostatní se udělí hned.
+Rock Bottom má vlastní záložku v menu advancementů (**Rock Bottom, Těžba hlubin**). Každý se dá splnit **jen jednou**, odměna přijde sama a v chatu se ti objeví, co jsi dostal. Statistiky (vytěžené rudy, zabití, rebirthy) se kontrolují každých 30 sekund, dokud jsi v Rock Bottom, ostatní se udělí hned.
 
 **Sada úlomků** = jeden Spouštěč, jeden Účinek a jedna Pečeť dané kvality, přesně tolik, kolik je potřeba na jeden artefakt. Spojíš je v `/artefakty`, viz [Artefakty](artefakty.md). Sady ze 3★ obsahují jen díly, se kterými artefakt funguje hned.
 

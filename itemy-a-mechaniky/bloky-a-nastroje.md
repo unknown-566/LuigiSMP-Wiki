@@ -57,6 +57,19 @@ Truhly s mnohem větší kapacitou. Obsah je rozdělený na **stránky po 45 mí
 
 Historická palná zbraň, nabíjí se ve dvou krocích (nejdřív Prachový pytlík, pak Kulička), pak vystřelíš pravým klikem. Slušné poškození, ale dlouhý cooldown mezi výstřely a omezená výdrž.
 
+**Recepty (crafting table):**
+
+| Item | Recept |
+|---|---|
+| Mušketa | horní řada: dubová prkna, Magic Core, železný ingot; pod prkny klacek |
+| Prachový pytlík | kůže + střelný prach (bez tvaru) |
+| Kulička do muškety | 4 železné nugety (bez tvaru) |
+
+```
+[Dubová prkna] [Magic Core] [Železný ingot]
+[Klacek      ] [          ] [             ]
+```
+
 ## Vrhací cihla
 💡 *Komunitní nápad.*
 
