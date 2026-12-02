@@ -83,4 +83,4 @@ Pod „interakce s bloky" spadá všechno, na co jde kliknout: truhly, tlačítk
 ```
 /claim fly
 ```
-Zapne/vypne létání. Funguje jen uvnitř claimu, kde máš přístup (vlastní nebo trusted). Opustíš-li claim, létání se samo vypne.
+Zapne/vypne létání, **jen pro VIP**. Funguje jen uvnitř claimu, kde máš přístup (vlastní nebo trusted). Opustíš-li claim, létání se samo vypne.

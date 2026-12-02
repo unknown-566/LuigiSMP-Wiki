@@ -10,7 +10,7 @@ Bojový systém navrch nad mečem. **Funguje jen proti mobům**, na těžbu nem�
 * **Sneak + pravý klik** spustí **Ultimát** — silnější, dlouhý cooldown.
 * Máš 2 sloty: jednu Schopnost a jeden Ultimát. Jsou permanentní, rebirth se jich netýká.
 
-Schopnosti i Ultimáty získáš z **[gachy](gacha.md)**.
+Schopnosti i Ultimáty získáš z **[gachy](gacha.md)**. Některé Schopnosti jdou získat i jinak: **Otřes** koupíš u Pašeráka, **Jiskru hlubin** a **Rychlý úskok** dávají [advancementy](advancementy.md) a nové Schopnosti padají i z [bosse](boj-a-eventy.md).
 
 ## Jak číst čísla
 

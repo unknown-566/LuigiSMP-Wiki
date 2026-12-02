@@ -25,7 +25,7 @@ Vyšší stupeň se odemkne až po nižším.
 | **Lovec hlubin** | Zabij 200 mobů | sada úlomků 3★ |
 | **Krvavý důl** | Zabij 1 000 mobů | 300 peněz |
 | **Důlní bestie** | Zabij 5 000 mobů | 800 peněz |
-| **Přesná muška** | Zabij 50 mobů na dálku | Schopnost **Jiskra** |
+| **Přesná muška** | Zabij 50 mobů na dálku | Schopnost **Jiskra hlubin** |
 | **Snajpr z tunelů** | Zabij 250 mobů na dálku | 250 peněz |
 | **Přeživší nájezdu** | Poraz 5 mobů v jedné výpravě bez návratu na povrch | 300 peněz |
 | **Sběratel trofejí** | Získej 20× bonusovou rudu z mobů | 200 peněz |
@@ -38,7 +38,7 @@ Detaily viz [Postup a odměny](postup.md).
 | Advancement | Splníš | Odměna |
 |---|---|---|
 | **Znovuzrozený** | První rebirth | 500 peněz |
-| **Mrštný horník** | Třetí rebirth | Schopnost **Úskok** |
+| **Mrštný horník** | Třetí rebirth | Schopnost **Rychlý úskok** |
 | **Mistr hlubin** | Pátý rebirth | sada úlomků 4★ |
 | **Pán Krystalového jádra** | Desátý rebirth | jen sláva |
 

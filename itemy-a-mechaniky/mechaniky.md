@@ -5,7 +5,7 @@
 ```
 /doublejump
 ```
-Zapne/vypne dvojitý skok, druhý skok tě posune dopředu podle toho, kam se díváš.
+Zapne/vypne dvojitý skok, druhý skok tě posune dopředu podle toho, kam se díváš. Jen pro VIP.
 
 ## Rychlé vozíky
 💡 *Komunitní nápad.*

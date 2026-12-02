@@ -7,7 +7,7 @@ Kolik dostaneš u Výkupčího za **1 kus**. Jak výkup funguje, je na stránce 
 - Denní limit: u každého druhu prodáš denně za **$150** (vždy aspoň 16 kusů, nejvýš 512). Nad limit jen za 10 % ceny.
 - Co tu není, výkupčí nebere.
 
-Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
+Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1458 věcí.
 
 
 ## A
@@ -47,10 +47,13 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Azurová terakota | Cyan Terracotta | $0,83 |
 | Azurová vlna | Cyan Wool | $1,25 |
 | Azurové barvivo | Cyan Dye | $0,25 |
+| Azurové betonové schody | Cyan Concrete Stairs | $0,13 |
 | Azurové sklo | Cyan Stained Glass | $0,13 |
 | Azurový beton | Cyan Concrete | $0,13 |
+| Azurový betonový půlblok | Cyan Concrete Slab | $0,07 |
 | Azurový cement | Cyan Concrete Powder | $0,13 |
 | Azurový koberec | Cyan Carpet | $0,83 |
+| Azurový polštář | Cyan Cushion | $1,75 |
 | Azurový postroj | Cyan Harness | $4,45 |
 | Azurový prapor | Cyan Banner | $7,7 |
 
@@ -75,19 +78,23 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Bambusový blok | Block of Bamboo | $0,9 |
 | Bambusový plot | Bamboo Fence | $0,73 |
 | Bambusový poklop | Bamboo Trapdoor | $1,35 |
-| Bambusový půlblok | Bamboo Slab | $0,23 |
+| Bambusový půlblok | Bamboo Slab | $0,22 |
 | Bambusový vor | Bamboo Raft | $2,25 |
 | Bambusový vor s truhlou | Bamboo Raft with Chest | $5,85 |
+| Bambusový výhonek | Bamboo Shoot | $0,1 |
 | Bílá glazovaná terakota | White Glazed Terracotta | $0,82 |
 | Bílá postel | White Bed | $4,35 |
 | Bílá svíčka | White Candle | $1,67 |
 | Bílá terakota | White Terracotta | $0,82 |
 | Bílá vlna | White Wool | $1 |
 | Bílé barvivo | White Dye | $0,17 |
+| Bílé betonové schody | White Concrete Stairs | $0,12 |
 | Bílé sklo | White Stained Glass | $0,12 |
 | Bílý beton | White Concrete | $0,12 |
+| Bílý betonový půlblok | White Concrete Slab | $0,06 |
 | Bílý cement | White Concrete Powder | $0,12 |
 | Bílý koberec | White Carpet | $0,67 |
+| Bílý polštář | White Cushion | $1,5 |
 | Bílý postroj | White Harness | $4,2 |
 | Bílý prapor | White Banner | $6,2 |
 | Bílý tulipán | White Tulip | $0,2 |
@@ -112,12 +119,12 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Blok mrtvého bublinového korálu | Dead Bubble Coral Fan | $0,1 |
 | Blok mrtvého drsnatého korálu | Dead Horn Coral Block | $0,1 |
 | Blok mrtvého drsnatého korálu | Dead Horn Coral Fan | $0,1 |
-| Blok mrtvého mozkového korálu | Dead Brain Coral Fan | $0,1 |
 | Blok mrtvého mozkového korálu | Dead Brain Coral Block | $0,1 |
-| Blok mrtvého varhanitkového korálu | Dead Tube Coral Fan | $0,1 |
+| Blok mrtvého mozkového korálu | Dead Brain Coral Fan | $0,1 |
 | Blok mrtvého varhanitkového korálu | Dead Tube Coral Block | $0,1 |
-| Blok mrtvého žahavkového korálu | Dead Fire Coral Fan | $0,1 |
+| Blok mrtvého varhanitkového korálu | Dead Tube Coral Fan | $0,1 |
 | Blok mrtvého žahavkového korálu | Dead Fire Coral Block | $0,1 |
+| Blok mrtvého žahavkového korálu | Dead Fire Coral Fan | $0,1 |
 | Blok netheritu | Block of Netherite | $5508 |
 | Blok oloupaného bambusu | Block of Stripped Bamboo | $2 |
 | Blok pryskyřice | Block of Resin | $4,5 |
@@ -136,6 +143,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Brambora | Potato | $0,4 |
 | Branka z bledého dubu | Pale Oak Fence Gate | $1,8 |
 | Branka z tmavého dubu | Dark Oak Fence Gate | $1,8 |
+| Branka z topolu | Poplar Fence Gate | $1,8 |
 | Branka z tropického dřeva | Jungle Fence Gate | $1,8 |
 | Brusný kámen | Grindstone | $1,35 |
 | Březová branka | Birch Fence Gate | $1,8 |
@@ -167,6 +175,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 |---|---|---|
 | Cedule z bledého dubu | Pale Oak Sign | $1,07 |
 | Cedule z tmavého dubu | Dark Oak Sign | $1,07 |
+| Cedule z topolu | Poplar Sign | $1,07 |
 | Cedule z tropického dřeva | Jungle Sign | $1,07 |
 | Cihla | Brick | $0,2 |
 | Cihla z pryskyřice | Resin Brick | $0,5 |
@@ -192,14 +201,17 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Černá terakota | Black Terracotta | $0,86 |
 | Černá vlna | Black Wool | $1,5 |
 | Černé barvivo | Black Dye | $0,5 |
+| Černé betonové schody | Black Concrete Stairs | $0,16 |
 | Černé sklo | Black Stained Glass | $0,16 |
 | Černokámen | Blackstone | $0,1 |
 | Černokamenná zídka | Blackstone Wall | $0,1 |
 | Černokamenné schody | Blackstone Stairs | $0,1 |
 | Černokamenný půlblok | Blackstone Slab | $0,05 |
 | Černý beton | Black Concrete | $0,16 |
+| Černý betonový půlblok | Black Concrete Slab | $0,08 |
 | Černý cement | Black Concrete Powder | $0,16 |
 | Černý koberec | Black Carpet | $1 |
+| Černý polštář | Black Cushion | $2 |
 | Černý postroj | Black Harness | $4,7 |
 | Černý prapor | Black Banner | $9,2 |
 | Červená glazovaná terakota | Red Glazed Terracotta | $0,82 |
@@ -209,10 +221,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Červená terakota | Red Terracotta | $0,82 |
 | Červená vlna | Red Wool | $1,15 |
 | Červené barvivo | Red Dye | $0,15 |
+| Červené betonové schody | Red Concrete Stairs | $0,12 |
+| Červené listí topolu | Red Poplar Leaves | $0,05 |
 | Červené sklo | Red Stained Glass | $0,12 |
 | Červený beton | Red Concrete | $0,12 |
+| Červený betonový půlblok | Red Concrete Slab | $0,06 |
 | Červený cement | Red Concrete Powder | $0,12 |
 | Červený koberec | Red Carpet | $0,77 |
+| Červený polštář | Red Cushion | $1,65 |
 | Červený postroj | Red Harness | $4,35 |
 | Červený prapor | Red Banner | $7,1 |
 | Červený tulipán | Red Tulip | $0,2 |
@@ -221,6 +237,8 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Člun z bledého dubu s truhlou | Pale Oak Boat with Chest | $6,1 |
 | Člun z tmavého dubu | Dark Oak Boat | $2,5 |
 | Člun z tmavého dubu s truhlou | Dark Oak Boat with Chest | $6,1 |
+| Člun z topolu | Poplar Boat | $2,5 |
+| Člun z topolu s truhlou | Poplar Boat with Chest | $6,1 |
 | Člun z tropického dřeva | Jungle Boat | $2,5 |
 | Člun z tropického dřeva s truhlou | Jungle Boat with Chest | $6,1 |
 | Čmuchalí vejce | Sniffer Egg | $30 |
@@ -286,10 +304,12 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Dubový půlblok | Oak Slab | $0,25 |
 | Dveře z bledého dubu | Pale Oak Door | $1 |
 | Dveře z tmavého dubu | Dark Oak Door | $1 |
+| Dveře z topolu | Poplar Door | $1 |
 | Dveře z tropického dřeva | Jungle Door | $1 |
 | Dýně | Pumpkin | $1 |
 | Dýňová semínka | Pumpkin Seeds | $0,25 |
 | Dýňový koláč | Pumpkin Pie | $1,63 |
+| Dýňový stonek | Pumpkin Stem | $2 |
 | Džbánovka | Pitcher Plant | $0,5 |
 
 ## E
@@ -314,11 +334,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Fialová terakota | Purple Terracotta | $0,82 |
 | Fialová vlna | Purple Wool | $1,18 |
 | Fialové barvivo | Purple Dye | $0,18 |
+| Fialové betonové schody | Purple Concrete Stairs | $0,12 |
 | Fialové sklo | Purple Stained Glass | $0,12 |
 | Fialový beton | Purple Concrete | $0,12 |
+| Fialový betonový půlblok | Purple Concrete Slab | $0,06 |
 | Fialový cement | Purple Concrete Powder | $0,12 |
 | Fialový koberec | Purple Carpet | $0,78 |
-| Fialový postroj | Purple Harness | $4,38 |
+| Fialový polštář | Purple Cushion | $1,68 |
+| Fialový postroj | Purple Harness | $4,37 |
 | Fialový prapor | Purple Banner | $7,25 |
 | Fičákova hůl | Breeze Rod | $4 |
 
@@ -327,27 +350,28 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Věc | Anglicky | Cena za kus |
 |---|---|---|
 | Ghastova slza | Ghast Tear | $8 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
-| Gramofonová deska | Music Disc | $15 |
+| Gramofonová deska (Aaron Cherof – Precipice) | Music Disc (Aaron Cherof - Precipice) | $15 |
+| Gramofonová deska (Aaron Cherof - Relic) | Music Disc (Aaron Cherof - Relic) | $15 |
+| Gramofonová deska (Amos Roddy – Tears) | Music Disc (Amos Roddy - Tears) | $15 |
+| Gramofonová deska (C418 - 11) | Music Disc (C418 - 11) | $15 |
+| Gramofonová deska (C418 - 13) | Music Disc (C418 - 13) | $15 |
+| Gramofonová deska (C418 - blocks) | Music Disc (C418 - blocks) | $15 |
+| Gramofonová deska (C418 - cat) | Music Disc (C418 - cat) | $15 |
+| Gramofonová deska (C418 - far) | Music Disc (C418 - far) | $15 |
+| Gramofonová deska (C418 - chirp) | Music Disc (C418 - chirp) | $15 |
+| Gramofonová deska (C418 - mall) | Music Disc (C418 - mall) | $15 |
+| Gramofonová deska (C418 - mellohi) | Music Disc (C418 - mellohi) | $15 |
+| Gramofonová deska (C418 - stal) | Music Disc (C418 - stal) | $15 |
+| Gramofonová deska (C418 - strad) | Music Disc (C418 - strad) | $15 |
+| Gramofonová deska (C418 - wait) | Music Disc (C418 - wait) | $15 |
+| Gramofonová deska (C418 - ward) | Music Disc (C418 - ward) | $15 |
+| Gramofonová deska (fingerspit – Bounce) | Music Disc (fingerspit - Bounce) | $15 |
+| Gramofonová deska (Hyper Potions – Lava Chicken) | Music Disc (Hyper Potions - Lava Chicken) | $15 |
+| Gramofonová deska (Lena Raine – Creator (hrací strojek)) | Music Disc (Lena Raine - Creator (Music Box)) | $15 |
+| Gramofonová deska (Lena Raine – Creator) | Music Disc (Lena Raine - Creator) | $15 |
+| Gramofonová deska (Lena Raine – otherside) | Music Disc (Lena Raine - otherside) | $15 |
+| Gramofonová deska (Lena Raine – Pigstep) | Music Disc (Lena Raine - Pigstep) | $15 |
+| Gramofonová deska (Samuel Åberg - 5) | Music Disc (Samuel Åberg - 5) | $15 |
 
 ## H
 
@@ -375,11 +399,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Hnědá terakota | Brown Terracotta | $0,85 |
 | Hnědá vlna | Brown Wool | $1,4 |
 | Hnědé barvivo | Brown Dye | $0,4 |
+| Hnědé betonové schody | Brown Concrete Stairs | $0,15 |
 | Hnědé sklo | Brown Stained Glass | $0,15 |
 | Hnědé vajíčko | Brown Egg | $0,3 |
 | Hnědý beton | Brown Concrete | $0,15 |
+| Hnědý betonový půlblok | Brown Concrete Slab | $0,08 |
 | Hnědý cement | Brown Concrete Powder | $0,15 |
 | Hnědý koberec | Brown Carpet | $0,93 |
+| Hnědý polštář | Brown Cushion | $1,9 |
 | Hnědý postroj | Brown Harness | $4,6 |
 | Hnědý prapor | Brown Banner | $8,6 |
 | Hodiny | Clock | $13 |
@@ -413,7 +440,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 |---|---|---|
 | Jablko | Apple | $1 |
 | Jedovatá brambora | Poisonous Potato | $0,1 |
-| Jmenovka | Name Tag | $5 |
+| Jmenovka | Name Tag | $0,57 |
 
 ## K
 
@@ -472,6 +499,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Keř růží | Rose Bush | $0,3 |
 | Keř se světluškami | Firefly Bush | $0,5 |
 | Klíč klání | Trial Key | $3 |
+| Kmen topolu | Poplar Log | $2 |
 | Kmen z bledého dubu | Pale Oak Log | $2 |
 | Kmen z tmavého dubu | Dark Oak Log | $2 |
 | Kmen z tropického stromu | Jungle Log | $2 |
@@ -509,25 +537,25 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Kouřové sklo | Tinted Glass | $2,05 |
 | Kousek melounu | Melon Slice | $0,15 |
 | Kovadlina | Anvil | $155 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $25 |
-| Kovářská předloha | Smithing Template | $200 |
+| Kovářská předloha (Netheritové vylepšení) | Smithing Template (Netherite Upgrade) | $200 |
+| Kovářská předloha (Ornament divočiny) | Smithing Template (Wild Armor Trim) | $25 |
+| Kovářská předloha (Ornament duny) | Smithing Template (Dune Armor Trim) | $25 |
+| Kovářská předloha (Ornament hostitele) | Smithing Template (Host Armor Trim) | $25 |
+| Kovářská předloha (Ornament nýtování) | Smithing Template (Bolt Armor Trim) | $25 |
+| Kovářská předloha (Ornament oka) | Smithing Template (Eye Armor Trim) | $25 |
+| Kovářská předloha (Ornament pěstitele) | Smithing Template (Raiser Armor Trim) | $25 |
+| Kovářská předloha (Ornament pobřeží) | Smithing Template (Coast Armor Trim) | $25 |
+| Kovářská předloha (Ornament protivy) | Smithing Template (Vex Armor Trim) | $25 |
+| Kovářská předloha (Ornament průvodce) | Smithing Template (Wayfinder Armor Trim) | $25 |
+| Kovářská předloha (Ornament přílivu) | Smithing Template (Tide Armor Trim) | $25 |
+| Kovářská předloha (Ornament rypáku) | Smithing Template (Snout Armor Trim) | $25 |
+| Kovářská předloha (Ornament stráže) | Smithing Template (Sentry Armor Trim) | $25 |
+| Kovářská předloha (Ornament ticha) | Smithing Template (Silence Armor Trim) | $25 |
+| Kovářská předloha (Ornament utvářeče) | Smithing Template (Shaper Armor Trim) | $25 |
+| Kovářská předloha (Ornament varty) | Smithing Template (Ward Armor Trim) | $25 |
+| Kovářská předloha (Ornament věže) | Smithing Template (Spire Armor Trim) | $25 |
+| Kovářská předloha (Ornament víru) | Smithing Template (Flow Armor Trim) | $25 |
+| Kovářská předloha (Ornament žebra) | Smithing Template (Rib Armor Trim) | $25 |
 | Kovářský stůl | Smithing Table | $11,8 |
 | Kozí roh | Goat Horn | $5 |
 | Kožená čapka | Leather Cap | $5 |
@@ -580,7 +608,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Listí azalky | Azalea Leaves | $0,05 |
 | Listí bledého dubu | Pale Oak Leaves | $0,05 |
 | Listí tmavého dubu | Dark Oak Leaves | $0,05 |
-| Louč | Torch | $0,43 |
+| Louč | Torch | $0,42 |
 | Louč duší | Soul Torch | $0,48 |
 | Ložisko lazuritu | Lapis Lazuli Ore | $6 |
 | Ložisko netherového křemene | Nether Quartz Ore | $1,5 |
@@ -648,19 +676,22 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Meloun | Melon | $1,35 |
 | Miska | Bowl | $0,34 |
 | Mléko | Milk Bucket | $15 |
-| Modrá glazovaná terakota | Blue Glazed Terracotta | $0,83 |
+| Modrá glazovaná terakota | Blue Glazed Terracotta | $0,82 |
 | Modrá orchidej | Blue Orchid | $0,2 |
 | Modrá postel | Blue Bed | $4,55 |
 | Modrá svíčka | Blue Candle | $1,7 |
-| Modrá terakota | Blue Terracotta | $0,83 |
+| Modrá terakota | Blue Terracotta | $0,82 |
 | Modrá vlna | Blue Wool | $1,2 |
 | Modré barvivo | Blue Dye | $0,2 |
-| Modré sklo | Blue Stained Glass | $0,13 |
+| Modré betonové schody | Blue Concrete Stairs | $0,12 |
+| Modré sklo | Blue Stained Glass | $0,12 |
 | Modré vajíčko | Blue Egg | $0,3 |
-| Modrý beton | Blue Concrete | $0,13 |
-| Modrý cement | Blue Concrete Powder | $0,13 |
+| Modrý beton | Blue Concrete | $0,12 |
+| Modrý betonový půlblok | Blue Concrete Slab | $0,06 |
+| Modrý cement | Blue Concrete Powder | $0,12 |
 | Modrý koberec | Blue Carpet | $0,8 |
 | Modrý led | Blue Ice | $24,3 |
+| Modrý polštář | Blue Cushion | $1,7 |
 | Modrý postroj | Blue Harness | $4,4 |
 | Modrý prapor | Blue Banner | $7,4 |
 | Mokrá mořská houba | Wet Sponge | $20 |
@@ -674,6 +705,11 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Mrtvý drsnatý korál | Dead Horn Coral | $0,1 |
 | Mrtvý mozkový korál | Dead Brain Coral | $0,1 |
 | Mrtvý varhanitkový korál | Dead Tube Coral | $0,1 |
+| Mrtvý vějíř bublinového korálu na zdi | Dead Bubble Coral Wall Fan | $0,1 |
+| Mrtvý vějíř drsnatého korálu na zdi | Dead Horn Coral Wall Fan | $0,1 |
+| Mrtvý vějíř mozkového korálu na zdi | Dead Brain Coral Wall Fan | $0,1 |
+| Mrtvý vějíř varhanitkového korálu na zdi | Dead Tube Coral Wall Fan | $0,1 |
+| Mrtvý vějíř žahavkového korálu na zdi | Dead Fire Coral Wall Fan | $0,1 |
 | Mrtvý žahavkový korál | Dead Fire Coral | $0,1 |
 | Muchomůrka | Red Mushroom | $0,5 |
 | Muchomůrkový blok | Red Mushroom Block | $0,2 |
@@ -690,9 +726,10 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Nášlapná deska z kořenovníkového dřeva | Mangrove Pressure Plate | $1 |
 | Nášlapná deska z leštěného černokamene | Polished Blackstone Pressure Plate | $0,2 |
 | Nášlapná deska z tmavého dubu | Dark Oak Pressure Plate | $1 |
+| Nášlapná deska z topolu | Poplar Pressure Plate | $1 |
 | Nášlapná deska z tropického dřeva | Jungle Pressure Plate | $1 |
 | Navigační kámen | Lodestone | $5,8 |
-| Navoskovaná měděná lampa | Waxed Copper Bulb | $12,13 |
+| Navoskovaná měděná lampa | Waxed Copper Bulb | $12,12 |
 | Navoskovaná měděná lampa s lehkou měděnkou | Waxed Exposed Copper Bulb | $14,75 |
 | Navoskovaná měděná lampa s měděnkou | Waxed Oxidized Copper Bulb | $14,75 |
 | Navoskovaná měděná lampa se střední měděnkou | Waxed Weathered Copper Bulb | $15,75 |
@@ -704,7 +741,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Navoskovaná měděná truhla s lehkou měděnkou | Waxed Exposed Copper Chest | $19,6 |
 | Navoskovaná měděná truhla s měděnkou | Waxed Oxidized Copper Chest | $19,6 |
 | Navoskovaná měděná truhla se střední měděnkou | Waxed Weathered Copper Chest | $20,6 |
-| Navoskovaná opracovaná měď | Waxed Chiseled Copper | $3,63 |
+| Navoskovaná opracovaná měď | Waxed Chiseled Copper | $3,62 |
 | Navoskovaná opracovaná měď s lehkou měděnkou | Waxed Exposed Chiseled Copper | $4,5 |
 | Navoskovaná opracovaná měď s měděnkou | Waxed Oxidized Chiseled Copper | $4,5 |
 | Navoskovaná opracovaná měď se střední měděnkou | Waxed Weathered Chiseled Copper | $5,5 |
@@ -712,7 +749,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Navoskovaná soška měděného golema s lehkou měděnkou | Waxed Exposed Copper Golem Statue | $10 |
 | Navoskovaná soška měděného golema s měděnkou | Waxed Oxidized Copper Golem Statue | $10 |
 | Navoskovaná soška měděného golema se střední měděnkou | Waxed Weathered Copper Golem Statue | $11 |
-| Navoskovaná tepaná měď | Waxed Cut Copper | $3,63 |
+| Navoskovaná tepaná měď | Waxed Cut Copper | $3,62 |
 | Navoskovaná tepaná měď pokrytá měděnkou | Waxed Oxidized Cut Copper | $4,5 |
 | Navoskovaná tepaná měď pokrytá střední měděnkou | Waxed Weathered Cut Copper | $5,5 |
 | Navoskovaná tepaná měď s lehkou měděnkou | Waxed Exposed Cut Copper | $4,5 |
@@ -725,7 +762,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Navoskované měděné mříže s měděnkou | Waxed Oxidized Copper Bars | $0,75 |
 | Navoskované měděné mříže se střední měděnkou | Waxed Weathered Copper Bars | $1,75 |
 | Navoskované schody pokryté měděnkou | Waxed Oxidized Cut Copper Stairs | $4,5 |
-| Navoskované schody z tepané mědi | Waxed Cut Copper Stairs | $3,63 |
+| Navoskované schody z tepané mědi | Waxed Cut Copper Stairs | $3,62 |
 | Navoskované tepané schody pokryté střední měděnkou | Waxed Weathered Cut Copper Stairs | $5,5 |
 | Navoskované tepané schody s lehkou měděnkou | Waxed Exposed Cut Copper Stairs | $4,5 |
 | Navoskovaný blok mědi | Waxed Block of Copper | $14,5 |
@@ -737,7 +774,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Navoskovaný měděný poklop s lehkou měděnkou | Waxed Exposed Copper Trapdoor | $8 |
 | Navoskovaný měděný poklop s měděnkou | Waxed Oxidized Copper Trapdoor | $8 |
 | Navoskovaný měděný poklop se střední měděnkou | Waxed Weathered Copper Trapdoor | $9 |
-| Navoskovaný měděný rošt | Waxed Copper Grate | $3,63 |
+| Navoskovaný měděný rošt | Waxed Copper Grate | $3,62 |
 | Navoskovaný měděný rošt s lehkou měděnkou | Waxed Exposed Copper Grate | $4,5 |
 | Navoskovaný měděný rošt s měděnkou | Waxed Oxidized Copper Grate | $4,5 |
 | Navoskovaný měděný rošt se střední měděnkou | Waxed Weathered Copper Grate | $5,5 |
@@ -798,11 +835,13 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Oloupané dubové dřevo | Stripped Oak Wood | $2 |
 | Oloupané kořenovníkové dřevo | Stripped Mangrove Wood | $2 |
 | Oloupané smrkové dřevo | Stripped Spruce Wood | $2 |
+| Oloupané topolové dřevo | Stripped Poplar Wood | $2 |
 | Oloupané tropické dřevo | Stripped Jungle Wood | $2 |
 | Oloupané třešňové dřevo | Stripped Cherry Wood | $2 |
 | Oloupaný akáciový kmen | Stripped Acacia Log | $2 |
 | Oloupaný březový kmen | Stripped Birch Log | $2 |
 | Oloupaný dubový kmen | Stripped Oak Log | $2 |
+| Oloupaný kmen topolu | Stripped Poplar Log | $2 |
 | Oloupaný kmen z bledého dubu | Stripped Pale Oak Log | $2 |
 | Oloupaný kmen z tmavého dubu | Stripped Dark Oak Log | $2 |
 | Oloupaný kmen z tropického stromu | Stripped Jungle Log | $2 |
@@ -837,10 +876,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Oranžová terakota | Orange Terracotta | $0,82 |
 | Oranžová vlna | Orange Wool | $1,15 |
 | Oranžové barvivo | Orange Dye | $0,15 |
+| Oranžové betonové schody | Orange Concrete Stairs | $0,12 |
+| Oranžové listí topolu | Orange Poplar Leaves | $0,05 |
 | Oranžové sklo | Orange Stained Glass | $0,12 |
-| Oranžový beton | Orange Concrete | $0,13 |
+| Oranžový beton | Orange Concrete | $0,12 |
+| Oranžový betonový půlblok | Orange Concrete Slab | $0,06 |
 | Oranžový cement | Orange Concrete Powder | $0,12 |
 | Oranžový koberec | Orange Carpet | $0,77 |
+| Oranžový polštář | Orange Cushion | $1,65 |
 | Oranžový postroj | Orange Harness | $4,35 |
 | Oranžový prapor | Orange Banner | $7,1 |
 | Oranžový tulipán | Orange Tulip | $0,2 |
@@ -883,16 +926,19 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Plot z bledého dubu | Pale Oak Fence | $0,8 |
 | Plot z netherových cihel | Nether Brick Fence | $0,15 |
 | Plot z tmavého dubu | Dark Oak Fence | $0,8 |
+| Plot z topolu | Poplar Fence | $0,8 |
 | Plot z tropického dřeva | Jungle Fence | $0,8 |
 | Podavač | Dropper | $1,7 |
 | Podhoubí | Mycelium | $0,2 |
 | Podzol | Podzol | $0,1 |
 | Poklop z bledého dubu | Pale Oak Trapdoor | $1,5 |
 | Poklop z tmavého dubu | Dark Oak Trapdoor | $1,5 |
+| Poklop z topolu | Poplar Trapdoor | $1,5 |
 | Poklop z tropického dřeva | Jungle Trapdoor | $1,5 |
 | Polévka z červené řepy | Beetroot Soup | $2,74 |
 | Polička z bledého dubu | Pale Oak Shelf | $2 |
 | Polička z tmavého dubu | Dark Oak Shelf | $2 |
+| Polička z topolového dřeva | Poplar Shelf | $2 |
 | Polička z tropického dřeva | Jungle Shelf | $2 |
 | Popraskaná břidlicová dlažba | Cracked Deepslate Tiles | $0,1 |
 | Popraskané břidlicové cihly | Cracked Deepslate Bricks | $0,1 |
@@ -916,6 +962,8 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Prkna z tropického dřeva | Jungle Planks | $0,5 |
 | Propečený steak | Steak | $1 |
 | Prorostlá hlína | Rooted Dirt | $0,1 |
+| Připojený dýňový stonek | Attached Pumpkin Stem | $2 |
+| Připojený melounový stonek | Attached Melon Stem | $2 |
 | Přízračná branka | Warped Fence Gate | $1,8 |
 | Přízračná cedule | Warped Sign | $1,07 |
 | Přízračná houba | Warped Fungus | $0,3 |
@@ -940,15 +988,21 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Půda duší | Soul Soil | $0,2 |
 | Půlblok řezaného pískovce | Cut Sandstone Slab | $0,2 |
 | Půlblok řezaného rudého pískovce | Cut Red Sandstone Slab | $0,2 |
-| Půlblok z bambusové mozaiky | Bamboo Mosaic Slab | $0,23 |
+| Půlblok z azurové vlny | Cyan Wool Slab | $0,62 |
+| Půlblok z bambusové mozaiky | Bamboo Mosaic Slab | $0,22 |
+| Půlblok z bílé vlny | White Wool Slab | $0,5 |
 | Půlblok z bledého dubu | Pale Oak Slab | $0,25 |
 | Půlblok z břidlicové dlažby | Deepslate Tile Slab | $0,05 |
 | Půlblok z břidlicového kameniva | Cobbled Deepslate Slab | $0,05 |
 | Půlblok z břidlicových cihel | Deepslate Brick Slab | $0,05 |
 | Půlblok z cihel z leštěného černokamene | Polished Blackstone Brick Slab | $0,05 |
+| Půlblok z černé vlny | Black Wool Slab | $0,75 |
+| Půlblok z červené vlny | Red Wool Slab | $0,57 |
 | Půlblok z enderitových cihel | End Stone Brick Slab | $0,15 |
+| Půlblok z fialové vlny | Purple Wool Slab | $0,59 |
 | Půlblok z hladkého kamene | Smooth Stone Slab | $0,05 |
 | Půlblok z hladkého křemene | Smooth Quartz Slab | $3 |
+| Půlblok z hnědé vlny | Brown Wool Slab | $0,7 |
 | Půlblok z kamení | Cobblestone Slab | $0,05 |
 | Půlblok z kamenných cihel | Stone Brick Slab | $0,05 |
 | Půlblok z leštěné břidlice | Polished Deepslate Slab | $0,05 |
@@ -957,30 +1011,44 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Půlblok z leštěného černokamene | Polished Blackstone Slab | $0,05 |
 | Půlblok z leštěného dioritu | Polished Diorite Slab | $0,05 |
 | Půlblok z leštěného tufu | Polished Tuff Slab | $0,05 |
+| Půlblok z modré vlny | Blue Wool Slab | $0,6 |
 | Půlblok z netherových cihel | Nether Brick Slab | $0,1 |
+| Půlblok z oranžové vlny | Orange Wool Slab | $0,57 |
 | Půlblok z prismarínových cihel | Prismarine Brick Slab | $4,5 |
 | Půlblok z pryskyřice | Resin Brick Slab | $1 |
+| Půlblok z purpurové vlny | Magenta Wool Slab | $0,57 |
 | Půlblok z rudého pískovce | Red Sandstone Slab | $0,2 |
 | Půlblok z rudých netherových cihel | Red Nether Brick Slab | $0,55 |
+| Půlblok z růžové vlny | Pink Wool Slab | $0,57 |
 | Půlblok z tepané mědi | Cut Copper Slab | $1,69 |
 | Půlblok z tmavého dubu | Dark Oak Slab | $0,25 |
 | Půlblok z tmavého prismarínu | Dark Prismarine Slab | $4,25 |
+| Půlblok z topolu | Poplar Slab | $0,25 |
 | Půlblok z tropického dřeva | Jungle Slab | $0,25 |
 | Půlblok z tufových cihel | Tuff Brick Slab | $0,05 |
 | Půlblok z vyhlazeného pískovce | Smooth Sandstone Slab | $0,2 |
 | Půlblok z vyhlazeného rudého pískovce | Smooth Red Sandstone Slab | $0,2 |
+| Půlblok ze světle modré vlny | Light Blue Wool Slab | $0,59 |
+| Půlblok ze světle šedé vlny | Light Gray Wool Slab | $0,59 |
+| Půlblok ze světle zelené vlny | Lime Wool Slab | $0,62 |
+| Půlblok ze šedé vlny | Gray Wool Slab | $0,6 |
+| Půlblok ze zelené vlny | Green Wool Slab | $0,65 |
+| Půlblok ze žluté vlny | Yellow Wool Slab | $0,57 |
 | Purpurová glazovaná terakota | Magenta Glazed Terracotta | $0,82 |
 | Purpurová postel | Magenta Bed | $4,5 |
 | Purpurová svíčka | Magenta Candle | $1,65 |
 | Purpurová terakota | Magenta Terracotta | $0,82 |
 | Purpurová vlna | Magenta Wool | $1,15 |
 | Purpurové barvivo | Magenta Dye | $0,15 |
+| Purpurové betonové schody | Magenta Concrete Stairs | $0,12 |
 | Purpurové schody | Purpur Stairs | $0,3 |
 | Purpurové sklo | Magenta Stained Glass | $0,12 |
 | Purpurový beton | Magenta Concrete | $0,12 |
+| Purpurový betonový půlblok | Magenta Concrete Slab | $0,06 |
 | Purpurový cement | Magenta Concrete Powder | $0,12 |
 | Purpurový koberec | Magenta Carpet | $0,77 |
 | Purpurový pilíř | Purpur Pillar | $0,3 |
+| Purpurový polštář | Magenta Cushion | $1,65 |
 | Purpurový postroj | Magenta Harness | $4,35 |
 | Purpurový prapor | Magenta Banner | $7,1 |
 | Purpurový půlblok | Purpur Slab | $0,15 |
@@ -1009,11 +1077,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Růžová terakota | Pink Terracotta | $0,82 |
 | Růžová vlna | Pink Wool | $1,15 |
 | Růžové barvivo | Pink Dye | $0,15 |
+| Růžové betonové schody | Pink Concrete Stairs | $0,12 |
 | Růžové kvítí | Pink Petals | $0,2 |
 | Růžové sklo | Pink Stained Glass | $0,12 |
 | Růžový beton | Pink Concrete | $0,12 |
+| Růžový betonový půlblok | Pink Concrete Slab | $0,06 |
 | Růžový cement | Pink Concrete Powder | $0,12 |
 | Růžový koberec | Pink Carpet | $0,77 |
+| Růžový polštář | Pink Cushion | $1,65 |
 | Růžový postroj | Pink Harness | $4,35 |
 | Růžový prapor | Pink Banner | $7,1 |
 | Růžový tulipán | Pink Tulip | $0,2 |
@@ -1032,13 +1103,23 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Věc | Anglicky | Cena za kus |
 |---|---|---|
 | Sazenice akácie | Acacia Sapling | $0,1 |
+| Sazenice akácie v květináči | Potted Acacia Sapling | $0,1 |
 | Sazenice bledého dubu | Pale Oak Sapling | $0,1 |
+| Sazenice bledého dubu v květináči | Potted Pale Oak Sapling | $0,1 |
 | Sazenice břízy | Birch Sapling | $0,1 |
+| Sazenice břízy v květináči | Potted Birch Sapling | $0,1 |
 | Sazenice dubu | Oak Sapling | $0,1 |
+| Sazenice dubu v květináči | Potted Oak Sapling | $0,1 |
 | Sazenice smrku | Spruce Sapling | $0,1 |
+| Sazenice smrku v květináči | Potted Spruce Sapling | $0,1 |
 | Sazenice tmavého dubu | Dark Oak Sapling | $0,1 |
+| Sazenice tmavého dubu v květináči | Potted Dark Oak Sapling | $0,1 |
+| Sazenice topolu v květináči | Potted Poplar Sapling | $0,1 |
 | Sazenice tropického stromu | Jungle Sapling | $0,1 |
+| Sazenice tropického stromu v květináči | Potted Jungle Sapling | $0,1 |
 | Sazenice třešně | Cherry Sapling | $0,1 |
+| Sazenice třešně v květináči | Potted Cherry Sapling | $0,1 |
+| Sazenička topolu | Poplar Sapling | $0,1 |
 | Sculk | Sculk | $0,5 |
 | Sculková žíla | Sculk Vein | $0,2 |
 | Sculkové čidlo | Sculk Sensor | $5 |
@@ -1049,19 +1130,25 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Semínka melounu | Melon Seeds | $0,15 |
 | Semínka plamněnky | Torchflower Seeds | $2 |
 | Semínka pšenice | Wheat Seeds | $0,05 |
-| Senzor denního světla | Daylight Detector | $5,48 |
+| Senzor denního světla | Daylight Detector | $5,47 |
 | Senzorová kolej | Detector Rail | $5,2 |
 | Shnilé maso | Rotten Flesh | $0,1 |
 | Shulkerova schránka | Shulker Box | $33,6 |
 | Shulkerův krunýř | Shulker Shell | $15 |
+| Schody z azurové vlny | Cyan Wool Stairs | $1,75 |
 | Schody z bambusové mozaiky | Bamboo Mosaic Stairs | $0,68 |
+| Schody z bílé vlny | White Wool Stairs | $1,5 |
 | Schody z bledého dubu | Pale Oak Stairs | $0,75 |
 | Schody z břidlicové dlažby | Deepslate Tile Stairs | $0,1 |
 | Schody z břidlicového kameniva | Cobbled Deepslate Stairs | $0,1 |
 | Schody z břidlicových cihel | Deepslate Brick Stairs | $0,1 |
 | Schody z cihel z leštěného černokamene | Polished Blackstone Brick Stairs | $0,1 |
+| Schody z černé vlny | Black Wool Stairs | $2 |
+| Schody z červené vlny | Red Wool Stairs | $1,65 |
 | Schody z enderitových cihel | End Stone Brick Stairs | $0,3 |
+| Schody z fialové vlny | Purple Wool Stairs | $1,68 |
 | Schody z hladkého křemene | Smooth Quartz Stairs | $6 |
+| Schody z hnědé vlny | Brown Wool Stairs | $1,9 |
 | Schody z kamení | Cobblestone Stairs | $0,1 |
 | Schody z kamenných cihel | Stone Brick Stairs | $0,1 |
 | Schody z leštěné břidlice | Polished Deepslate Stairs | $0,1 |
@@ -1070,21 +1157,33 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Schody z leštěného černokamene | Polished Blackstone Stairs | $0,1 |
 | Schody z leštěného dioritu | Polished Diorite Stairs | $0,1 |
 | Schody z leštěného tufu | Polished Tuff Stairs | $0,1 |
+| Schody z modré vlny | Blue Wool Stairs | $1,7 |
 | Schody z netherových cihel | Nether Brick Stairs | $0,2 |
+| Schody z oranžové vlny | Orange Wool Stairs | $1,65 |
 | Schody z prismarínových cihel | Prismarine Brick Stairs | $9 |
 | Schody z pryskyřice | Resin Brick Stairs | $2 |
+| Schody z purpurové vlny | Magenta Wool Stairs | $1,65 |
 | Schody z rudého pískovce | Red Sandstone Stairs | $0,4 |
 | Schody z rudých netherových cihel | Red Nether Brick Stairs | $1,1 |
+| Schody z růžové vlny | Pink Wool Stairs | $1,65 |
 | Schody z tepané mědi | Cut Copper Stairs | $3,38 |
 | Schody z tmavého dubu | Dark Oak Stairs | $0,75 |
 | Schody z tmavého prismarínu | Dark Prismarine Stairs | $8,5 |
+| Schody z topolu | Poplar Stairs | $0,75 |
 | Schody z tropického dřeva | Jungle Stairs | $0,75 |
 | Schody z tufových cihel | Tuff Brick Stairs | $0,1 |
 | Schody z vyhlazeného pískovce | Smooth Sandstone Stairs | $0,4 |
 | Schody z vyhlazeného rudého pískovce | Smooth Red Sandstone Stairs | $0,4 |
+| Schody ze světle modré vlny | Light Blue Wool Stairs | $1,68 |
+| Schody ze světle šedé vlny | Light Gray Wool Stairs | $1,68 |
+| Schody ze světle zelené vlny | Lime Wool Stairs | $1,73 |
+| Schody ze šedé vlny | Gray Wool Stairs | $1,7 |
+| Schody ze zelené vlny | Green Wool Stairs | $1,8 |
+| Schody ze žluté vlny | Yellow Wool Stairs | $1,65 |
 | Sklo | Glass | $0,1 |
 | Skřípotovo srdce | Creaking Heart | $8 |
 | Sladké bobule | Sweet Berries | $0,2 |
+| Slamník | Straw Bed | $3,38 |
 | Sliz | Slimeball | $1,5 |
 | Slunečnice | Sunflower | $0,3 |
 | Smaragd | Emerald | $15 |
@@ -1116,6 +1215,8 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Spadané listí | Leaf Litter | $0,02 |
 | Srdce moře | Heart of the Sea | $50 |
 | Stojan na zbroj | Armor Stand | $1,25 |
+| Stonek melounu | Melon Stem | $2 |
+| Stonek velké krápenky | Big Dripleaf Stem | $2 |
 | Střední trs ametystů | Medium Amethyst Bud | $0,4 |
 | Střelný prach | Gunpowder | $1 |
 | Střep s baňkou | Brewer Pottery Sherd | $5 |
@@ -1154,10 +1255,13 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Světle modrá terakota | Light Blue Terracotta | $0,82 |
 | Světle modrá vlna | Light Blue Wool | $1,18 |
 | Světle modré barvivo | Light Blue Dye | $0,18 |
+| Světle modré betonové schody | Light Blue Concrete Stairs | $0,12 |
 | Světle modré sklo | Light Blue Stained Glass | $0,12 |
-| Světle modrý beton | Light Blue Concrete | $0,13 |
+| Světle modrý beton | Light Blue Concrete | $0,12 |
+| Světle modrý betonový půlblok | Light Blue Concrete Slab | $0,06 |
 | Světle modrý cement | Light Blue Concrete Powder | $0,12 |
 | Světle modrý koberec | Light Blue Carpet | $0,79 |
+| Světle modrý polštář | Light Blue Cushion | $1,68 |
 | Světle modrý postroj | Light Blue Harness | $4,38 |
 | Světle modrý prapor | Light Blue Banner | $7,3 |
 | Světle šedá glazovaná terakota | Light Gray Glazed Terracotta | $0,82 |
@@ -1166,10 +1270,13 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Světle šedá terakota | Light Gray Terracotta | $0,82 |
 | Světle šedá vlna | Light Gray Wool | $1,18 |
 | Světle šedé barvivo | Light Gray Dye | $0,18 |
+| Světle šedé betonové schody | Light Gray Concrete Stairs | $0,12 |
 | Světle šedé sklo | Light Gray Stained Glass | $0,12 |
-| Světle šedý beton | Light Gray Concrete | $0,13 |
+| Světle šedý beton | Light Gray Concrete | $0,12 |
+| Světle šedý betonový půlblok | Light Gray Concrete Slab | $0,06 |
 | Světle šedý cement | Light Gray Concrete Powder | $0,12 |
 | Světle šedý koberec | Light Gray Carpet | $0,79 |
+| Světle šedý polštář | Light Gray Cushion | $1,68 |
 | Světle šedý postroj | Light Gray Harness | $4,38 |
 | Světle šedý prapor | Light Gray Banner | $7,3 |
 | Světle zelená glazovaná terakota | Lime Glazed Terracotta | $0,83 |
@@ -1178,17 +1285,20 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Světle zelená terakota | Lime Terracotta | $0,83 |
 | Světle zelená vlna | Lime Wool | $1,23 |
 | Světle zelené barvivo | Lime Dye | $0,23 |
+| Světle zelené betonové schody | Lime Concrete Stairs | $0,14 |
 | Světle zelené sklo | Lime Stained Glass | $0,13 |
 | Světle zelený beton | Lime Concrete | $0,14 |
+| Světle zelený betonový půlblok | Lime Concrete Slab | $0,07 |
 | Světle zelený cement | Lime Concrete Powder | $0,13 |
 | Světle zelený koberec | Lime Carpet | $0,82 |
+| Světle zelený polštář | Lime Cushion | $1,73 |
 | Světle zelený postroj | Lime Harness | $4,43 |
 | Světle zelený prapor | Lime Banner | $7,6 |
 | Světlit | Glowstone | $4 |
 | Světlitový prášek | Glowstone Dust | $1 |
 | Světlohubka | Shroomlight | $1 |
 | Svíčka | Candle | $1,5 |
-| Svítící dýně | Jack o'Lantern | $1,43 |
+| Svítící dýně | Jack o'Lantern | $1,42 |
 | Syrová kotleta | Raw Porkchop | $1 |
 | Syrová treska | Raw Cod | $0,8 |
 | Syrové kuře | Raw Chicken | $0,8 |
@@ -1201,16 +1311,19 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 
 | Věc | Anglicky | Cena za kus |
 |---|---|---|
-| Šedá glazovaná terakota | Gray Glazed Terracotta | $0,83 |
+| Šedá glazovaná terakota | Gray Glazed Terracotta | $0,82 |
 | Šedá postel | Gray Bed | $4,55 |
 | Šedá svíčka | Gray Candle | $1,7 |
-| Šedá terakota | Gray Terracotta | $0,83 |
+| Šedá terakota | Gray Terracotta | $0,82 |
 | Šedá vlna | Gray Wool | $1,2 |
 | Šedé barvivo | Gray Dye | $0,2 |
-| Šedé sklo | Gray Stained Glass | $0,13 |
-| Šedý beton | Gray Concrete | $0,13 |
-| Šedý cement | Gray Concrete Powder | $0,13 |
+| Šedé betonové schody | Gray Concrete Stairs | $0,12 |
+| Šedé sklo | Gray Stained Glass | $0,12 |
+| Šedý beton | Gray Concrete | $0,12 |
+| Šedý betonový půlblok | Gray Concrete Slab | $0,06 |
+| Šedý cement | Gray Concrete Powder | $0,12 |
 | Šedý koberec | Gray Carpet | $0,8 |
+| Šedý polštář | Gray Cushion | $1,7 |
 | Šedý postroj | Gray Harness | $4,4 |
 | Šedý prapor | Gray Banner | $7,4 |
 | Šeřík | Lilac | $0,3 |
@@ -1265,6 +1378,9 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Tmavý prismarín | Dark Prismarine | $8,5 |
 | TNT | TNT | $5,4 |
 | Tobolka džbánovky | Pitcher Pod | $2 |
+| Topolová prkna | Poplar Planks | $0,5 |
+| Topolové dřevo | Poplar Wood | $2,67 |
+| Topolové tlačítko | Poplar Button | $0,5 |
 | Totem nesmrtelnosti | Totem of Undying | $30 |
 | Trávník | Grass Block | $0,1 |
 | Trojzubec | Trident | $50 |
@@ -1304,7 +1420,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 |---|---|---|
 | Uhelný blok | Block of Coal | $13,5 |
 | Uhlí | Coal | $1,5 |
-| Uchycení nástražného drátu | Tripwire Hook | $2,83 |
+| Uchycení nástražného drátu | Tripwire Hook | $2,82 |
 | Ulita loděnky | Nautilus Shell | $5 |
 | Úlomek desky | Disc Fragment | $2 |
 | Úlomek ozvěny | Echo Shard | $10 |
@@ -1354,14 +1470,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Vytěžená měď | Raw Copper | $1,5 |
 | Vytěžené zlato | Raw Gold | $7 |
 | Vytěžené železo | Raw Iron | $5 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $0,6 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $5 |
-| Vzor praporu | Banner Pattern | $5 |
+| Vzor praporu (Květ) | Banner Pattern (Flower Charge) | $0,6 |
+| Vzor praporu (Lebka) | Banner Pattern (Skull Charge) | $5 |
+| Vzor praporu (Rypák) | Banner Pattern (Snout) | $5 |
+| Vzor praporu (Smršť) | Banner Pattern (Guster) | $5 |
+| Vzor praporu (Tvář creepera) | Banner Pattern (Creeper Charge) | $5 |
+| Vzor praporu (Vír) | Banner Pattern (Flow) | $5 |
+| Vzor praporu (Zeměkostka) | Banner Pattern (Globe) | $5 |
+| Vzor praporu (Znak) | Banner Pattern (Thing) | $5 |
 | Vzor praporu s bordurou | Bordure Indented Banner Pattern | $0,5 |
 | Vzor praporu s cihlovou vazbou | Field Masoned Banner Pattern | $1,2 |
 
@@ -1381,6 +1497,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Zátěžová vážní nášlapná deska | Heavy Weighted Pressure Plate | $10 |
 | Závěsná cedule z bledého dubu | Pale Oak Hanging Sign | $4,04 |
 | Závěsná cedule z tmavého dubu | Dark Oak Hanging Sign | $4,04 |
+| Závěsná cedule z topolu | Poplar Hanging Sign | $4,04 |
 | Závěsná cedule z tropického dřeva | Jungle Hanging Sign | $4,04 |
 | Zdobený hrnec | Decorated Pot | $0,8 |
 | Zelená glazovaná terakota | Green Glazed Terracotta | $0,84 |
@@ -1389,10 +1506,13 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Zelená terakota | Green Terracotta | $0,84 |
 | Zelená vlna | Green Wool | $1,3 |
 | Zelené barvivo | Green Dye | $0,3 |
+| Zelené betonové schody | Green Concrete Stairs | $0,14 |
 | Zelené sklo | Green Stained Glass | $0,14 |
 | Zelený beton | Green Concrete | $0,14 |
+| Zelený betonový půlblok | Green Concrete Slab | $0,07 |
 | Zelený cement | Green Concrete Powder | $0,14 |
 | Zelený koberec | Green Carpet | $0,87 |
+| Zelený polštář | Green Cushion | $1,8 |
 | Zelený postroj | Green Harness | $4,5 |
 | Zelený prapor | Green Banner | $8 |
 | Zídka z břidlicové dlažby | Deepslate Tile Wall | $0,1 |
@@ -1416,6 +1536,7 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Zlatá lopata | Golden Shovel | $3,4 |
 | Zlatá motyka | Golden Hoe | $6,4 |
 | Zlatá mrkev | Golden Carrot | $3,07 |
+| Zlatá pampeliška | Golden Dandelion | $2,87 |
 | Zlatá ruda | Gold Ore | $7 |
 | Zlatá sekera | Golden Axe | $9,4 |
 | Zlatá zbroj pro koně | Golden Horse Armor | $12 |
@@ -1467,10 +1588,14 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Žlutá terakota | Yellow Terracotta | $0,82 |
 | Žlutá vlna | Yellow Wool | $1,15 |
 | Žluté barvivo | Yellow Dye | $0,15 |
+| Žluté betonové schody | Yellow Concrete Stairs | $0,12 |
+| Žluté listí topolu | Yellow Poplar Leaves | $0,05 |
 | Žluté sklo | Yellow Stained Glass | $0,12 |
 | Žlutý beton | Yellow Concrete | $0,12 |
+| Žlutý betonový půlblok | Yellow Concrete Slab | $0,06 |
 | Žlutý cement | Yellow Concrete Powder | $0,12 |
 | Žlutý koberec | Yellow Carpet | $0,77 |
+| Žlutý polštář | Yellow Cushion | $1,65 |
 | Žlutý postroj | Yellow Harness | $4,35 |
 | Žlutý prapor | Yellow Banner | $7,1 |
 | Žula | Granite | $0,1 |
@@ -1478,4 +1603,4 @@ Hledej přes **Ctrl + F**. Seřazeno podle českého názvu, celkem 1333 věcí.
 | Žulové schody | Granite Stairs | $0,1 |
 | Žulový půlblok | Granite Slab | $0,05 |
 
-*Vygenerováno 29. 10. 2026.*
+*Vygenerováno 2. 12. 2026.*

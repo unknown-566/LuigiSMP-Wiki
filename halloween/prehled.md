@@ -1,6 +1,6 @@
 # Halloween 2026
 
-Halloweenský event běží od **11. 10. 2026 20:00** do **2. 11. 2026**.
+> **Event skončil.** Halloween 2026 běžel od **11. 10. 2026 20:00** do **2. 11. 2026**. Tahle stránka zůstává jako popis toho, jak probíhal.
 
 ## Jak se tam dostat
 

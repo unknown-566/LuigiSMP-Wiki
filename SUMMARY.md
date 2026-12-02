@@ -38,6 +38,7 @@
 * [Plyšáci](zabava/plysaci.md)
 * [Nameplaty](zabava/nameplaty.md)
 * [Tvůrci](zabava/tvurci.md)
+* [Adventní kalendář](zabava/advent.md)
 
 ## Halloween 2026
 * [Přehled eventu](halloween/prehled.md)

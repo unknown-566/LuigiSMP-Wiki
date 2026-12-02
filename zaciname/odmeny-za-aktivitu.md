@@ -2,7 +2,7 @@
 
 Čím víc píšeš na našem Discordu, tím vyšší level tam získáváš, a tvůj Minecraft účet se podle role **automaticky** upgraduje. Stačí mít propojený účet (`/link`).
 
-VIP role se získává hlavně přes eventy, ne přes tuhle žebříčkovou tabulku.
+VIP s tímhle žebříčkem nesouvisí, viz [VIP](../vip/vyhody.md).
 
 ## Jak to funguje
 

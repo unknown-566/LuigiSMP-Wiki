@@ -272,7 +272,7 @@ Na prkénku jde nakrájet i vanilla **Pumpkin Pie** (4 dílky) a **Cake** (7× C
 | 4× **Cream Filling** | Milk Bucket, Sugar, Bowl | přísada |
 | 2× **Oreo** | 2× Cocoa Cookie, Cream Filling (Bowl ti zůstane) | 🍗 1,5 |
 | **Oreo Milkshake** | Milk Bucket, 2× Oreo, Glass Bottle | 🍗 3 |
-| **Oreo Cheesecake** | Cheese, Cream Filling, 2× Oreo Crumbs, Sugar, Egg, Wheat | nakrájej na prkénku |
+| **Oreo Cheesecake** | Cheese, Cream Filling, 2× Oreo Crumbs, Sugar, Egg, Wheat (Bowl ti zůstane) | nakrájej na prkénku |
 | 4× **Oreo Cheesecake Slice** | nůž + Oreo Cheesecake | 🍗 2 |
 
 Cocoa Cookie, Oreo, Oreo Milkshake a Oreo Cheesecake Slice jdou sníst i s plným hladem.

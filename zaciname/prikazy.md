@@ -40,7 +40,7 @@ Podrobnosti: [Claimy](../hrani/claimy.md).
 | `/claim trust <hráč>`, `/claim untrust <hráč>` | Přístup pro kamarády |
 | `/claim settings` | Co smí trusted hráči a ostatní |
 | `/claim rename`, `/claim transfer`, `/claim unclaim` | Správa claimu |
-| `/claim fly` | Létání v claimu |
+| `/claim fly` | Létání v claimu (jen VIP) |
 | `/claim tp`, `/claim setspawn` | Teleport do claimu (jen VIP) |
 
 ## Peníze
@@ -61,5 +61,6 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 |---|---|
 | `/plate` | [Nameplaty](../zabava/nameplaty.md) |
 | `/tvurce` | [Tvůrci](../zabava/tvurci.md) |
+| `/advent`, `/kalendar` | Adventní kalendář (prosinec) |
 | `/narozeniny` | Kalendář narozenin všech hráčů |
 | `/narozeniny <den> <měsíc>` | Nastaví tvoje narozeniny (jen jednou), v ten den dostaneš dárek |

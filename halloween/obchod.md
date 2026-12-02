@@ -1,5 +1,7 @@
 # Halloween obchod
 
+> **Event skončil 2. 11. 2026**, obchod už není otevřený.
+
 V Halloween lobby jsou **3 stánky** (NPC). Platí se **Bonbóny**. Koupené věci přijdou do `/mail` a vyzvedneš je **v SMP**.
 
 ## Materiál

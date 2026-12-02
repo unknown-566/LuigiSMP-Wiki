@@ -35,14 +35,14 @@ Další domovy si můžeš **dokoupit** v `/profil` > Vylepšení (viz [Za co ut
 ```
 /rtp
 ```
-Teleportuje tě na náhodné bezpečné místo v overworldu (nebo v netheru, pokud tam zrovna jsi, server to pozná sám a přesměruje). Než tě to teleportuje, proběhne krátký odpočet. Pokud se mezitím pohneš, teleport se zruší. Po použití běží krátký cooldown, aktivita na Discordu ho zkracuje (viz [Odměny za aktivitu](../zaciname/odmeny-za-aktivitu.md)).
+Teleportuje tě na náhodné bezpečné místo v overworldu (nebo v netheru, pokud tam zrovna jsi, server to pozná sám a přesměruje). Než tě to teleportuje, proběhne krátký odpočet. Pokud se mezitím pohneš, teleport se zruší. Po použití běží cooldown 60 s, s [VIP](../vip/vyhody.md) 30 s.
 
 ## Spawn a Back
 
 | Příkaz | Co dělá |
 |---|---|
 | `/spawn` | Teleport na spawn |
-| `/back` | Vrátí tě na poslední pozici před teleportem/smrtí |
+| `/back` | Vrátí tě na místo, kde jsi naposledy umřel ($300) |
 
 ## AFK
 

@@ -35,7 +35,7 @@ Každý rebirth přidá **+0,5×** k prodejní ceně rudy (Bankéř i Black Mark
 |---|---|---|---|
 | 1. | 100 000 | ×1,5 | hudební disk **Chaos Reigns** (v `/mail`, vyzvedneš v SMP), advancement *Znovuzrozený* (+500 peněz) |
 | 2. | 150 000 | ×2 | |
-| 3. | 225 000 | ×2,5 | advancement *Mrštný horník* → Schopnost **Úskok** |
+| 3. | 225 000 | ×2,5 | advancement *Mrštný horník* → Schopnost **Rychlý úskok** |
 | 4. | 337 500 | ×3 | |
 | 5. | 506 250 | ×3,5 | advancement *Mistr hlubin* → sada úlomků 4★ |
 | 6. | 759 375 | ×4 | |
@@ -86,4 +86,4 @@ Celé vysvětlení — bannery, pity, 50/50 a garance — najdeš na samostatné
 ```
 /miningcontract
 ```
-3 náhodné úkoly denně (těžba/prodej/zabíjení), stejné pro všechny hráče, obnovují se jednou za den. Odměna vždy jen v penězích.
+3 náhodné úkoly denně (těžba, prodej, zabíjení, hlubší výprava, Schopnosti, Ultimát, Kovárna), stejné pro všechny hráče, nové každý den v 6:00. Odměna vždy jen v penězích. Funguje jen v Rock Bottom.

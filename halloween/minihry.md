@@ -1,5 +1,7 @@
 # Halloween minihry
 
+> **Event skončil 2. 11. 2026**, minihry už neběží.
+
 Minihry spustíš u NPC v Halloween lobby. **První klik ukáže pravidla, druhý tě připojí.** Každá hra stojí vstupné v Bonbónech, odměna je taky v Bonbónech (běží-li ti 2× boost z obchodu, platí i tady). Denní limit není.
 
 * Během prvních 3 dohraných her se ti pravidla ukážou v chatu i na začátku hry.
