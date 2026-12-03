@@ -45,31 +45,62 @@ Všechno najdeš v `/profil` > **Kosmetika**.
 
 Můžeš být **menší** (0,85×) nebo **větší** (1,1×). Každá stojí $60 000, normální velikost je zdarma. Koupenou velikost pak přepínáš zdarma, kdykoliv chceš.
 
-### Stopy, aury a efekty
+### Stopy
 
-Čtyři druhy částic, všechny ve stejných deseti vzhledech:
+Částice za tebou při chůzi.
 
-- **Stopy**: za tebou při chůzi.
-- **Aury**: krouží kolem tebe, když stojíš.
-- **Stopy šípů**: za tvými vystřelenými šípy a hozenými trojzubci.
-- **Efekty zabití**: shluk částic a cinknutí na místě, kde někoho zabiješ.
+| Stopa | Cena |
+|---|---|
+| 🍀 Štěstí | $4 000 |
+| 💖 Srdíčka | $5 000 |
+| ❄️ Sněhové vločky | $5 000 |
+| 🎵 Noty | $5 000 |
+| 🌸 Sakura | $6 500 |
+| 🔥 Plameny | $6 500 |
+| 💙 Modré plameny | $8 000 |
+| ⚡ Jiskry | $8 000 |
+| ⭐ Hvězdičky | $10 000 |
+| ✨ Záře | $10 000 |
 
-Každý vzhled se kupuje zvlášť pro každý druh. Koupíš ho jednou, pak ho v `/profil` > **Kosmetika** zapínáš a vypínáš (v každém druhu je zapnutý vždy jeden). Ostatní je vidí do 48 bloků. Když jsi neviditelný nebo ve spectatoru, nezobrazují se.
+### Aury
 
-| Vzhled | Stopa, aura, efekt zabití | Stopa šípů |
+Animace kolem tebe, když stojíš.
+
+| Aura | Co vidíš | Cena |
 |---|---|---|
-| 🍀 Štěstí | $4 000 | $2 500 |
-| 💖 Srdíčka | $5 000 | $3 000 |
-| ❄️ Sněhové vločky | $5 000 | $3 000 |
-| 🎵 Noty | $5 000 | $3 000 |
-| 🌸 Sakura | $6 500 | $4 000 |
-| 🔥 Plameny | $6 500 | $4 000 |
-| 💙 Modré plameny | $8 000 | $5 000 |
-| ⚡ Jiskry | $8 000 | $5 000 |
-| ⭐ Hvězdičky | $10 000 | $6 000 |
-| ✨ Záře | $10 000 | $6 000 |
+| Svatozář | zlatý prstenec nad hlavou | $8 000 |
+| Bouřkový mráček | mráček nad hlavou, ze kterého prší | $10 000 |
+| Planety | tři barevné oběžnice kolem tebe | $12 000 |
+| Dvojitá šroubovice | dvě vlákna stoupající kolem těla | $12 000 |
+| Runový kruh | kruh na zemi a stoupající runy | $15 000 |
+| Křídla | křídla za zády | $20 000 |
 
-Nákup je na dva kliky, ať si nic nekoupíš omylem.
+### Stopy šípů
+
+Efekt za tvými vystřelenými šípy a hozenými trojzubci.
+
+| Stopa šípu | Co vidíš | Cena |
+|---|---|---|
+| Inkoust | černá inkoustová čára | $4 000 |
+| Duhová stopa | duhový pruh | $6 000 |
+| Kruhy | kruhy po dráze letu | $6 000 |
+| Spirála | dvě barevné spirály | $7 000 |
+| Kometa | ohnivý ohon | $8 000 |
+
+### Efekty zabití
+
+Animace na místě, kde někoho zabiješ (nejvýš dvě za sekundu).
+
+| Efekt | Co vidíš | Cena |
+|---|---|---|
+| Duše | duše stoupající vzhůru | $8 000 |
+| Mince | fontána zlatých nugetek (nedají se sebrat) | $8 000 |
+| Blesk | klikatý blesk, nic nezapálí | $10 000 |
+| Ohňostroj | rozpínající se barevná koule | $10 000 |
+| Vír | fialový vír | $10 000 |
+| Náhrobek | náhrobek s křížem na 3 sekundy | $12 000 |
+
+Koupíš jednou, pak v `/profil` > **Kosmetika** zapínáš a vypínáš (v každém druhu je zapnutá vždy jedna věc). Ostatní je vidí do 48 bloků. Když jsi neviditelný nebo ve spectatoru, nezobrazují se. Nákup je na dva kliky, ať si nic nekoupíš omylem.
 
 ## `/back` ($300)
 
