@@ -45,22 +45,29 @@ Všechno najdeš v `/profil` > **Kosmetika**.
 
 Můžeš být **menší** (0,85×) nebo **větší** (1,1×). Každá stojí $60 000, normální velikost je zdarma. Koupenou velikost pak přepínáš zdarma, kdykoliv chceš.
 
-### Stopy
+### Stopy, aury a efekty
 
-Stopy za tebou při chůzi. Koupíš je jednou, pak je v `/profil` > **Kosmetika** zapínáš a vypínáš (zapnutá je vždy jedna). Ostatní je vidí do 48 bloků.
+Čtyři druhy částic, všechny ve stejných deseti vzhledech:
 
-| Stopa | Cena |
-|---|---|
-| 🍀 Štěstí | $4 000 |
-| 💖 Srdíčka | $5 000 |
-| ❄️ Sněhové vločky | $5 000 |
-| 🎵 Noty | $5 000 |
-| 🌸 Sakura | $6 500 |
-| 🔥 Plameny | $6 500 |
-| 💙 Modré plameny | $8 000 |
-| ⚡ Jiskry | $8 000 |
-| ⭐ Hvězdičky | $10 000 |
-| ✨ Záře | $10 000 |
+- **Stopy**: za tebou při chůzi.
+- **Aury**: krouží kolem tebe, když stojíš.
+- **Stopy šípů**: za tvými vystřelenými šípy a hozenými trojzubci.
+- **Efekty zabití**: shluk částic a cinknutí na místě, kde někoho zabiješ.
+
+Každý vzhled se kupuje zvlášť pro každý druh. Koupíš ho jednou, pak ho v `/profil` > **Kosmetika** zapínáš a vypínáš (v každém druhu je zapnutý vždy jeden). Ostatní je vidí do 48 bloků. Když jsi neviditelný nebo ve spectatoru, nezobrazují se.
+
+| Vzhled | Stopa, aura, efekt zabití | Stopa šípů |
+|---|---|---|
+| 🍀 Štěstí | $4 000 | $2 500 |
+| 💖 Srdíčka | $5 000 | $3 000 |
+| ❄️ Sněhové vločky | $5 000 | $3 000 |
+| 🎵 Noty | $5 000 | $3 000 |
+| 🌸 Sakura | $6 500 | $4 000 |
+| 🔥 Plameny | $6 500 | $4 000 |
+| 💙 Modré plameny | $8 000 | $5 000 |
+| ⚡ Jiskry | $8 000 | $5 000 |
+| ⭐ Hvězdičky | $10 000 | $6 000 |
+| ✨ Záře | $10 000 | $6 000 |
 
 Nákup je na dva kliky, ať si nic nekoupíš omylem.
 
