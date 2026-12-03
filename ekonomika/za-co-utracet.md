@@ -47,7 +47,7 @@ Můžeš být **menší** (0,85×) nebo **větší** (1,1×). Každá stojí $60
 
 ### Stopy
 
-Částice za tebou při chůzi.
+Stopy za tebou při chůzi. Koupíš je jednou, pak je v `/profil` > **Kosmetika** zapínáš a vypínáš (zapnutá je vždy jedna). Ostatní je vidí do 48 bloků.
 
 | Stopa | Cena |
 |---|---|
@@ -62,45 +62,7 @@ Můžeš být **menší** (0,85×) nebo **větší** (1,1×). Každá stojí $60
 | ⭐ Hvězdičky | $10 000 |
 | ✨ Záře | $10 000 |
 
-### Aury
-
-Animace kolem tebe, když stojíš.
-
-| Aura | Co vidíš | Cena |
-|---|---|---|
-| Svatozář | zlatý prstenec nad hlavou | $8 000 |
-| Bouřkový mráček | mráček nad hlavou, ze kterého prší | $10 000 |
-| Planety | tři barevné oběžnice kolem tebe | $12 000 |
-| Dvojitá šroubovice | dvě vlákna stoupající kolem těla | $12 000 |
-| Runový kruh | kruh na zemi a stoupající runy | $15 000 |
-| Křídla | křídla za zády | $20 000 |
-
-### Stopy šípů
-
-Efekt za tvými vystřelenými šípy a hozenými trojzubci.
-
-| Stopa šípu | Co vidíš | Cena |
-|---|---|---|
-| Inkoust | černá inkoustová čára | $4 000 |
-| Duhová stopa | duhový pruh | $6 000 |
-| Kruhy | kruhy po dráze letu | $6 000 |
-| Spirála | dvě barevné spirály | $7 000 |
-| Kometa | ohnivý ohon | $8 000 |
-
-### Efekty zabití
-
-Animace na místě, kde někoho zabiješ (nejvýš dvě za sekundu).
-
-| Efekt | Co vidíš | Cena |
-|---|---|---|
-| Duše | duše stoupající vzhůru | $8 000 |
-| Mince | fontána zlatých nugetek (nedají se sebrat) | $8 000 |
-| Blesk | klikatý blesk, nic nezapálí | $10 000 |
-| Ohňostroj | rozpínající se barevná koule | $10 000 |
-| Vír | fialový vír | $10 000 |
-| Náhrobek | náhrobek s křížem na 3 sekundy | $12 000 |
-
-Koupíš jednou, pak v `/profil` > **Kosmetika** zapínáš a vypínáš (v každém druhu je zapnutá vždy jedna věc). Ostatní je vidí do 48 bloků. Když jsi neviditelný nebo ve spectatoru, nezobrazují se. Nákup je na dva kliky, ať si nic nekoupíš omylem.
+Nákup je na dva kliky, ať si nic nekoupíš omylem.
 
 ## `/back` ($300)
 
