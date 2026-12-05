@@ -19,7 +19,7 @@ Koupené kusy máš navždy a zůstanou ti, i když se ti změní role. V `/home
 Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel nebo kotva, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
 
 - Když máš v ruce **totem**, zachrání tě totem a pojištění ti zůstane.
-- Na místo „smrti“ se pak můžeš vrátit přes `/back`.
+- Do chatu ti přijde svět a souřadnice místa „smrti“ a můžeš se tam vrátit přes `/back` (za $300).
 
 ## Veřejné warpy ($100 za den)
 
