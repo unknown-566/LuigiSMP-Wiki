@@ -39,6 +39,8 @@ Jídlo se spotřebuje i ve chvíli, kdy ochočení nevyjde. Kouř znamená smůl
 
 Upeč **kbelík mléka** v peci nebo udírně a dostaneš sýr (5 hladu). Prázdný kbelík ti zůstane v peci. Sýrem jde krmit a ochočit krysy, stejně jako chlebem. Za první sýr je advancement **Say Cheese**.
 
+![Sýr recept](../obrazky/recepty/smelt_cheese.png)
+
 ## Mazlíček
 
 Všechno se dělá **pravým klikem** na tvé zvíře:

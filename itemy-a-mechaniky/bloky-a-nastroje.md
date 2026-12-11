@@ -44,6 +44,12 @@ Truhly s mnohem větší kapacitou. Obsah je rozdělený na **stránky po 45 mí
 | **Zlato**<br>![Zlato](../obrazky/recepty/chest_upgrade_gold.png) | **Diamant**<br>![Diamant](../obrazky/recepty/chest_upgrade_diamond.png) |
 | **Obsidián**<br>![Obsidián](../obrazky/recepty/chest_upgrade_obsidian.png) |  |
 
+Do Obsidiánového modulu potřebuješ **Netherite Nugget**. Vyrobíš ho z Netherite Ingotu a zpátky ho z nuggetů složíš:
+
+| | |
+|---|---|
+| **Netherite Nugget**<br>![Netherite Nugget recept](../obrazky/recepty/netherite_nugget.png) | **Netherite Ingot**<br>![Netherite Ingot z nuggetů](../obrazky/recepty/netherite_ingot.png) |
+
 * Otevřít ji může víc lidí najednou, všichni vidí stejný obsah.
 * Když ji rozbiješ, **obsah vypadne na zem** a truhlu dostaneš zpátky se stejnou úrovní.
 * **Hoppery s ní nefungují** (nic do ní ani z ní nepřesunou) a komparátor u ní ukazuje 0. Na automatizaci použij obyčejné truhly.
@@ -67,3 +73,5 @@ Historická palná zbraň, nabíjí se ve dvou krocích (nejdřív Prachový pyt
 💡 *Komunitní nápad.*
 
 Házecí předmět (na bázi sněhové koule), zasáhne poškozením a šancí na zpomalení, a má malou šanci rozbít poblíž skleněnou tabuli.
+
+![Vrhací cihla recept](../obrazky/recepty/throwing_brick.png)
