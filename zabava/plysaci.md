@@ -128,10 +128,6 @@ Vylič zombie vesničana zlatým jablkem (musí mít efekt slabosti), klasický 
 
 Malá šance po smrti (musíš mít dostatečný level), odměna přijde poštou po respawnu.
 
-### Bibi
-
-Velmi vzácně se u **Wandering Tradera** objeví nabídka plyšáka za **stack zlatých bloků** (64 ks). Trader chodí náhodně a nabídka se u něj objeví jen málokdy, takže je to hlavně o štěstí.
-
 ## Bonusové advancementy za stavby
 
 Rozestavěné plyšáky ve správné konfiguraci ti dají i vanilla advancement:
