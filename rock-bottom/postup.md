@@ -33,16 +33,16 @@ Každý rebirth přidá **+0,5×** k prodejní ceně rudy (Bankéř i Black Mark
 
 | Rebirth | Cena | Prodejní cena rudy | Odměna |
 |---|---|---|---|
-| 1. | 100 000 | ×1,5 | hudební disk **Chaos Reigns** (v `/mail`, vyzvedneš v SMP), advancement *Znovuzrozený* (+500 peněz) |
+| 1. | 100 000 | ×1,5 | hudební disk **Chaos Reigns** (v `/mail`, vyzvedneš v SMP), advancement *Reborn* (+500 peněz) |
 | 2. | 150 000 | ×2 | |
-| 3. | 225 000 | ×2,5 | advancement *Mrštný horník* → Schopnost **Rychlý úskok** |
+| 3. | 225 000 | ×2,5 | advancement *Nimble Miner* → Schopnost **Rychlý úskok** |
 | 4. | 337 500 | ×3 | |
-| 5. | 506 250 | ×3,5 | advancement *Mistr hlubin* → sada úlomků 4★ |
+| 5. | 506 250 | ×3,5 | advancement *Master of the Depths* → sada úlomků 4★ |
 | 6. | 759 375 | ×4 | |
 | 7. | 1 139 063 | ×4,5 | |
 | 8. | 1 708 594 | ×5 | |
 | 9. | 2 562 891 | ×5,5 | |
-| 10. | 3 844 336 | ×6 | advancement *Pán Krystalového jádra* |
+| 10. | 3 844 336 | ×6 | advancement *Lord of the Crystal Core* |
 
 Cena každého dalšího rebirthu je vždy **1,5×** vyšší než předchozí (100 000 × 1,5^počet dosavadních rebirthů). Počet rebirthů vidíš v `/mp`, v horní liště (bossbaru) a v žebříčku `/miningtop`.
 

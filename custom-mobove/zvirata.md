@@ -37,7 +37,7 @@ Jídlo se spotřebuje i ve chvíli, kdy ochočení nevyjde. Kouř znamená smůl
 
 ## Sýr
 
-Upeč **kbelík mléka** v peci nebo udírně a dostaneš sýr (5 hladu). Prázdný kbelík ti zůstane v peci. Sýrem jde krmit a ochočit krysy, stejně jako chlebem. Za první sýr je advancement **Řekni sýr**.
+Upeč **kbelík mléka** v peci nebo udírně a dostaneš sýr (5 hladu). Prázdný kbelík ti zůstane v peci. Sýrem jde krmit a ochočit krysy, stejně jako chlebem. Za první sýr je advancement **Say Cheese**.
 
 ## Mazlíček
 
@@ -79,10 +79,10 @@ V záložce **LuigiSMP**:
 
 | Advancement | Jak ho získat |
 |---|---|
-| **Medvědí služba** | Ochoč si medvěda (počítá se i lední medvěd a panda). |
-| **Zuby nehty** | Nech se chytit krokodýlem do čelistí. |
-| **Za hrst masa** *(výzva)* | Ochoč krokodýla. |
-| **Tři oříšky pro Popelku** | Ochoč hnědou, zrzavou i šedou veverku. |
+| **Bear Favor** | Ochoč si medvěda (počítá se i lední medvěd a panda). |
+| **Tooth and Nail** | Nech se chytit krokodýlem do čelistí. |
+| **For a Fistful of Meat** *(výzva)* | Ochoč krokodýla. |
+| **Three Nuts for Cinderella** | Ochoč hnědou, zrzavou i šedou veverku. |
 
 ## Dobré vědět
 

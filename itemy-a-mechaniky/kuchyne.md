@@ -281,8 +281,8 @@ Cocoa Cookie, Oreo, Oreo Milkshake a Oreo Cheesecake Slice jdou sníst i s plný
 
 | Advancement | Jak |
 |---|---|
-| **Řekni sýr** | Získej sýr. |
-| **Ostrý jako břitva** | Vyrob si kuchyňský nůž. |
-| **Polévka dne** | Uvař zeleninovou polévku v hrnci. |
+| **Say Cheese** | Získej sýr. |
+| **Sharp as a Razor** | Vyrob si kuchyňský nůž. |
+| **Soup of the Day** | Uvař zeleninovou polévku v hrnci. |
 | **Mamma mia!** *(cíl)* | Upeč pizzu. |
-| **Sladká tečka** | Vyrob si Oreo milkshake. |
+| **Sweet Finish** | Vyrob si Oreo milkshake. |

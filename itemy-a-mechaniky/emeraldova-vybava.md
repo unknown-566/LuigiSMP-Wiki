@@ -79,5 +79,5 @@ Kusy můžeš i kombinovat: třeba netheritová zbroj a k ní emeraldové kalhot
 
 | Advancement | Za co |
 |---|---|
-| **Zapuštěné čáry máry** | vyrob první emeraldový kus |
-| **Zelená zbroj** | měj u sebe všechny 4 kusy emeraldového brnění |
+| **Etched Squiggles** | vyrob první emeraldový kus |
+| **Green Armor** | měj u sebe všechny 4 kusy emeraldového brnění |
