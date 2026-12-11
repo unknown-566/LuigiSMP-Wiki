@@ -27,9 +27,9 @@ Textury nožů, rajčat, hrnce a většiny jídel pochází z módu Farmer's Del
 
 Krájí se na **Cutting Board** (krájecím prkénku).
 
-**Recept:** Stick a 2 prkna (jakákoliv, v obrázku dubová), dvakrát pod sebou:
+**Recept:** Stick a 2 prkna (jakákoliv, obrázek je střídá), dvakrát pod sebou:
 
-![Cutting Board recept](../obrazky/recepty/cutting_board.png)
+![Cutting Board recept](../obrazky/recepty/cutting_board.gif)
 
 1. Polož prkénko na blok.
 2. Pravým klikem na něj polož **surovinu** (1 kus). Položit jde jen to, co se dá nakrájet.
@@ -137,15 +137,13 @@ Když hrnec rozbiješ, obsah vypadne.
 |---|---|
 | **Tomato Sauce** · 1 min · přísada<br>![Tomato Sauce](../obrazky/recepty/pot_tomato_sauce.png) | **Vegetable Soup** · 1,5 min · 🍗 5<br>![Vegetable Soup](../obrazky/recepty/pot_vegetable_soup.png) |
 | **Pasta with Meatballs** · 1,5 min · 🍗 6<br>![Pasta with Meatballs](../obrazky/recepty/pot_pasta_with_meatballs.png) | **Beef Stew** · 1,5 min · 🍗 6<br>![Beef Stew](../obrazky/recepty/pot_beef_stew.png) |
-| **Chicken Soup** · 1,5 min · 🍗 6<br>![Chicken Soup](../obrazky/recepty/pot_chicken_soup.png) | **Fish Stew (Raw Cod)** · 1,5 min · 🍗 6<br>![Fish Stew (Raw Cod)](../obrazky/recepty/pot_fish_stew_cod.png) |
-| **Fish Stew (Raw Salmon)** · 1,5 min · 🍗 6<br>![Fish Stew (Raw Salmon)](../obrazky/recepty/pot_fish_stew_salmon.png) | **Onion Soup** · 1,5 min · 🍗 6<br>![Onion Soup](../obrazky/recepty/pot_onion_soup.png) |
-| **Ratatouille** · 1,5 min · 🍗 5<br>![Ratatouille](../obrazky/recepty/pot_ratatouille.png) | **Noodle Soup** · 1,5 min · 🍗 7<br>![Noodle Soup](../obrazky/recepty/pot_noodle_soup.png) |
-| **Cabbage Rolls** *(bez nádoby)* · 1 min · 🍗 2,5<br>![Cabbage Rolls](../obrazky/recepty/pot_cabbage_rolls.png) | **Dumplings** *(bez nádoby)* · 1 min · 🍗 4<br>![Dumplings](../obrazky/recepty/pot_dumplings.png) |
-| **Pumpkin Soup** · 1,5 min · 🍗 7<br>![Pumpkin Soup](../obrazky/recepty/pot_pumpkin_soup.png) | **Baked Cod Stew** · 1,5 min · 🍗 7<br>![Baked Cod Stew](../obrazky/recepty/pot_baked_cod_stew.png) |
-| **Pasta with Mutton Chop** · 1,5 min · 🍗 6<br>![Pasta with Mutton Chop](../obrazky/recepty/pot_pasta_with_mutton_chop.png) | **Bone Broth (Glow Berries)** · 1 min · 🍗 4<br>![Bone Broth (Glow Berries)](../obrazky/recepty/pot_bone_broth_glow_berries.png) |
-| **Bone Broth (Brown Mushroom)** · 1 min · 🍗 4<br>![Bone Broth (Brown Mushroom)](../obrazky/recepty/pot_bone_broth_brown_mushroom.png) | **Bone Broth (Red Mushroom)** · 1 min · 🍗 4<br>![Bone Broth (Red Mushroom)](../obrazky/recepty/pot_bone_broth_red_mushroom.png) |
-| **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) | **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) |
-| **Glow Berry Custard** *(Glass Bottle)* · 1 min · 🍗 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |  |
+| **Chicken Soup** · 1,5 min · 🍗 6<br>![Chicken Soup](../obrazky/recepty/pot_chicken_soup.png) | **Fish Stew** (Raw Cod nebo Raw Salmon) · 1,5 min · 🍗 6<br>![Fish Stew](../obrazky/recepty/pot_fish_stew.gif) |
+| **Onion Soup** · 1,5 min · 🍗 6<br>![Onion Soup](../obrazky/recepty/pot_onion_soup.png) | **Ratatouille** · 1,5 min · 🍗 5<br>![Ratatouille](../obrazky/recepty/pot_ratatouille.png) |
+| **Noodle Soup** · 1,5 min · 🍗 7<br>![Noodle Soup](../obrazky/recepty/pot_noodle_soup.png) | **Cabbage Rolls** *(bez nádoby)* · 1 min · 🍗 2,5<br>![Cabbage Rolls](../obrazky/recepty/pot_cabbage_rolls.png) |
+| **Dumplings** *(bez nádoby)* · 1 min · 🍗 4<br>![Dumplings](../obrazky/recepty/pot_dumplings.png) | **Pumpkin Soup** · 1,5 min · 🍗 7<br>![Pumpkin Soup](../obrazky/recepty/pot_pumpkin_soup.png) |
+| **Baked Cod Stew** · 1,5 min · 🍗 7<br>![Baked Cod Stew](../obrazky/recepty/pot_baked_cod_stew.png) | **Pasta with Mutton Chop** · 1,5 min · 🍗 6<br>![Pasta with Mutton Chop](../obrazky/recepty/pot_pasta_with_mutton_chop.png) |
+| **Bone Broth** (Glow Berries, Brown Mushroom nebo Red Mushroom) · 1 min · 🍗 4<br>![Bone Broth](../obrazky/recepty/pot_bone_broth.gif) | **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) |
+| **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) | **Glow Berry Custard** *(Glass Bottle)* · 1 min · 🍗 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |
 
 Po snědení ti zůstane miska nebo láhev.
 

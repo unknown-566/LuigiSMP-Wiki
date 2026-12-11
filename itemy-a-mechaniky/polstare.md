@@ -4,7 +4,7 @@ Polštáře jako v Minecraftu 26.3, ve všech 16 barvách vlny.
 
 | | |
 |---|---|
-| **3 koberce stejné barvy v řadě** → 1 polštář dané barvy<br>![3 koberce stejné barvy v řadě](../obrazky/recepty/cushion.png) | **polštář + barvivo** → polštář v barvě barviva<br>![polštář + barvivo](../obrazky/recepty/cushion_dye.png) |
+| **3 koberce stejné barvy v řadě** → 1 polštář dané barvy<br>![3 koberce stejné barvy v řadě](../obrazky/recepty/cushion.gif) | **polštář + barvivo** → polštář v barvě barviva<br>![polštář + barvivo](../obrazky/recepty/cushion_dye.gif) |
 
 * Polož ho na zem a **pravým klikem si na něj sedneš**. Vstaneš Shiftem.
 * Lehne si přesně na povrch, na který klikneš: i na sníh, koberec, květiny, spodní půlblok nebo spodní stupeň schodu.
