@@ -12,6 +12,8 @@ Zapne/vypne dvojitý skok, druhý skok tě posune dopředu podle toho, kam se d�
 
 Vyrob si vozík se zvýšenou rychlostí kombinací vozíku a lektvaru rychlosti v craftingu.
 
+![Rychlý vozík recept](../obrazky/recepty/speed_minecart.png)
+
 ## Ochočená liška
 💡 *Komunitní nápad.*
 

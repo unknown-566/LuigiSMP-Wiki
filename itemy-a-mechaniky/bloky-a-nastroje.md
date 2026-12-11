@@ -38,13 +38,11 @@ Truhly s mnohem větší kapacitou. Obsah je rozdělený na **stránky po 45 mí
 
 **Jak ji získáš:** polož obyčejnou truhlu a klikni na ni pravým tlačítkem s **upgrade modulem**. Věci, co v ní už byly, zůstanou uvnitř. Vylepšuje se vždy o jednu úroveň (Měď → Železo → Zlato → Diamant → Obsidián). Dvojitou truhlu vylepšit nejde, nejdřív ji rozděl.
 
-| Modul | Recept (crafting table) |
+| | |
 |---|---|
-| Měď | 8 bloků mědi + Magic Core uprostřed |
-| Železo | 8 železných bloků + Magic Core |
-| Zlato | 8 zlatých bloků + Magic Core |
-| Diamant | 8 diamantových bloků + Magic Core |
-| Obsidián | 4 crying obsidian + 4 Netherite Nuggety + Magic Core |
+| **Měď**<br>![Měď](../obrazky/recepty/chest_upgrade_copper.png) | **Železo**<br>![Železo](../obrazky/recepty/chest_upgrade_iron.png) |
+| **Zlato**<br>![Zlato](../obrazky/recepty/chest_upgrade_gold.png) | **Diamant**<br>![Diamant](../obrazky/recepty/chest_upgrade_diamond.png) |
+| **Obsidián**<br>![Obsidián](../obrazky/recepty/chest_upgrade_obsidian.png) |  |
 
 * Otevřít ji může víc lidí najednou, všichni vidí stejný obsah.
 * Když ji rozbiješ, **obsah vypadne na zem** a truhlu dostaneš zpátky se stejnou úrovní.
@@ -59,16 +57,11 @@ Historická palná zbraň, nabíjí se ve dvou krocích (nejdřív Prachový pyt
 
 **Recepty (crafting table):**
 
-| Item | Recept |
+| | |
 |---|---|
-| Mušketa | horní řada: dubová prkna, Magic Core, železný ingot; pod prkny klacek |
-| Prachový pytlík | kůže + střelný prach (bez tvaru) |
-| Kulička do muškety | 4 železné nugety (bez tvaru) |
+| **Mušketa**<br>![Mušketa](../obrazky/recepty/musket.png) | **Prachový pytlík**<br>![Prachový pytlík](../obrazky/recepty/powder_pouch.png) |
+| **Kulička do muškety**<br>![Kulička do muškety](../obrazky/recepty/musket_ball.png) |  |
 
-```
-[Dubová prkna] [Magic Core] [Železný ingot]
-[Klacek      ] [          ] [             ]
-```
 
 ## Vrhací cihla
 💡 *Komunitní nápad.*

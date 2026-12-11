@@ -15,16 +15,23 @@ Na každý kus dáš do kovářského stolu (smithing table) tři věci:
 * Šablona i Magic Core se při výrobě **spotřebují**, na celou sadu (9 kusů) jich tedy potřebuješ po devíti.
 * Enchanty a opotřebení se přenesou, **armor trim se ztratí**.
 
+Všechny recepty na kovářském stole (u každého kusu je to stejné: šablona, železný předmět, Magic Core):
+
+| | |
+|---|---|
+| **Emerald Sword**<br>![Emerald Sword](../obrazky/recepty/smith_emerald_sword.png) | **Emerald Pickaxe**<br>![Emerald Pickaxe](../obrazky/recepty/smith_emerald_pickaxe.png) |
+| **Emerald Axe**<br>![Emerald Axe](../obrazky/recepty/smith_emerald_axe.png) | **Emerald Shovel**<br>![Emerald Shovel](../obrazky/recepty/smith_emerald_shovel.png) |
+| **Emerald Hoe**<br>![Emerald Hoe](../obrazky/recepty/smith_emerald_hoe.png) | **Emerald Helmet**<br>![Emerald Helmet](../obrazky/recepty/smith_emerald_helmet.png) |
+| **Emerald Chestplate**<br>![Emerald Chestplate](../obrazky/recepty/smith_emerald_chestplate.png) | **Emerald Leggings**<br>![Emerald Leggings](../obrazky/recepty/smith_emerald_leggings.png) |
+| **Emerald Boots**<br>![Emerald Boots](../obrazky/recepty/smith_emerald_boots.png) |  |
+
 ### Emerald Upgrade (šablona)
 
 * S šancí **15 %** leží v každé truhle **pouštního chrámu** (má 4 truhly) a **chrámu v džungli** (má 2 truhly). Platí jen pro truhly, které ještě nikdo neotevřel.
 * Když už jednu šablonu máš, můžeš ji v craftingu **zdvojit**:
 
-| | | |
-|---|---|---|
-| Smaragd | Emerald Upgrade | Smaragd |
-| Smaragd | Blok smaragdu | Smaragd |
-| Smaragd | Smaragd | Smaragd |
+![Emerald Upgrade zdvojení](../obrazky/recepty/emerald_upgrade.png)
+
 
 Z jedné šablony, 7 smaragdů a bloku smaragdu dostaneš **2 šablony**.
 

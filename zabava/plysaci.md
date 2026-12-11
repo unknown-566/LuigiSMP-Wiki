@@ -15,77 +15,41 @@ Tyhle si vyrobíš rovnou v craftovacím stole, žádná náhoda ani výzva.
 
 ### Plyšová liška
 
-| | | |
-|---|---|---|
-| Kamenné tlačítko | Provázek | Kamenné tlačítko |
-| Oranžová vlna | Kůže | Oranžová vlna |
-| Bílá vlna | Oranžová vlna | Bílá vlna |
+![Plyšová liška recept](../obrazky/recepty/lyska_plysak.png)
 
 ### Plyšový Lambert
 
-| | | |
-|---|---|---|
-| Bílá vlna | Provázek | Bílá vlna |
-| Červená vlna | Zlatý nugget | Červená vlna |
-| Šedá vlna | Šedá vlna | Šedá vlna |
+![Plyšový Lambert recept](../obrazky/recepty/lambert_plysak.png)
 
 ### Plyšový Creeper
 
-| | | |
-|---|---|---|
-| Zelená vlna | Provázek | Zelená vlna |
-| Světle zelená vlna | TNT | Světle zelená vlna |
-| Zelená vlna | Světle zelená vlna | Zelená vlna |
+![Plyšový Creeper recept](../obrazky/recepty/creeper_plysak.png)
 
 ### Plyšový BTD6 Monkey
 
-| | | |
-|---|---|---|
-| Hnědá vlna | Provázek | Hnědá vlna |
-| Hnědá vlna | Šíp | Hnědá vlna |
-| Hnědá vlna | Vodítko | Hnědá vlna |
+![Plyšový BTD6 Monkey recept](../obrazky/recepty/btd6_monkey_plysak.png)
 
 ### Plyšový Steve
 
-| | | |
-|---|---|---|
-| Hnědá vlna | Provázek | Hnědá vlna |
-| Světle modrá vlna | Železný krumpáč | Světle modrá vlna |
-| Modrá vlna | Modrá vlna | Modrá vlna |
+![Plyšový Steve recept](../obrazky/recepty/steve_plysak.png)
 
 ### Gnome
 
-| | | |
-|---|---|---|
-| Červená terakota | Červená terakota | Červená terakota |
-| Modrá terakota | Bílá terakota | Modrá terakota |
-| Zelená terakota | Zelená terakota | Zelená terakota |
+![Gnome recept](../obrazky/recepty/gnome_plysak.png)
 
 ### Balloon
 
-| | | |
-|---|---|---|
-| Oranžový beton | Červený beton | Zelený beton |
-| Provázek | Provázek | Provázek |
-| | Provázek | |
+![Balloon recept](../obrazky/recepty/balloon_plysak.png)
 
 Balonek má i pasivní efekt: když ho **držíš v ruce nebo máš na hlavě**, dostaneš **Zvýšený skok** a **Pomalý pád**.
 
 ### Hello Kitty
 
-| | | |
-|---|---|---|
-| Bílá vlna | Mák | Bílá vlna |
-| Modrá vlna | Provázek | Modrá vlna |
-| Bílá vlna | Žlutá vlna | Bílá vlna |
+![Hello Kitty recept](../obrazky/recepty/hello_kitty_plysak.png)
 
 ### Isaac
 
-| | | |
-|---|---|---|
-| Bílá terakota | Bílá terakota | Bílá terakota |
-| Modrá vlna | Redstone | Modrá vlna |
-| Bílá terakota | Bílá terakota | Bílá terakota |
+![Isaac recept](../obrazky/recepty/isaac_plysak.png)
 
 ## Výzvy
 

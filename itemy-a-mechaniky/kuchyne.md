@@ -17,24 +17,19 @@ Textury nožů, rajčat, hrnce a většiny jídel pochází z módu Farmer's Del
 
 ## Nože
 
-| Nůž | Recept | Výdrž |
-|---|---|---|
-| **Flint Knife** | Flint nad Stick | 131 krájení |
-| **Iron Knife** | Iron Ingot nad Stick | 250 krájení |
-| **Golden Knife** | Gold Ingot nad Stick | 32 krájení |
-| **Diamond Knife** | Diamond nad Stick | 1561 krájení |
-| **Netherite Knife** | Diamond Knife + Netherite Ingot (crafting) | 2031 krájení |
+| | |
+|---|---|
+| **Flint Knife** · výdrž 131 krájení<br>![Flint Knife](../obrazky/recepty/flint_knife.png) | **Iron Knife** · výdrž 250 krájení<br>![Iron Knife](../obrazky/recepty/iron_knife.png) |
+| **Golden Knife** · výdrž 32 krájení<br>![Golden Knife](../obrazky/recepty/golden_knife.png) | **Diamond Knife** · výdrž 1561 krájení<br>![Diamond Knife](../obrazky/recepty/diamond_knife.png) |
+| **Netherite Knife** · výdrž 2031 krájení<br>![Netherite Knife](../obrazky/recepty/netherite_knife.png) |  |
 
 ## Krájení
 
 Krájí se na **Cutting Board** (krájecím prkénku).
 
-**Recept:** Stick a 2 prkna (jakákoliv), dvakrát pod sebou:
+**Recept:** Stick a 2 prkna (jakákoliv, v obrázku dubová), dvakrát pod sebou:
 
-| | | |
-|---|---|---|
-| Stick | Planks | Planks |
-| Stick | Planks | Planks |
+![Cutting Board recept](../obrazky/recepty/cutting_board.png)
 
 1. Polož prkénko na blok.
 2. Pravým klikem na něj polož **surovinu** (1 kus). Položit jde jen to, co se dá nakrájet.
@@ -42,24 +37,16 @@ Krájí se na **Cutting Board** (krájecím prkénku).
 
 Položenou surovinu vezmeš zpátky pravým klikem prázdnou rukou. Když prkénko rozbiješ, surovina vypadne.
 
-| Surovina | Dostaneš |
+| | |
 |---|---|
-| Raw Beef | 2× **Minced Beef** |
-| Raw Porkchop | 2× **Bacon** |
-| Wheat Dough | 2× **Raw Pasta** |
-| Oreo | 2× **Oreo Crumbs** |
-| Oreo Cheesecake | 4× **Oreo Cheesecake Slice** |
-| Raw Chicken | 2× **Raw Chicken Cuts** |
-| Raw Cod | 2× **Raw Cod Slice** |
-| Raw Salmon | 2× **Raw Salmon Slice** |
-| Raw Mutton | 2× **Raw Mutton Chops** |
-| Pumpkin | 4× **Pumpkin Slice** |
-| Cake | 7× **Cake Slice** |
-| Pumpkin Pie | 4× **Pumpkin Pie Slice** |
-| Apple Pie | 4× **Apple Pie Slice** |
-| Chocolate Pie | 4× **Chocolate Pie Slice** |
-| Sweet Berry Cheesecake | 4× **Sweet Berry Cheesecake Slice** |
-| Cabbage | 2× **Cabbage Leaf** |
+| **Raw Beef** → 2× **Minced Beef**<br>![Raw Beef](../obrazky/recepty/cut_beef.png) | **Raw Porkchop** → 2× **Bacon**<br>![Raw Porkchop](../obrazky/recepty/cut_porkchop.png) |
+| **Wheat Dough** → 2× **Raw Pasta**<br>![Wheat Dough](../obrazky/recepty/cut_wheat_dough.png) | **Oreo** → 2× **Oreo Crumbs**<br>![Oreo](../obrazky/recepty/cut_cocoa_cream_cookie.png) |
+| **Oreo Cheesecake** → 4× **Oreo Cheesecake Slice**<br>![Oreo Cheesecake](../obrazky/recepty/cut_cookies_and_cream_cheesecake.png) | **Raw Chicken** → 2× **Raw Chicken Cuts**<br>![Raw Chicken](../obrazky/recepty/cut_chicken.png) |
+| **Raw Cod** → 2× **Raw Cod Slice**<br>![Raw Cod](../obrazky/recepty/cut_cod.png) | **Raw Salmon** → 2× **Raw Salmon Slice**<br>![Raw Salmon](../obrazky/recepty/cut_salmon.png) |
+| **Raw Mutton** → 2× **Raw Mutton Chops**<br>![Raw Mutton](../obrazky/recepty/cut_mutton.png) | **Pumpkin** → 4× **Pumpkin Slice**<br>![Pumpkin](../obrazky/recepty/cut_pumpkin.png) |
+| **Cake** → 7× **Cake Slice**<br>![Cake](../obrazky/recepty/cut_cake.png) | **Pumpkin Pie** → 4× **Pumpkin Pie Slice**<br>![Pumpkin Pie](../obrazky/recepty/cut_pumpkin_pie.png) |
+| **Apple Pie** → 4× **Apple Pie Slice**<br>![Apple Pie](../obrazky/recepty/cut_apple_pie.png) | **Chocolate Pie** → 4× **Chocolate Pie Slice**<br>![Chocolate Pie](../obrazky/recepty/cut_chocolate_pie.png) |
+| **Sweet Berry Cheesecake** → 4× **Sweet Berry Cheesecake Slice**<br>![Sweet Berry Cheesecake](../obrazky/recepty/cut_sweet_berry_cheesecake.png) | **Cabbage** → 2× **Cabbage Leaf**<br>![Cabbage](../obrazky/recepty/cut_cabbage.png) |
 
 ## Rajčata
 
@@ -118,17 +105,13 @@ Cibule se sází přímo, semínka nemá. Obojí jde i sníst: 🍗 1.
 
 ## Pečení
 
-| Surovina | Výsledek | Kde | Nasytí |
-|---|---|---|---|
-| Minced Beef | **Beef Patty** | pec, udírna, táborák | 🍗 2 |
-| Bacon | **Cooked Bacon** | pec, udírna, táborák | 🍗 2 |
-| Egg | **Fried Egg** | pec, udírna, táborák | 🍗 1,5 |
-| Raw Pizza | **Pizza** | jen pec | 🍗 2,5 za dílek |
-| Raw Chicken Cuts | **Cooked Chicken Cuts** | pec, udírna, táborák | 🍗 1,5 |
-| Raw Cod Slice | **Cooked Cod Slice** | pec, udírna, táborák | 🍗 1,5 |
-| Raw Salmon Slice | **Cooked Salmon Slice** | pec, udírna, táborák | 🍗 1,5 |
-| Raw Mutton Chops | **Cooked Mutton Chops** | pec, udírna, táborák | 🍗 1,5 |
-| Milk Bucket | **Cheese** | pec, udírna | 🍗 2,5 |
+| | |
+|---|---|
+| Minced Beef → **Beef Patty** · pec, udírna, táborák · 🍗 2<br>![Minced Beef](../obrazky/recepty/smelt_beef_patty.png) | Bacon → **Cooked Bacon** · pec, udírna, táborák · 🍗 2<br>![Bacon](../obrazky/recepty/smelt_cooked_bacon.png) |
+| Egg → **Fried Egg** · pec, udírna, táborák · 🍗 1,5<br>![Egg](../obrazky/recepty/smelt_fried_egg.png) | Raw Pizza → **Pizza** · jen pec · 🍗 2,5 za dílek<br>![Raw Pizza](../obrazky/recepty/smelt_pizza.png) |
+| Raw Chicken Cuts → **Cooked Chicken Cuts** · pec, udírna, táborák · 🍗 1,5<br>![Raw Chicken Cuts](../obrazky/recepty/smelt_cooked_chicken_cuts.png) | Raw Cod Slice → **Cooked Cod Slice** · pec, udírna, táborák · 🍗 1,5<br>![Raw Cod Slice](../obrazky/recepty/smelt_cooked_cod_slice.png) |
+| Raw Salmon Slice → **Cooked Salmon Slice** · pec, udírna, táborák · 🍗 1,5<br>![Raw Salmon Slice](../obrazky/recepty/smelt_cooked_salmon_slice.png) | Raw Mutton Chops → **Cooked Mutton Chops** · pec, udírna, táborák · 🍗 1,5<br>![Raw Mutton Chops](../obrazky/recepty/smelt_cooked_mutton_chops.png) |
+| Milk Bucket → **Cheese** · pec, udírna · 🍗 2,5<br>![Milk Bucket](../obrazky/recepty/smelt_cheese.png) |  |
 
 U sýra zůstane prázdný kbelík v peci.
 
@@ -136,11 +119,7 @@ U sýra zůstane prázdný kbelík v peci.
 
 ### Recept na Cooking Pot
 
-| | | |
-|---|---|---|
-| Brick | Wooden Shovel | Brick |
-| Iron Ingot | Water Bucket | Iron Ingot |
-| Iron Ingot | Iron Ingot | Iron Ingot |
+![Cooking Pot recept](../obrazky/recepty/cooking_pot.png)
 
 Kbelík se ti vrátí prázdný.
 
@@ -154,26 +133,19 @@ Kbelík se ti vrátí prázdný.
 
 Když hrnec rozbiješ, obsah vypadne.
 
-| Jídlo | Přísady | Vaří se | Nasytí |
-|---|---|---|---|
-| **Tomato Sauce** | 2× Tomato | 1 min | přísada |
-| **Vegetable Soup** | Carrot, Potato, Beetroot, Tomato | 1,5 min | 🍗 5 |
-| **Pasta with Meatballs** | Minced Beef, Raw Pasta, Tomato Sauce | 1,5 min | 🍗 6 |
-| **Beef Stew** | Raw Beef, Carrot, Potato | 1,5 min | 🍗 6 |
-| **Chicken Soup** | Raw Chicken, Carrot, Cabbage Leaf, Potato | 1,5 min | 🍗 6 |
-| **Fish Stew** | Raw Cod nebo Raw Salmon, Tomato Sauce, Onion | 1,5 min | 🍗 6 |
-| **Onion Soup** | 2× Onion, Bread, Cheese | 1,5 min | 🍗 6 |
-| **Ratatouille** | Tomato, Onion, Beetroot, Carrot | 1,5 min | 🍗 5 |
-| **Noodle Soup** | Raw Pasta, Fried Egg, Dried Kelp, Raw Porkchop | 1,5 min | 🍗 7 |
-| **Cabbage Rolls** *(bez nádoby)* | Cabbage Leaf, Minced Beef | 1 min | 🍗 2,5 |
-| **Dumplings** *(bez nádoby)* | Wheat Dough, Cabbage Leaf, Onion, Minced Beef | 1 min | 🍗 4 |
-| **Pumpkin Soup** | Pumpkin Slice, Raw Porkchop, Milk Bottle, Carrot | 1,5 min | 🍗 7 |
-| **Baked Cod Stew** | Raw Cod, Potato, Egg, Tomato | 1,5 min | 🍗 7 |
-| **Pasta with Mutton Chop** | Raw Mutton, Raw Pasta, Tomato Sauce | 1,5 min | 🍗 6 |
-| **Bone Broth** | Bone + Glow Berries, Brown Mushroom nebo Red Mushroom | 1 min | 🍗 4 |
-| **Hot Cocoa** *(Glass Bottle)* | Milk Bottle, Sugar, 2× Cocoa Beans | 1 min | odstraní špatné efekty |
-| **Apple Cider** *(Glass Bottle)* | 2× Apple, Sugar | 1 min | Absorpce na 1 min |
-| **Glow Berry Custard** *(Glass Bottle)* | Glow Berries, Milk Bottle, Egg, Sugar | 1 min | 🍗 3,5, krátce svítíš |
+| | |
+|---|---|
+| **Tomato Sauce** · 1 min · přísada<br>![Tomato Sauce](../obrazky/recepty/pot_tomato_sauce.png) | **Vegetable Soup** · 1,5 min · 🍗 5<br>![Vegetable Soup](../obrazky/recepty/pot_vegetable_soup.png) |
+| **Pasta with Meatballs** · 1,5 min · 🍗 6<br>![Pasta with Meatballs](../obrazky/recepty/pot_pasta_with_meatballs.png) | **Beef Stew** · 1,5 min · 🍗 6<br>![Beef Stew](../obrazky/recepty/pot_beef_stew.png) |
+| **Chicken Soup** · 1,5 min · 🍗 6<br>![Chicken Soup](../obrazky/recepty/pot_chicken_soup.png) | **Fish Stew (Raw Cod)** · 1,5 min · 🍗 6<br>![Fish Stew (Raw Cod)](../obrazky/recepty/pot_fish_stew_cod.png) |
+| **Fish Stew (Raw Salmon)** · 1,5 min · 🍗 6<br>![Fish Stew (Raw Salmon)](../obrazky/recepty/pot_fish_stew_salmon.png) | **Onion Soup** · 1,5 min · 🍗 6<br>![Onion Soup](../obrazky/recepty/pot_onion_soup.png) |
+| **Ratatouille** · 1,5 min · 🍗 5<br>![Ratatouille](../obrazky/recepty/pot_ratatouille.png) | **Noodle Soup** · 1,5 min · 🍗 7<br>![Noodle Soup](../obrazky/recepty/pot_noodle_soup.png) |
+| **Cabbage Rolls** *(bez nádoby)* · 1 min · 🍗 2,5<br>![Cabbage Rolls](../obrazky/recepty/pot_cabbage_rolls.png) | **Dumplings** *(bez nádoby)* · 1 min · 🍗 4<br>![Dumplings](../obrazky/recepty/pot_dumplings.png) |
+| **Pumpkin Soup** · 1,5 min · 🍗 7<br>![Pumpkin Soup](../obrazky/recepty/pot_pumpkin_soup.png) | **Baked Cod Stew** · 1,5 min · 🍗 7<br>![Baked Cod Stew](../obrazky/recepty/pot_baked_cod_stew.png) |
+| **Pasta with Mutton Chop** · 1,5 min · 🍗 6<br>![Pasta with Mutton Chop](../obrazky/recepty/pot_pasta_with_mutton_chop.png) | **Bone Broth (Glow Berries)** · 1 min · 🍗 4<br>![Bone Broth (Glow Berries)](../obrazky/recepty/pot_bone_broth_glow_berries.png) |
+| **Bone Broth (Brown Mushroom)** · 1 min · 🍗 4<br>![Bone Broth (Brown Mushroom)](../obrazky/recepty/pot_bone_broth_brown_mushroom.png) | **Bone Broth (Red Mushroom)** · 1 min · 🍗 4<br>![Bone Broth (Red Mushroom)](../obrazky/recepty/pot_bone_broth_red_mushroom.png) |
+| **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) | **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) |
+| **Glow Berry Custard** *(Glass Bottle)* · 1 min · 🍗 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |  |
 
 Po snědení ti zůstane miska nebo láhev.
 
@@ -183,47 +155,38 @@ Stačí dát suroviny kamkoliv do craftingu, na pozici nezáleží. Hotové jíd
 
 ### Burgery a sendviče
 
-| Jídlo | Suroviny | Nasytí |
-|---|---|---|
-| **Hamburger** | Bread, Beef Patty, Tomato | 🍗 6 |
-| **Cheeseburger** | Bread, Beef Patty, Cheese, Tomato | 🍗 7 |
-| **Bacon Sandwich** | Bread, Cooked Bacon, Tomato | 🍗 6 |
-| **Chicken Sandwich** | Bread, Cooked Chicken, Tomato | 🍗 7 |
-| **Egg Sandwich** | Bread, 2× Fried Egg | 🍗 5,5 |
-| **Grilled Cheese** | Bread, Cheese | 🍗 5 |
-| **Fried Cheese** | Bread, Cheese, Egg | 🍗 5,5 |
+| | |
+|---|---|
+| **Hamburger** · 🍗 6<br>![Hamburger](../obrazky/recepty/hamburger.png) | **Cheeseburger** · 🍗 7<br>![Cheeseburger](../obrazky/recepty/cheeseburger.png) |
+| **Bacon Sandwich** · 🍗 6<br>![Bacon Sandwich](../obrazky/recepty/bacon_sandwich.png) | **Chicken Sandwich** · 🍗 7<br>![Chicken Sandwich](../obrazky/recepty/chicken_sandwich.png) |
+| **Egg Sandwich** · 🍗 5,5<br>![Egg Sandwich](../obrazky/recepty/egg_sandwich.png) | **Grilled Cheese** · 🍗 5<br>![Grilled Cheese](../obrazky/recepty/grilled_cheese.png) |
+| **Fried Cheese** · 🍗 5,5<br>![Fried Cheese](../obrazky/recepty/fried_cheese.png) |  |
 
 ### Přísady
 
 Samy se nejí, vyrábí se z nich další jídla.
 
-| Přísada | Suroviny | Na co |
-|---|---|---|
-| **Wheat Dough** | 2× Wheat, Egg | Raw Pasta (krájení), Raw Pizza |
-| **Raw Pizza** | Wheat Dough, Tomato Sauce, Cheese, Tomato | upeč v peci na Pizzu |
+| | |
+|---|---|
+| **Wheat Dough** · na: Raw Pasta (krájení), Raw Pizza<br>![Wheat Dough](../obrazky/recepty/wheat_dough.png) | **Raw Pizza** · na: upeč v peci na Pizzu<br>![Raw Pizza](../obrazky/recepty/raw_pizza.png) |
 
 ### Hotová jídla
 
 Po snědení ti zůstane miska (u špízu klacek).
 
-| Jídlo | Suroviny | Nasytí |
-|---|---|---|
-| **Bacon and Eggs** | 2× Cooked Bacon, 2× Fried Egg, Bowl | 🍗 5 |
-| **Steak and Potatoes** | Steak, Baked Potato, Carrot, Bowl | 🍗 6 |
-| **Grilled Salmon** | 2× Cooked Salmon Slice, Sweet Berries, Carrot, Bowl | 🍗 7 |
-| **Roasted Mutton Chops** | 2× Cooked Mutton Chops, Beetroot, Baked Potato, Bowl | 🍗 7 |
-| **Fruit Salad** | Apple, 2× Melon Slice, 2× Sweet Berries, Pumpkin Slice, Bowl | 🍗 3, chvíli regenerace |
-| **Nether Salad** | Crimson Fungus, Warped Fungus, Bowl | 🍗 2,5, občas zamotá hlavu |
-| **Barbecue on a Stick** | Stick, Tomato, Onion, Cooked Chicken Cuts | 🍗 4 |
-| **Mixed Salad** | Cabbage, Tomato, Beetroot, Bowl | 🍗 3, chvíli regenerace |
-| **Stuffed Potato** | Baked Potato, Steak, Milk Bottle (láhev ti zůstane) | 🍗 5 |
+| | |
+|---|---|
+| **Bacon and Eggs** · 🍗 5 <br>![Bacon and Eggs](../obrazky/recepty/bacon_and_eggs.png) | **Steak and Potatoes** · 🍗 6 <br>![Steak and Potatoes](../obrazky/recepty/steak_and_potatoes.png) |
+| **Grilled Salmon** · 🍗 7 <br>![Grilled Salmon](../obrazky/recepty/grilled_salmon.png) | **Roasted Mutton Chops** · 🍗 7 <br>![Roasted Mutton Chops](../obrazky/recepty/roasted_mutton_chops.png) |
+| **Fruit Salad** · 🍗 3, chvíli regenerace <br>![Fruit Salad](../obrazky/recepty/fruit_salad.png) | **Nether Salad** · 🍗 2,5, občas zamotá hlavu <br>![Nether Salad](../obrazky/recepty/nether_salad.png) |
+| **Barbecue on a Stick** · 🍗 4 <br>![Barbecue on a Stick](../obrazky/recepty/barbecue_stick.png) | **Mixed Salad** · 🍗 3, chvíli regenerace <br>![Mixed Salad](../obrazky/recepty/mixed_salad.png) |
+| **Stuffed Potato** · 🍗 5 *(láhev ti zůstane)*<br>![Stuffed Potato](../obrazky/recepty/stuffed_potato.png) |  |
 
 ### Pití
 
-| Pití | Suroviny | Co dělá |
-|---|---|---|
-| 4× **Milk Bottle** | Milk Bucket, 4× Glass Bottle | jako mléko, odstraní všechny efekty |
-| **Melon Juice** | 4× Melon Slice, Sugar, Glass Bottle | vyléčí 2 ❤ |
+| | |
+|---|---|
+| 4× **Milk Bottle** · jako mléko, odstraní všechny efekty<br>![Milk Bottle](../obrazky/recepty/milk_bottle.png) | **Melon Juice** · vyléčí 2 ❤<br>![Melon Juice](../obrazky/recepty/melon_juice.png) |
 
 Další pití (Hot Cocoa, Apple Cider) se vaří v hrnci. Po vypití ti zůstane prázdná láhev.
 
@@ -233,22 +196,19 @@ Pití (i Oreo Milkshake) jde položit na stůl: **Shift + pravý klik** na horn�
 
 Celý koláč nakrájej na prkénku na 4 dílky. Každý dílek nasytí 🍗 1,5 a na 30 s tě zrychlí.
 
-| | Suroviny |
+| | |
 |---|---|
-| **Pie Crust** | 3× Wheat, Milk Bottle (láhev ti zůstane) |
-| **Apple Pie** | nahoře 3× Wheat, uprostřed 3× Apple, dole Sugar, Pie Crust, Sugar |
-| **Chocolate Pie** | nahoře 3× Cocoa Beans, uprostřed 3× Milk Bottle, dole Sugar, Pie Crust, Sugar |
-| **Sweet Berry Cheesecake** | nahoře 3× Sweet Berries, uprostřed 3× Milk Bottle, dole Pie Crust uprostřed |
+| **Pie Crust** *(láhev ti zůstane)*<br>![Pie Crust](../obrazky/recepty/pie_crust.png) | **Apple Pie** <br>![Apple Pie](../obrazky/recepty/apple_pie.png) |
+| **Chocolate Pie** <br>![Chocolate Pie](../obrazky/recepty/chocolate_pie.png) | **Sweet Berry Cheesecake** <br>![Sweet Berry Cheesecake](../obrazky/recepty/sweet_berry_cheesecake.png) |
 
 Na prkénku jde nakrájet i vanilla **Pumpkin Pie** (4 dílky) a **Cake** (7× Cake Slice, 🍗 1 a zrychlení na 20 s).
 
 ### Sladkosti
 
-| Sladkost | Suroviny | Nasytí |
-|---|---|---|
-| 8× **Sweet Berry Cookie** | 2× Wheat, Sweet Berries | 🍗 1 |
-| 8× **Honey Cookie** | 2× Wheat, Honey Bottle | 🍗 1 |
-| **Melon Popsicle** | 3× Melon Slice, Ice, Stick | 🍗 1,5, jde sníst i s plným hladem |
+| | |
+|---|---|
+| 8× **Sweet Berry Cookie** · 🍗 1<br>![Sweet Berry Cookie](../obrazky/recepty/sweet_berry_cookie.png) | 8× **Honey Cookie** · 🍗 1<br>![Honey Cookie](../obrazky/recepty/honey_cookie.png) |
+| **Melon Popsicle** · 🍗 1,5, jde sníst i s plným hladem<br>![Melon Popsicle](../obrazky/recepty/melon_popsicle.png) |  |
 
 ## Pizza
 
@@ -260,20 +220,19 @@ Na prkénku jde nakrájet i vanilla **Pumpkin Pie** (4 dílky) a **Cake** (7× C
 
 **Recept:** Cooked Chicken, Bread, Carrot, 2× Baked Potato, Bowl.
 
+![Roast Chicken recept](../obrazky/recepty/roast_chicken.png)
+
 1. Pečené kuře polož na zem.
 2. Pravým klikem ujídej: 4 dílky, každý 🍗 3. S plným hladem jíst nejde.
 3. Po posledním dílku zůstanou zbytky. Když je rozbiješ, dostaneš kosti. Nakousnuté kuře už sebrat nejde, rozbitím z něj padnou taky jen kosti.
 
 ## Oreo
 
-| Věc | Suroviny | Nasytí |
-|---|---|---|
-| 8× **Cocoa Cookie** | 2× Wheat, 2× Cocoa Beans | 🍗 1 |
-| 4× **Cream Filling** | Milk Bucket, Sugar, Bowl | přísada |
-| 2× **Oreo** | 2× Cocoa Cookie, Cream Filling (Bowl ti zůstane) | 🍗 1,5 |
-| **Oreo Milkshake** | Milk Bucket, 2× Oreo, Glass Bottle | 🍗 3 |
-| **Oreo Cheesecake** | Cheese, Cream Filling, 2× Oreo Crumbs, Sugar, Egg, Wheat (Bowl ti zůstane) | nakrájej na prkénku |
-| 4× **Oreo Cheesecake Slice** | nůž + Oreo Cheesecake | 🍗 2 |
+| | |
+|---|---|
+| 8× **Cocoa Cookie** · 🍗 1 <br>![Cocoa Cookie](../obrazky/recepty/cocoa_cookie.png) | 4× **Cream Filling** · přísada <br>![Cream Filling](../obrazky/recepty/cream_filling.png) |
+| 2× **Oreo** · 🍗 1,5 *(Bowl ti zůstane)*<br>![Oreo](../obrazky/recepty/cocoa_cream_cookie.png) | **Oreo Milkshake** · 🍗 3 <br>![Oreo Milkshake](../obrazky/recepty/cookies_and_cream_milkshake.png) |
+| **Oreo Cheesecake** · nakrájej na prkénku *(Bowl ti zůstane)*<br>![Oreo Cheesecake](../obrazky/recepty/cookies_and_cream_cheesecake.png) | 4× **Oreo Cheesecake Slice** · 🍗 2 <br>![Oreo Cheesecake Slice](../obrazky/recepty/cut_cookies_and_cream_cheesecake.png) |
 
 Cocoa Cookie, Oreo, Oreo Milkshake a Oreo Cheesecake Slice jdou sníst i s plným hladem.
 
