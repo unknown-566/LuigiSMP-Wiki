@@ -11,9 +11,6 @@ Zprávy se nemažou, takže není kam spěchat. Hráči si mezi sebou poštu pos
 
 Některé odměny jdou vyzvednout jen na určitém místě (třeba jen na SMP mapě), pokud to tak je, uvidíš to napsané přímo u zprávy.
 
-## Vyzvednout vše
+## Archiv
 
-```n/mail claimall
-```
-
-Nebo tlačítko **Vyzvednout vše** nahoře v seznamu pošty. Vyzvedne všechny odměny, které jdou vyzvednout tam, kde právě jsi: na SMP jen SMP odměny, v Rock Bottomu jen ty z Rock Bottomu. Do chatu ti vypíše, co jsi dostal (itemy i peníze), a pod tím řekne, jaké odměny čekají v jiném světě. Když ti dojde místo v inventáři, zprávy, které se nevešly, zůstanou nevyzvednuté a můžeš to zkusit znovu.
+Zprávy si můžeš uklidit čtverečkem vpravo vedle zprávy. Přesune ji do archivu, a tam ji stejný čtvereček zase vrátí. Mezi doručenými zprávami a archivem přepínáš čtverečkem úplně nahoře. Zprávy se tím nemažou.

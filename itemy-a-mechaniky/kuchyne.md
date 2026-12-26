@@ -2,6 +2,8 @@
 
 Vlastní jídla ve stylu Farmer's Delight: pěstuješ rajčata, krájíš nožem, pečeš, vaříš v hrnci a skládáš burgery. Názvy itemů na téhle stránce jsou stejné jako ve hře. Nasycení je ve stehýnkách 🍗 jako v liště hladu.
 
+Malá jídla (syrová i opečená slanina a plátky masa, vejce, zelenina, sušenky, plátky dortů a koláčů) sníš dvakrát rychleji než ostatní.
+
 Textury nožů, rajčat, hrnce a většiny jídel pochází z módu Farmer's Delight (vectorwing, licence MIT).
 
 ## Rychlý přehled
