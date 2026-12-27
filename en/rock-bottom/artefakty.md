@@ -63,7 +63,7 @@ charge value = effect × seal × quality × roll
 | **In the depths** | every 6 s while you're at least 30 blocks below the surface | +1 |
 | **On ore mined** | 12 % chance per ore tier (tier 1 = 12 %, tier 5 = 60 %, tier 9 = 100 %) | +1 |
 | **On mob kill** | every time, even if an Ability or Ultimate made the kill | +1 |
-| **On sword hit** | 60 % chance, at most 1× per second | +1 |
+| **On sword hit** <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> | 60 % chance, at most 1× per second | +1 |
 | **When a mob hits you** | 70 % chance, at most 1× per second | +1 |
 | **After an Ability** | when there's an enemy within 12 blocks | +2 |
 | **After an Ultimate** | when there's an enemy within 12 blocks | +6 |
@@ -80,8 +80,8 @@ The numbers are for **9★ and a 100 % roll** without a seal.
 | **Rich Ore** <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | Mining | +0.32 extra ore (decimals = chance of another piece) | when you mine an ore | 6 |
 | **Loot** <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | Mining | a killed mob gives +0.2 ore of its zone's tier | when you kill a mob | 6 |
 | **Ore Rescue** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line"> | Mining | you keep 10 % of your ore on a recall | on a recall, all charges at once, up to 75 % | 6 |
-| **Crushing Blow** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Combat | +18 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> damage to a hit | when you hit a mob with your sword, Ability or Ultimate (1 charge per mob) | 6 |
-| **Shockwave** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Combat | a sword hit also deals 6 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> to other mobs within 3 blocks | on a sword hit, when another mob is nearby | 10 |
+| **Crushing Blow** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Combat | +18 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> damage to a hit | when you hit a mob with your sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, Ability or Ultimate (1 charge per mob) | 6 |
+| **Shockwave** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Combat | a sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> hit also deals 6 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> to other mobs within 3 blocks | on a sword hit, when another mob is nearby | 10 |
 | **Ability Charge** <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | Combat | −3 s from your Ability's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
 | **Ultimate Charge** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line"> | Combat | −12 s from your Ultimate's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
 | **Healing** <img src="../obrazky/ikony/glistering_melon_slice.png" alt="" data-size="line"> | Survival | +3 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> | every second, when you're missing at least that much health | 5 |
@@ -118,7 +118,7 @@ So you choose between a single sphere with a set bonus and a mixed build.
 
 ## Slots
 
-You can equip up to **5 artifacts**. Slots unlock with **the best pickaxe you've ever had**, and you keep them after a rebirth:
+You can equip up to **5 artifacts**. Slots unlock with **the best pickaxe you've ever had** <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, and you keep them after a rebirth:
 
 | Pickaxe | Slots |
 |---|---|
@@ -148,6 +148,6 @@ Tested in a gameplay simulator (12★, 100 % roll). The results compare ore inco
 |---|---|---|---|
 | **Beginner** | 1 slot | Oxygen · Always · Balance | longer trips, ~+10 % ore |
 | **Deep miner** | mining in the core | Rich Ore · Always · Preparation, Oxygen · In the depths · Reserve, Healing · In a crisis · Balance, Rich Ore · On ore mined · Might, Ore Rescue · Always · Reserve | ~×2 ore, almost no deaths |
-| **Loot hunter** | you fight a lot | Loot · On mob kill · Might, Shockwave · On sword hit · Balance, Ability Charge · After an Ability · Gamble, Shield · When a mob hits you · Reserve, Healing · In a crisis · Balance | a fighter who hardly mines earns as much as a miner |
+| **Loot hunter** | you fight a lot | Loot · On mob kill · Might, Shockwave · On sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> hit · Balance, Ability Charge · After an Ability · Gamble, Shield · When a mob hits you · Reserve, Healing · In a crisis · Balance | a fighter who hardly mines earns as much as a miner |
 | **Tank** | dangerous zones | Shield · When a mob hits you · Balance, Healing · When a mob hits you · Reserve, Healing · In a crisis · Gamble, Ore Rescue · Always · Preparation, Oxygen · In the depths · Balance | half the deaths, ~×2 ore |
 | **Party support** | you play in a party | everything with Echo: Healing, Oxygen, Shield, Rich Ore, Ore Rescue | helps you and the party members around you |

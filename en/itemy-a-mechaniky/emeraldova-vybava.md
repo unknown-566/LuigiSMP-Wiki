@@ -1,6 +1,6 @@
 # Emerald gear
 
-An upgrade for iron gear. At a **smithing table** <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> you turn an iron tool or armor piece into an emerald one. It's **a bit stronger than iron and weaker than diamond**, and each piece has **its own bonus** that neither diamond nor netherite has.
+An upgrade for iron gear. At a **smithing table** <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> you turn an iron tool <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> or armor piece <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line"> into an emerald one. It's **a bit stronger than iron and weaker than diamond**, and each piece has **its own bonus** that neither diamond nor netherite has.
 
 ## How to make it
 
@@ -9,7 +9,7 @@ Each piece needs three things in a smithing table <img src="../obrazky/ikony/smi
 | Slot | What goes there |
 |---|---|
 | Template | **Emerald Upgrade** <img src="../obrazky/ikony/nx_emerald_upgrade.png" alt="" data-size="line"> |
-| Item | an iron tool, sword or armor piece |
+| Item | an iron tool <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> or armor piece <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line"> |
 | Material | **Magic Core** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line"> |
 
 * The template and the Magic Core <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line"> are both **used up**, so a full set (9 pieces) needs nine of each.
@@ -80,11 +80,11 @@ For comparison, an iron sword <img src="../obrazky/ikony/iron_sword.png" alt="" 
 | Diamond <img src="../obrazky/ikony/diamond_chestplate.png" alt="" data-size="line"> | 20 | 8 |
 | Netherite <img src="../obrazky/ikony/netherite_chestplate.png" alt="" data-size="line"> | 20 | 12 |
 
-You can mix pieces too, for example netherite armor <img src="../obrazky/ikony/netherite_boots.png" alt="" data-size="line"> with emerald leggings if you want to walk up steps without jumping.
+You can mix pieces too, for example netherite armor <img src="../obrazky/ikony/netherite_boots.png" alt="" data-size="line"> with emerald leggings <img src="../obrazky/ikony/nx_emerald_leggings.png" alt="" data-size="line"> if you want to walk up steps without jumping.
 
 ## Advancements
 
 | Advancement | What for |
 |---|---|
-| **Etched Squiggles** | make your first emerald piece |
-| **Green Armor** | have all 4 pieces of emerald armor on you |
+| **Etched Squiggles** | make your first emerald piece <img src="../obrazky/ikony/nx_emerald_pickaxe.png" alt="" data-size="line"> |
+| **Green Armor** | have all 4 pieces of emerald armor <img src="../obrazky/ikony/nx_emerald_chestplate.png" alt="" data-size="line"> on you |

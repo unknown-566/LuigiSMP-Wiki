@@ -18,15 +18,15 @@ You start a minigame at its NPC in the Halloween lobby. **The first click shows 
 
 ## Pumpkin Hunt
 
-Pumpkins fly around you and you shoot them with a bow <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (infinite arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). The game lasts **60 seconds**.
+Pumpkins <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> fly around you and you shoot them with a bow <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (infinite arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). The game lasts **60 seconds**.
 
 | Pumpkin | Points |
 |---|---|
 | carved pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +1 |
 | plain pumpkin <img src="../obrazky/ikony/pumpkin.png" alt="" data-size="line"> | −1 |
-| glowing golden pumpkin | +4 |
+| glowing golden pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +4 |
 
-**Combo:** every 5 hits in a row add +1 point to each following hit (up to +3). A miss or a −1 pumpkin ends the combo.
+**Combo:** every 5 hits in a row add +1 point to each following hit (up to +3). A miss or a −1 pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> ends the combo.
 
 **Reward:** 1 Candy per point.
 
@@ -54,7 +54,7 @@ From round 4 there are **twists**. They get more frequent, and in higher rounds 
 | Darkness | you go blind at the end of the countdown and have to remember where the color is |
 | Two colors | you survive on either of them |
 | Reshuffle | the floor is shuffled again halfway through the countdown |
-| Vanishing tiles | some tiles of the right color are matte (terracotta), and those vanish too |
+| Vanishing tiles | some tiles of the right color are matte (terracotta <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">), and those vanish too |
 | Flash | the color shows for only half a second |
 | Delay | the color is announced halfway through the countdown |
 | False alarm | the announced color changes to another one halfway through the countdown |
@@ -67,13 +67,13 @@ No abilities here, only quick reactions.
 
 ## Jack-o'-Boom
 
-Hot potato with a pumpkin for 3-12 players.
+Hot potato with a pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> for 3-12 players.
 
 1. You wait at the spawn, and once there are enough players a 20 s countdown runs. Then everyone scatters around the arena.
-2. A roulette picks who gets the **pumpkin on their head**. The holder glows and is faster.
-3. **Hit another player to pass the pumpkin on.** Whoever just got it can't pass it for 0.6 s.
-4. The pumpkin ticks faster and faster and then **explodes**. The one holding it is out and watches as a spectator.
-5. The next pumpkin has a shorter fuse (30 s, 18 s, 16 s... down to 8 s) and the roulette is faster.
+2. A roulette picks who gets the **pumpkin on their head** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line">. The holder glows and is faster.
+3. **Hit another player to pass the pumpkin on.** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> Whoever just got it can't pass it for 0.6 s.
+4. The pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> ticks faster and faster and then **explodes**. The one holding it is out and watches as a spectator.
+5. The next pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> has a shorter fuse (30 s, 18 s, 16 s... down to 8 s) and the roulette is faster.
 6. The last one left wins.
 
 Everyone has a **double jump** (2× space).
@@ -91,7 +91,7 @@ Spleef for 4-9 players on several floors.
 
 | Ability | What it does | Cooldown |
 |---|---|---|
-| Feather | dashes you where you're looking | 8 s |
+| Feather <img src="../obrazky/ikony/feather.png" alt="" data-size="line"> | dashes you where you're looking | 8 s |
 | Pumpkin Bomb | throw it, and the 3×3 floor where it lands vanishes | 20 s |
 | Knockback Bat | your hit knocks an opponent away | 10 s |
 | Ghost | 3 s of invisibility | 25 s |
@@ -112,14 +112,14 @@ Hunters are faster, have a **double jump** (2× space), and a red beam above the
 
 | Role | Ability | What it does | Cooldown |
 |---|---|---|---|
-| Hider | Feather | dash | 15 s |
+| Hider | Feather <img src="../obrazky/ikony/feather.png" alt="" data-size="line"> | dash | 15 s |
 | Hider | Swap (2×) | the camera moves high above you, you scroll between your decoys and right click to move to the one you picked (the decoy disappears). Meanwhile your body stays where it is and a hunter can catch you. Left click or 15 s = cancel, and the use isn't spent | – |
 | Hider | Decoy | a figure with your skin and name that lasts until the end of the game, a hunter's hit destroys it. Up to 3 alive at once | 40 s |
 | Hider | Ghost | 4 s of invisibility | once per game |
 | Hunter | Leap | lunges forward | 10 s |
 | Hunter | Scream | all hiders and decoys glow for 3 s | 45 s |
 | Hunter | Trap (2×) | an invisible trap, a hider who steps in it stops and glows | – |
-| Caught hunter | Leap and Compass | the compass points to the nearest hider | – |
+| Caught hunter | Leap and Compass <img src="../obrazky/ikony/compass.png" alt="" data-size="line"> | the compass points to the nearest hider | – |
 
 **Rewards:**
 

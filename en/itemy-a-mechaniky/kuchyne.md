@@ -2,7 +2,7 @@
 
 Custom food in the style of Farmer's Delight: you grow tomatoes <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, cut with a knife <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, bake, cook in a pot <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> and put burgers together. Item names on this page are the same as in the game. Hunger is counted in drumsticks <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line">, like in the hunger bar.
 
-You eat small foods (raw and cooked bacon and meat slices, eggs, vegetables, cookies, slices of cake and pie) twice as fast as the rest.
+You eat small foods (raw and cooked bacon <img src="../obrazky/ikony/nx_cooked_bacon.png" alt="" data-size="line"> and meat slices, eggs <img src="../obrazky/ikony/egg.png" alt="" data-size="line">, vegetables, cookies <img src="../obrazky/ikony/cookie.png" alt="" data-size="line">, slices of cake <img src="../obrazky/ikony/nx_cake_slice.png" alt="" data-size="line"> and pie) twice as fast as the rest.
 
 The textures for the knives <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, tomatoes <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, the pot <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> and most of the food come from the Farmer's Delight mod (vectorwing, MIT licence).
 
@@ -11,7 +11,7 @@ The textures for the knives <img src="../obrazky/ikony/nx_iron_knife.png" alt=""
 | What | Where |
 |---|---|
 | Tomato seeds <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | sniffer, wandering trader, village chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, squirrels, farmer |
-| Cabbage <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> and onions <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | the coast, the Allium <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> flower, tilling with a hoe, trader, chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, farmer |
+| Cabbage <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> and onions <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | the coast, the Allium <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> flower, tilling with a hoe <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line">, trader, chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, farmer |
 | Cutting | a knife <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line"> on a cutting board <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> |
 | Baking | furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line">, campfire <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
 | Cooking | a pot <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> on a campfire <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
@@ -29,7 +29,7 @@ The textures for the knives <img src="../obrazky/ikony/nx_iron_knife.png" alt=""
 
 You cut food on a **Cutting Board** <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line">.
 
-**Recipe:** two rows, each with a Stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> and 2 planks (any kind, the picture cycles through them):
+**Recipe:** two rows, each with a Stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> and 2 planks <img src="../obrazky/ikony/oak_planks.png" alt="" data-size="line"> (any kind, the picture cycles through them):
 
 ![Cutting Board recipe](../obrazky/recepty/cutting_board.gif)
 
@@ -57,7 +57,7 @@ To take the ingredient back, right click with an empty hand. If you break the bo
 | Source | How |
 |---|---|
 | **Sniffer** | when it digs something up, it sometimes digs up a tomato seed <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> too |
-| **Wandering trader** | some of them sell seeds, 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> for 3 |
+| **Wandering trader** | some of them sell seeds <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line">, 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> for 3 |
 | **Chests** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | in village houses and shipwreck supplies |
 | **Wild squirrel** | may drop a seed |
 | **Tamed squirrel** | sometimes brings you a seed by itself |
@@ -100,7 +100,7 @@ You plant the onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="l
 |---|---|---|
 | **The coast** | grass or ferns near sand or water, at sea level: a chance for Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
 | **Allium** <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> | | picking an Allium flower (onions <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> belong to the same genus) sometimes gives an onion too |
-| **Tilling with a hoe** | | when you turn grass or dirt into farmland in a meadow, plains or forest, you sometimes dig up a wild onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
+| **Tilling with a hoe** <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line"> | | when you turn grass <img src="../obrazky/ikony/grass_block.png" alt="" data-size="line"> or dirt <img src="../obrazky/ikony/dirt.png" alt="" data-size="line"> into farmland in a meadow, plains or forest, you sometimes dig up a wild onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
 | **Chests** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | shipwreck supplies, village houses | village houses |
 | **Wandering trader** | some sell 3 seeds for 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | some sell 4 onions <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> for 1 Emerald |
 | **Farmer** | same as tomatoes <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> (Apprentice) | same as tomatoes (Apprentice) |
@@ -147,7 +147,7 @@ If you break the pot <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-
 | **Bone Broth** (Glow Berries, Brown Mushroom or Red Mushroom), 1 min, <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line"> 4<br>![Bone Broth](../obrazky/recepty/pot_bone_broth.gif) | **Hot Cocoa** *(Glass Bottle)*, 1 min, removes bad effects<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) |
 | **Apple Cider** *(Glass Bottle)*, 1 min, Absorption for 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) | **Glow Berry Custard** *(Glass Bottle)*, 1 min, <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line"> 3.5, you glow for a moment<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |
 
-You keep the bowl or bottle after eating.
+You keep the bowl <img src="../obrazky/ikony/bowl.png" alt="" data-size="line"> or bottle <img src="../obrazky/ikony/glass_bottle.png" alt="" data-size="line"> after eating.
 
 ## Crafting
 
@@ -172,7 +172,7 @@ You don't eat these on their own, you make other food from them.
 
 ### Ready meals
 
-You keep the bowl after eating (or the stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> from the barbecue).
+You keep the bowl <img src="../obrazky/ikony/bowl.png" alt="" data-size="line"> after eating (or the stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> from the barbecue).
 
 | | |
 |---|---|
@@ -212,7 +212,7 @@ The board <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="lin
 
 ## Pizza
 
-1. Place the **Pizza** <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> on the ground like a cake.
+1. Place the **Pizza** <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> on the ground like a cake <img src="../obrazky/ikony/cake.png" alt="" data-size="line">.
 2. Right click to eat it slice by slice: 4 slices, <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line"> 2.5 each. You can't eat when you're full.
 3. You can break a half-eaten pizza, pick it up (Pizza 3/4 <img src="../obrazky/ikony/nx_pizza_3.png" alt="" data-size="line">, 1/2, 1/4) and place it somewhere else.
 

@@ -18,15 +18,15 @@ Minihry spustíš u NPC v Halloween lobby. **První klik ukáže pravidla, druh�
 
 ## Pumpkin Hunt
 
-Kolem tebe létají dýně a ty je střílíš lukem <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (nekonečné šípy <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). Hra trvá **60 sekund**.
+Kolem tebe létají dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> a ty je střílíš lukem <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (nekonečné šípy <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). Hra trvá **60 sekund**.
 
 | Dýně | Body |
 |---|---|
 | vyřezávaná dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +1 |
 | obyčejná dýně <img src="../obrazky/ikony/pumpkin.png" alt="" data-size="line"> | −1 |
-| svítící zlatá dýně | +4 |
+| svítící zlatá dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +4 |
 
-**Kombo:** každých 5 zásahů v řadě přidá +1 bod ke každému dalšímu zásahu (max. +3). Minutí nebo dýně za −1 kombo zruší.
+**Kombo:** každých 5 zásahů v řadě přidá +1 bod ke každému dalšímu zásahu (max. +3). Minutí nebo dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> za −1 kombo zruší.
 
 **Odměna:** 1 Bonbón za bod.
 
@@ -54,7 +54,7 @@ Od 4. kola přicházejí **zrady**, čím dál častěji a od vyšších kol i v
 | Tma | na konci odpočtu oslepneš, musíš si pamatovat, kde barva je |
 | Dvě barvy | přežiješ na kterékoliv z obou |
 | Přebarvení | v půlce odpočtu se podlaha znovu zamíchá |
-| Mizející dlaždice | část dlaždic správné barvy je matná (terakota), ty zmizí taky |
+| Mizející dlaždice | část dlaždic správné barvy je matná (terakota <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">), ty zmizí taky |
 | Záblesk | barva se ukáže jen na půl vteřiny |
 | Zpoždění | barva se ohlásí až v půlce odpočtu |
 | Falešný poplach | v půlce odpočtu se ohlášená barva změní na jinou |
@@ -67,13 +67,13 @@ Od 4. kola přicházejí **zrady**, čím dál častěji a od vyšších kol i v
 
 ## Jack-o'-Boom
 
-Horká dýně pro 3-12 hráčů.
+Horká dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> pro 3-12 hráčů.
 
 1. Čekáš na spawnu, od dost hráčů běží 20 s odpočet. Pak se všichni rozeběhnou po aréně.
-2. Ruleta vybere, kdo dostane **dýni na hlavu**. Nosič svítí a je rychlejší.
-3. **Úderem dýni předáš** jinému hráči. Kdo ji právě dostal, nemůže ji 0,6 s předat dál.
-4. Dýně tiká čím dál rychleji a pak **vybuchne**. Kdo ji drží, vypadává a dívá se jako spectator.
-5. Další dýně má kratší rozbušku (30 s, 18 s, 16 s… až 8 s) a ruleta je rychlejší.
+2. Ruleta vybere, kdo dostane **dýni na hlavu** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line">. Nosič svítí a je rychlejší.
+3. **Úderem dýni předáš** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> jinému hráči. Kdo ji právě dostal, nemůže ji 0,6 s předat dál.
+4. Dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> tiká čím dál rychleji a pak **vybuchne**. Kdo ji drží, vypadává a dívá se jako spectator.
+5. Další dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> má kratší rozbušku (30 s, 18 s, 16 s… až 8 s) a ruleta je rychlejší.
 6. Vyhrává poslední, kdo zůstane.
 
 Všichni mají **dvojskok** (2× mezerník).
@@ -91,7 +91,7 @@ Spleef pro 4-9 hráčů na několika patrech.
 
 | Schopnost | Co dělá | Cooldown |
 |---|---|---|
-| Pírko | odraz tam, kam se díváš | 8 s |
+| Pírko <img src="../obrazky/ikony/feather.png" alt="" data-size="line"> | odraz tam, kam se díváš | 8 s |
 | Dýňová bomba | hodíš ji a podlaha 3×3, kam dopadne, zmizí | 20 s |
 | Odpal | úder odhodí soupeře | 10 s |
 | Duch | 3 s neviditelnost | 25 s |
@@ -112,14 +112,14 @@ Lovci jsou rychlejší, mají **dvojskok** (2× mezerník) a od začátku lovu n
 
 | Role | Schopnost | Co dělá | Cooldown |
 |---|---|---|---|
-| Schovávač | Pírko | odraz | 15 s |
+| Schovávač | Pírko <img src="../obrazky/ikony/feather.png" alt="" data-size="line"> | odraz | 15 s |
 | Schovávač | Výměna (2×) | kamera se přesune vysoko nad tebe, kolečkem myši přepínáš mezi svými návnadami a pravým klikem se na vybranou přeneseš (návnada zmizí). Tvoje tělo zatím stojí na místě a lovec tě může chytit. Levý klik nebo 15 s = zrušit, použití se pak nespotřebuje | — |
 | Schovávač | Návnada | postava s tvým skinem a jménem, vydrží do konce hry, úder lovce ji zničí. Naživu max 3 naráz | 40 s |
 | Schovávač | Duch | 4 s neviditelnost | jednou za hru |
 | Lovec | Skok | výpad dopředu | 10 s |
 | Lovec | Výkřik | všichni schovávači i návnady na 3 s svítí | 45 s |
 | Lovec | Past (2×) | neviditelná past, schovávač v ní se zastaví a svítí | — |
-| Chycený lovec | Skok a Kompas | kompas míří na nejbližšího schovávače | — |
+| Chycený lovec | Skok a Kompas <img src="../obrazky/ikony/compass.png" alt="" data-size="line"> | kompas míří na nejbližšího schovávače | — |
 
 **Odměny:**
 

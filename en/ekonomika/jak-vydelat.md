@@ -42,13 +42,13 @@ Advancements you finished earlier are paid out **all at once** when you first jo
 
 The **Buyer** at spawn pays you for items. Click them (or type `/buyer` within 5 blocks), put your items in the menu, see how much you'd get, and click **Sell**. Anything the Buyer doesn't take comes back to you.
 
-The Buyer takes almost everything you can get in survival: raw materials, blocks, plants, flowers, food, tools, armor, and rare things like elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> or music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
+The Buyer takes almost everything you can get in survival: raw materials, blocks, plants, flowers <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, food, tools <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, armor <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line">, and rare things like elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> or music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
 
 **Prices:**
-- Raw materials (ores, wood, flowers, farmed food...) have a fixed price. Ores mined with Silk Touch cost as much as what they would have dropped.
-- Oxidized and waxed copper costs the same as plain copper, and concrete the same as concrete powder.
+- Raw materials (ores, wood, flowers <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, farmed food...) have a fixed price. Ores mined with Silk Touch cost as much as what they would have dropped.
+- Oxidized and waxed copper costs the same as plain copper, and concrete <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> the same as concrete powder.
 - Crafted items are priced by the materials in their recipe, always the **cheapest** recipe. So you can't make money just by crafting.
-- Tools and armor: the more worn, the cheaper.
+- Tools <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> and armor <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line">: the more worn, the cheaper.
 - The Buyer **doesn't take** named items, enchanted items, custom items, potions <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchanted books <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> or filled shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 
 **To check a price**, use `/value` (item in hand), look in the sell menu, which shows what you'd get, or open the [Price list](cenik-vykupu.md) with everything in it.

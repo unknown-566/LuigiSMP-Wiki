@@ -11,7 +11,7 @@ Vlastní grafická jmenovka nad hlavou tvé postavy, místo obyčejného vanilla
 
 Otevře menu se všemi nameplaty:
 
-* **Starry Sky**: zdarma, odemkne se za splnění úplně všech advancementů (vanilla i vlastní LuigiSMP). Rock Bottom advancementy a easter eggy se nepočítají, u Sbírky z jukeboxu stačí disky bez Spider Dance <img src="../obrazky/ikony/nx_spider_dance_disc.png" alt="" data-size="line">.
+* **Starry Sky**: zdarma, odemkne se za splnění úplně všech advancementů (vanilla i vlastní LuigiSMP). Rock Bottom advancementy a easter eggy se nepočítají, u Sbírky z jukeboxu <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> stačí disky bez Spider Dance <img src="../obrazky/ikony/nx_spider_dance_disc.png" alt="" data-size="line">.
 * **Banner**: koupíš za $10 000.
 * **Oak Sign** <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line">: koupíš za $50 000.
 * **Donator**: jen pro VIP. Když VIP skončí, jmenovka se sama sundá.

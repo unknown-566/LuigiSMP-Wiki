@@ -8,7 +8,7 @@ The mine has its own mobs with their own models: spiders, skeletons and goblins 
 
 There's no timer that sends mobs to everyone at once. Instead, the mine **notices you**: every player has their own invisible **threat meter**.
 
-1. **The meter fills up.** Each ore you mine adds **5 + 1.5 × the ore's tier** (coal 6.5, tier 5 12.5, tier 9 18.5). It also fills slowly just because you're in the mine: **+1.2 per second**, even when you aren't mining.
+1. **The meter fills up.** Each ore you mine adds **5 + 1.5 × the ore's tier** (coal <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> 6.5, tier 5 12.5, tier 9 18.5). It also fills slowly just because you're in the mine: **+1.2 per second**, even when you aren't mining.
 2. **When it's full, a group comes.** The limit is around **100 points**, a bit different each time (80–120), so you can't count it down exactly. After a group, the meter starts again almost from zero (0–20).
 3. **At least a 15 second break.** Two groups never come at you faster than that.
 4. **The meter only runs during a trip**: from the first ore you mine until you're back on the surface, where it resets.
@@ -100,7 +100,7 @@ A mob's attacks aren't all the same: a light one deals about half the hit, a hea
 ```
 /mboss
 ```
-A weekly boss like in Genshin. Alone or with up to three others you face the **Tower Skeleton**, an armored skeleton warrior with a shield you have to break first. At low health he throws the shield away and goes into a more aggressive phase with a cursed sword.
+A weekly boss like in Genshin. Alone or with up to three others you face the **Tower Skeleton**, an armored skeleton warrior with a shield <img src="../obrazky/ikony/shield.png" alt="" data-size="line"> you have to break first. At low health he throws the shield away and goes into a more aggressive phase with a cursed sword.
 
 `/mboss` (or the **Boss** button in `/mp`) opens a menu with the difficulties, the rewards, your party and a **Start** button.
 
@@ -113,7 +113,7 @@ A weekly boss like in Genshin. Alone or with up to three others you face the **T
 
 After every fight, won or lost, chat shows a **summary**: how long it lasted, and for each player the damage dealt to the boss (with the share in %), skeleton kills, deaths and respawns.
 
-In the arena you have **the same inventory as in the mine**: your sword, Abilities, Ultimates, upgrades and artifacts work the same. You can only drop food, just like in the mine.
+In the arena you have **the same inventory as in the mine**: your sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, Abilities, Ultimates, upgrades and artifacts work the same. You can only drop food, just like in the mine.
 
 ### Skeleton waves
 
@@ -130,7 +130,7 @@ Skeletons in the arena don't give ore.
 
 ### The boss's dash
 
-While he has his shield, the boss sometimes charges at you. Anyone in his way is hit and sent flying. A wall stops him.
+While he has his shield <img src="../obrazky/ikony/shield.png" alt="" data-size="line">, the boss sometimes charges at you. Anyone in his way is hit and sent flying. A wall stops him.
 
 ### Difficulties
 

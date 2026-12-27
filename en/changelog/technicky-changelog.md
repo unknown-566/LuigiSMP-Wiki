@@ -9,10 +9,10 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 ## 2.8.0016, 29 October 2026
 
 ### Changes
-* **The Buyer takes about 500 more items:** flowers, leaves, grass, moss, vines, corals, amethyst crystals, sculk, Nether plants and blocks, ores mined with Silk Touch (priced by what they drop), buckets <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> of water, lava, milk and fish, heads, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherds, trim templates, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> and horse armor.
-* **Buyer, colored items:** now that flowers and dyes have a price, the Buyer also takes colored wool, glass, terracotta, concrete, beds <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, candles and shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> in every color.
-* **Buyer, copper and concrete:** oxidized and waxed copper costs the same as plain copper, and concrete the same as concrete powder.
-* **Buyer, cake:** a fixed price of $3.
+* **The Buyer takes about 500 more items:** flowers <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, leaves, grass, moss, vines, corals, amethyst crystals, sculk, Nether plants and blocks, ores mined with Silk Touch (priced by what they drop), buckets <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> of water, lava, milk and fish, heads <img src="../obrazky/ikony/skeleton_skull.png" alt="" data-size="line">, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherds, trim templates, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> and horse armor.
+* **Buyer, colored items:** now that flowers and dyes have a price, the Buyer also takes colored wool <img src="../obrazky/ikony/white_wool.png" alt="" data-size="line">, glass <img src="../obrazky/ikony/glass.png" alt="" data-size="line">, terracotta <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">, concrete <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line">, beds <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, candles <img src="../obrazky/ikony/candle.png" alt="" data-size="line"> and shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> in every color.
+* **Buyer, copper and concrete:** oxidized and waxed copper costs the same as plain copper, and concrete <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> the same as concrete powder.
+* **Buyer, cake:** <img src="../obrazky/ikony/cake.png" alt="" data-size="line"> a fixed price of $3.
 
 ### Fixes
 * **Buyer, stripped wood:** the Buyer didn't take stripped logs and wood at all, even though they were supposed to have a price.
@@ -100,7 +100,7 @@ See [Halloween minigames](../halloween/minihry.md) and [Profile](../hrani/profil
 ### Changes
 * **Color Fury:** twists come more often in higher rounds, and from round 10 several at once.
 * **Pumpkin Infection:** rewards are about 4× higher (surviving 1 per 6 s up to 120, winning +120, a catch +20, an active hunter +20, first hunter +40). The player radar in Xaero's Minimap is turned off during the game.
-* **Pumpkin Hunt:** the glowing golden pumpkin gives 4 points (was 3).
+* **Pumpkin Hunt:** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> the glowing golden pumpkin gives 4 points (was 3).
 
 See [Halloween minigames](../halloween/minihry.md).
 
@@ -115,8 +115,8 @@ See [Halloween minigames](../halloween/minihry.md).
 
 ### Changes
 * **Pumpkin Infection:** the border starts closing in after 4 minutes of the hunt (was 7). A decoy is a figure with your skin, and when it glows it has the same outline as a player. Scream lights up decoys too.
-* **Color Fury:** the tiles that won't hold during the "Vanishing tiles" twist are matte (terracotta). The bonus for every 10 rounds is +2 Candies (was +5).
-* **Jukebox Collection:** the Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> disc counts towards it too.
+* **Color Fury:** the tiles that won't hold during the "Vanishing tiles" twist are matte (terracotta <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">). The bonus for every 10 rounds is +2 Candies (was +5).
+* **Jukebox Collection:** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> the Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> disc counts towards it too.
 
 See [Halloween minigames](../halloween/minihry.md).
 
@@ -125,7 +125,7 @@ See [Halloween minigames](../halloween/minihry.md).
 ## 2.8.0009, 11 October 2026
 
 ### New
-* **Halloween 2026** (11 October to 2 November): a Halloween lobby with an NPC at spawn, a pumpkin hunt, Candies, 3 stalls and 5 minigames. When you first join, you get a book <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> about the event and 25 Candies in `/mail` (claim them in the Halloween lobby). Finding all the pumpkins sends the **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> music disc to `/mail`. See [Event overview](../halloween/prehled.md).
+* **Halloween 2026** (11 October to 2 November): a Halloween lobby with an NPC at spawn, a pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> hunt, Candies, 3 stalls and 5 minigames. When you first join, you get a book <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> about the event and 25 Candies in `/mail` (claim them in the Halloween lobby). Finding all the pumpkins sends the **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> music disc to `/mail`. See [Event overview](../halloween/prehled.md).
 
 ### Changes
 * **Halloween worlds:** no graves are made. You can only sit (on players too) in the Halloween lobby.
@@ -229,7 +229,7 @@ See [Halloween minigames](../halloween/minihry.md).
 
 ### Changes
 * **Rock Bottom, mobs:** health and hit strength depend on the mob's role and zone instead of the ore tier. Roles in zone 1: grunt 12 HP / 2.5, shooter 9–10 / 2, trap and poison 10 / 1.5, healer 12 / 2, **Goblin Assassin 11 / 4** (fast, fragile), **Goblin Warrior 24 / 3.5** (tank), elites 36–40 / 4.5. Zones: health ×1.0 / 1.5 / 2.1 / 2.8, hit ×1.0 / 1.2 / 1.45 / 1.7. The Assassin has less health than the Warrior in every zone, and elites are the strongest.
-* **Rock Bottom, swords:** damage 4, 4.5, 5, 6, 6.5, 7, 8 (tiers 1–7). The gold sword used to deal only 4 and was weaker than the iron one. Swords are swapped by themselves and keep their tier.
+* **Rock Bottom, swords:** <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> damage 4, 4.5, 5, 6, 6.5, 7, 8 (tiers 1–7). The gold sword used to deal only 4 and was weaker than the iron one. Swords are swapped by themselves and keep their tier.
 * **Rock Bottom:** item frames <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> and paintings <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> can't be broken, and you can't take an item out of a frame, put one in or rotate it.
 * **Upgraded chests:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> the line "Polož a klikni pro otevření" (Place and click to open) is gone from the description.
 

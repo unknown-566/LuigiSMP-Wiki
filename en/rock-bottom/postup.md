@@ -13,7 +13,7 @@ You start again from nothing, but each rebirth **permanently raises the price yo
 
 ### What you need
 
-* the **Netherite pickaxe and sword** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> unlocked (you don't have to be holding them),
+* the **Netherite pickaxe and sword** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> <img src="../obrazky/ikony/netherite_sword.png" alt="" data-size="line"> unlocked (you don't have to be holding them),
 * at least **80 % of all upgrade levels** bought (73 of 91),
 * the **rebirth price** on you (table below). All your money disappears either way, the price is only a condition.
 
@@ -21,11 +21,11 @@ You start again from nothing, but each rebirth **permanently raises the price yo
 
 * all your **upgrades**,
 * all your **money**,
-* your **pickaxe and sword** (back to wooden, level 1).
+* your **pickaxe and sword** <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (back to wooden, level 1).
 
 ### What you keep
 
-Statistics and leaderboards, **artifacts and fragments**, **Abilities and Ultimates**, gacha (pity, collection, history), boss progress and advancements. The best pickaxe you've ever had still decides how many artifact slots you have.
+Statistics and leaderboards, **artifacts and fragments**, **Abilities and Ultimates**, gacha (pity, collection, history), boss progress and advancements. The best pickaxe <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> you've ever had still decides how many artifact slots you have.
 
 ### What you get
 
@@ -53,7 +53,7 @@ It's a long-term goal, not a one-off gamble. Thanks to the bonus, the next round
 ```
 /artifacts
 ```
-Artifacts are **passive abilities that collect charges**. You put each one together from **3 fragments**: a **Trigger** (when charges come), an **Effect** (what one charge does) and a **Seal** (how it's shaped). A charge is used by itself when it's useful, and it never expires. Fragments drop from the gacha and are combined in the Forge. The **Smuggler** (`/miningpasak`) swaps 3 others for the one you're missing. You can equip up to 5 artifacts. A better pickaxe unlocks more slots, and you keep them after a rebirth.
+Artifacts are **passive abilities that collect charges**. You put each one together from **3 fragments**: a **Trigger** (when charges come), an **Effect** (what one charge does) and a **Seal** (how it's shaped). A charge is used by itself when it's useful, and it never expires. Fragments drop from the gacha and are combined in the Forge. The **Smuggler** (`/miningpasak`) swaps 3 others for the one you're missing. You can equip up to 5 artifacts. A better pickaxe <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> unlocks more slots, and you keep them after a rebirth.
 
 All the triggers, effects, seals and numbers are on their own page, **[Artifacts](artefakty.md)**.
 
@@ -62,9 +62,9 @@ All the triggers, effects, seals and numbers are on their own page, **[Artifacts
 ```
 /loadout
 ```
-A combat system on top of your sword. It **only works against mobs** and doesn't affect mining.
+A combat system on top of your sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">. It **only works against mobs** and doesn't affect mining.
 
-* Right click with the sword to use your **Ability** (shorter cooldown).
+* Right click with the sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> to use your **Ability** (shorter cooldown).
 * Sneak + right click to use your **Ultimate** (stronger, long cooldown).
 * 2 slots (one Ability and one Ultimate). They're permanent, a rebirth doesn't touch them.
 

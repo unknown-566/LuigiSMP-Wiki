@@ -16,7 +16,7 @@ What you buy is yours for good, even if your role changes. `/home` shows how man
 
 ## Insurance ($500)
 
-It saves you on your **next death** on the SMP: instead of dying, you appear at your spawn with full health (bed <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> or anchor, otherwise the server spawn) and **keep your items and XP**. It covers one death, then you need a new one.
+It saves you on your **next death** on the SMP: instead of dying, you appear at your spawn with full health (bed <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> or anchor <img src="../obrazky/ikony/respawn_anchor.png" alt="" data-size="line">, otherwise the server spawn) and **keep your items and XP**. It covers one death, then you need a new one.
 
 - If you're holding a **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, the totem saves you and you keep the insurance.
 - Chat shows the world and coordinates of your "death", and you can go back there with `/back` (for $300).

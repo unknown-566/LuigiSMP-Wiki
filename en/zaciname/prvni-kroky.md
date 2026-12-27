@@ -11,7 +11,7 @@ You can change it any time:
 ```
 (or only `/lang` for a menu)
 
-Almost every message on the server follows this choice (claims, mail, Rock Bottom...). A few seconds after you switch, the names and descriptions of your Rock Bottom pickaxe, sword, Abilities and Ultimates change too, along with the ore descriptions (ore names are always in English). The items stay where they were.
+Almost every message on the server follows this choice (claims, mail, Rock Bottom...). A few seconds after you switch, the names and descriptions of your Rock Bottom pickaxe <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, Abilities and Ultimates change too, along with the ore descriptions (ore names are always in English). The items stay where they were.
 
 ## 2. Server rules
 

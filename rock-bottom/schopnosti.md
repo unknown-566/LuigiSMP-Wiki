@@ -4,9 +4,9 @@
 /loadout
 ```
 
-Bojový systém navrch nad mečem. **Funguje jen proti mobům**, na těžbu nemá vliv (kromě Zlaté horečky).
+Bojový systém navrch nad mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">. **Funguje jen proti mobům**, na těžbu nemá vliv (kromě Zlaté horečky).
 
-* **Pravý klik** mečem spustí **Schopnost** — kratší cooldown.
+* **Pravý klik** mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> spustí **Schopnost** — kratší cooldown.
 * **Sneak + pravý klik** spustí **Ultimát** — silnější, dlouhý cooldown.
 * Máš 2 sloty: jednu Schopnost a jeden Ultimát. Jsou permanentní, rebirth se jich netýká.
 

@@ -13,7 +13,7 @@ U Kováře (`/miningupgrades`) si za peníze kupuješ vylepšení, každé má v
 
 ### Co k tomu potřebuješ
 
-* odemčený **Netheritový krumpáč i meč** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> (nemusí být zrovna v ruce),
+* odemčený **Netheritový krumpáč i meč** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> <img src="../obrazky/ikony/netherite_sword.png" alt="" data-size="line"> (nemusí být zrovna v ruce),
 * koupených alespoň **80 % úrovní upgradů** (73 z 91),
 * u sebe **cenu rebirthu** (tabulka níž). Peníze ti stejně všechny zmizí, cena je jen podmínka.
 
@@ -21,11 +21,11 @@ U Kováře (`/miningupgrades`) si za peníze kupuješ vylepšení, každé má v
 
 * všechny **upgrady**,
 * všechny **peníze**,
-* **krumpáč i meč** (vrátí se na dřevěné, úroveň 1).
+* **krumpáč i meč** <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (vrátí se na dřevěné, úroveň 1).
 
 ### Co zůstane
 
-Statistiky a žebříčky, **artefakty a úlomky**, **Schopnosti a Ultimáty**, gacha (pity, sbírka, historie), postup v bossech a advancementy. Nejlepší krumpáč, jaký jsi kdy měl, dál určuje počet slotů na artefakty.
+Statistiky a žebříčky, **artefakty a úlomky**, **Schopnosti a Ultimáty**, gacha (pity, sbírka, historie), postup v bossech a advancementy. Nejlepší krumpáč <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, jaký jsi kdy měl, dál určuje počet slotů na artefakty.
 
 ### Co dostaneš
 
@@ -53,7 +53,7 @@ Je to dlouhodobý cíl, ne jednorázový risk. Díky bonusu jsou další kola zp
 ```
 /artefakty
 ```
-Artefakty jsou **pasivní schopnosti, které sbírají náboje**. Skládáš je ze **3 úlomků**: **Spouštěč** (kdy náboje přibudou), **Účinek** (co udělá jeden náboj) a **Pečeť** (jak se to upraví). Náboj se použije sám, když má efekt, a nevyprší. Úlomky padají z gachy a spojují se v Kovárně. Chybějící úlomek ti **Pašerák** (`/miningpasak`) vymění za 3 jiné. Vybavit můžeš až 5 artefaktů, sloty se odemykají lepším krumpáčem a zůstávají i po rebirthu.
+Artefakty jsou **pasivní schopnosti, které sbírají náboje**. Skládáš je ze **3 úlomků**: **Spouštěč** (kdy náboje přibudou), **Účinek** (co udělá jeden náboj) a **Pečeť** (jak se to upraví). Náboj se použije sám, když má efekt, a nevyprší. Úlomky padají z gachy a spojují se v Kovárně. Chybějící úlomek ti **Pašerák** (`/miningpasak`) vymění za 3 jiné. Vybavit můžeš až 5 artefaktů, sloty se odemykají lepším krumpáčem <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> a zůstávají i po rebirthu.
 
 Všechny spouštěče, účinky, pečetě a čísla najdeš na samostatné stránce **[Artefakty](artefakty.md)**.
 
@@ -62,9 +62,9 @@ Všechny spouštěče, účinky, pečetě a čísla najdeš na samostatné strá
 ```
 /loadout
 ```
-Bojový systém navrch nad mečem, **funguje jen proti mobům**, na těžbu nemá vliv.
+Bojový systém navrch nad mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, **funguje jen proti mobům**, na těžbu nemá vliv.
 
-* Pravý klik mečem spustí **Schopnost** (kratší cooldown).
+* Pravý klik mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> spustí **Schopnost** (kratší cooldown).
 * Sneak + pravý klik spustí **Ultimát** (silnější, dlouhý cooldown).
 * 2 sloty (jedna Schopnost a jeden Ultimát), permanentní, rebirth se jich netýká.
 

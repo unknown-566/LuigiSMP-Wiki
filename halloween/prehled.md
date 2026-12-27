@@ -17,7 +17,7 @@ Při prvním připojení během eventu dostaneš:
 
 **Bonbóny** jsou měna eventu. Získáš je:
 
-* za **schované dýně** v lobby,
+* za **schované dýně** <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> v lobby,
 * v **minihrách** (viz [Minihry](minihry.md)),
 * výměnou za SMP peníze v obchodě (hodně nevýhodně, viz [Obchod](obchod.md)).
 
@@ -25,21 +25,21 @@ Utratíš je u stánků v lobby. Kolik jich máš, ukazuje lišta nahoře v Hall
 
 ## Schované dýně
 
-Po Halloween lobby jsou schované dýně (hlavy). Klikni na ni:
+Po Halloween lobby jsou schované dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> (hlavy). Klikni na ni:
 
-* každá nová dýně: **+5 Bonbónů**,
-* všechny dýně: **+50 Bonbónů** a hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> do `/mail` (vyzvednout v SMP). Disk se počítá do advancementu *Jukebox Collection*.
+* každá nová dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line">: **+5 Bonbónů**,
+* všechny dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line">: **+50 Bonbónů** a hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> do `/mail` (vyzvednout v SMP). Disk se počítá do advancementu *Jukebox Collection* <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line">.
 
-Každou dýni jde najít jen jednou. Kolik jich máš, ukáže `/halloween`.
+Každou dýni <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> jde najít jen jednou. Kolik jich máš, ukáže `/halloween`.
 
 ## Příkazy
 
 | Příkaz | Co dělá |
 |---|---|
-| `/halloween` | Menu s tvými dýněmi a Bonbóny |
+| `/halloween` | Menu s tvými dýněmi <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> a Bonbóny |
 | `/lobby` | Opustí minihru a vrátí tě do lobby (jen v minihře) |
 | `/spawn` | Zpátky do SMP |
 
 ## Pravidla světa
 
-V Halloween lobby a v arénách miniher se nedá nic stavět, ničit ani používat (dveře <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, poklopy <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line">, květináče…).
+V Halloween lobby a v arénách miniher se nedá nic stavět, ničit ani používat (dveře <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, poklopy <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line">, květináče <img src="../obrazky/ikony/flower_pot.png" alt="" data-size="line">…).

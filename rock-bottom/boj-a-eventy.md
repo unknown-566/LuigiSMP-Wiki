@@ -8,7 +8,7 @@ V dole žijí vlastní mobové s vlastními modely: pavouci, kostry a goblini v 
 
 Důl nemá žádný budík, který by moby posílal všem naráz. Místo toho **si tě všímá**: každý hráč má vlastní neviditelný **měřič hrozby**.
 
-1. **Měřič se plní.** Za každou vytěženou rudu přibude **5 + 1,5 × tier rudy** (uhlí 6,5, tier 5 12,5, tier 9 18,5). A pomalu i jen tím, že jsi v dole: **+1,2 za sekundu**, i když zrovna netěžíš.
+1. **Měřič se plní.** Za každou vytěženou rudu přibude **5 + 1,5 × tier rudy** (uhlí <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> 6,5, tier 5 12,5, tier 9 18,5). A pomalu i jen tím, že jsi v dole: **+1,2 za sekundu**, i když zrovna netěžíš.
 2. **Když se naplní, přijde skupina.** Hranice je kolem **100 bodů**, pokaždé trochu jiná (80–120), takže se to nedá přesně odpočítat. Po skupině měřič začíná znovu skoro od nuly (0–20).
 3. **Minimálně 15 sekund pauza.** Dvě skupiny na tebe nikdy nepřijdou rychleji za sebou.
 4. **Měřič běží jen během výpravy**: od první vytěžené rudy do chvíle, kdy vylezeš na povrch. Na povrchu se vynuluje.
@@ -100,7 +100,7 @@ Každý mob má roli. Čísla níže platí v prvním pásmu. V hlubších pásm
 ```
 /mboss
 ```
-Týdenní boss jako v Genshinu. Sám nebo až ve čtyřech se postavíš bossovi **Tower Skeleton**. Je to obrněný skeletí bojovník se štítem, který musíš nejdřív rozbít. Na nízkém zdraví odhodí štít a přejde do agresivnější fáze s prokletým mečem.
+Týdenní boss jako v Genshinu. Sám nebo až ve čtyřech se postavíš bossovi **Tower Skeleton**. Je to obrněný skeletí bojovník se štítem <img src="../obrazky/ikony/shield.png" alt="" data-size="line">, který musíš nejdřív rozbít. Na nízkém zdraví odhodí štít a přejde do agresivnější fáze s prokletým mečem.
 
 `/mboss` (nebo tlačítko **Boss** v `/mp`) otevře menu s obtížnostmi, odměnami, tvou party a tlačítkem **Start**.
 
@@ -113,7 +113,7 @@ Týdenní boss jako v Genshinu. Sám nebo až ve čtyřech se postavíš bossovi
 
 Po každém boji (výhra i prohra) přijde do chatu **souhrn**: jak dlouho boj trval a za každého hráče poškození bossovi (i podíl v %), zabití kostlivci, smrti a respawny.
 
-V aréně máš **stejný inventář jako v dole**: meč, Schopnosti, Ultimáty, upgrady i artefakty fungují stejně. Vyhodit jde jen jídlo, stejně jako v dole.
+V aréně máš **stejný inventář jako v dole**: meč <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, Schopnosti, Ultimáty, upgrady i artefakty fungují stejně. Vyhodit jde jen jídlo, stejně jako v dole.
 
 ### Vlny kostlivců
 
@@ -130,7 +130,7 @@ Kostlivci v aréně nedávají rudu.
 
 ### Dash bosse
 
-Se štítem se boss občas rozběhne proti tobě. Kdo mu stojí v cestě, dostane ránu a odletí. O zeď se zastaví.
+Se štítem <img src="../obrazky/ikony/shield.png" alt="" data-size="line"> se boss občas rozběhne proti tobě. Kdo mu stojí v cestě, dostane ránu a odletí. O zeď se zastaví.
 
 ### Obtížnosti
 

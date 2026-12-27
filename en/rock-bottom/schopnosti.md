@@ -4,9 +4,9 @@
 /loadout
 ```
 
-A combat system on top of your sword. It **only works against mobs** and doesn't affect mining (except Gold Rush).
+A combat system on top of your sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">. It **only works against mobs** and doesn't affect mining (except Gold Rush).
 
-* **Right click** with the sword to use your **Ability**, which has a shorter cooldown.
+* **Right click** with the sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> to use your **Ability**, which has a shorter cooldown.
 * **Sneak + right click** to use your **Ultimate**, which is stronger and has a long cooldown.
 * You have 2 slots: one Ability and one Ultimate. They're permanent, a rebirth doesn't touch them.
 

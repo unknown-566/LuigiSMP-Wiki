@@ -9,10 +9,10 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 ## 2.8.0016 · 29. 10. 2026
 
 ### Změny
-* **Výkup bere asi 500 dalších věcí:** květiny, listí, tráva, mech, popínavky, korály, ametystové krystaly, sculk, nether rostliny a bloky, rudy vytěžené se Silk Touch (cena podle toho, co z nich padá), kbelíky s vodou <img src="../obrazky/ikony/bucket.png" alt="" data-size="line">, lávou, mlékem a rybami, hlavy, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherdy, trim templaty, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> a koňská brnění.
-* **Výkup, barevné věci:** díky cenám květin a barviv se vykupuje i barevná vlna, sklo, terakota, beton, postele <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, svíčky a shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> ve všech barvách.
-* **Výkup, měď a beton:** zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton stejně jako betonový prášek.
-* **Výkup, dort:** pevně za $3.
+* **Výkup bere asi 500 dalších věcí:** květiny <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, listí, tráva, mech, popínavky, korály, ametystové krystaly, sculk, nether rostliny a bloky, rudy vytěžené se Silk Touch (cena podle toho, co z nich padá), kbelíky s vodou <img src="../obrazky/ikony/bucket.png" alt="" data-size="line">, lávou, mlékem a rybami, hlavy <img src="../obrazky/ikony/skeleton_skull.png" alt="" data-size="line">, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherdy, trim templaty, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> a koňská brnění.
+* **Výkup, barevné věci:** díky cenám květin a barviv se vykupuje i barevná vlna <img src="../obrazky/ikony/white_wool.png" alt="" data-size="line">, sklo <img src="../obrazky/ikony/glass.png" alt="" data-size="line">, terakota <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">, beton <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line">, postele <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, svíčky <img src="../obrazky/ikony/candle.png" alt="" data-size="line"> a shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> ve všech barvách.
+* **Výkup, měď a beton:** zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> stejně jako betonový prášek.
+* **Výkup, dort:** <img src="../obrazky/ikony/cake.png" alt="" data-size="line"> pevně za $3.
 
 ### Opravy
 * **Výkup, oloupané dřevo:** oloupané kmeny a dřevo výkupčí vůbec nebral, i když cenu mít měly.
@@ -100,7 +100,7 @@ Viz [Halloween minihry](../halloween/minihry.md) a [Profil](../hrani/profil.md).
 ### Změny
 * **Color Fury:** zrady chodí s vyššími koly častěji a od 10. kola i víc naráz.
 * **Pumpkin Infection:** odměny zhruba 4× vyšší (přežití 1 za 6 s až 120, výhra +120, chycení +20, aktivní lovec +20, první lovec +40). Radar hráčů v Xaero's Minimap je ve hře vypnutý.
-* **Pumpkin Hunt:** svítící zlatá dýně dává 4 body (dřív 3).
+* **Pumpkin Hunt:** svítící zlatá dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> dává 4 body (dřív 3).
 
 Viz [Halloween minihry](../halloween/minihry.md).
 
@@ -115,8 +115,8 @@ Viz [Halloween minihry](../halloween/minihry.md).
 
 ### Změny
 * **Pumpkin Infection:** hranice se začne stahovat po 4 minutách lovu (dřív 7). Návnada je postava s tvým skinem, při svícení má stejný obrys jako hráč. Výkřik rozsvítí i návnady.
-* **Color Fury:** dlaždice, které při zradě „Mizející dlaždice“ nevydrží, jsou matné (terakota). Bonus za každých 10 kol +2 Bonbóny (dřív +5).
-* **Sbírka z jukeboxu:** počítá se do ní i disk Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">.
+* **Color Fury:** dlaždice, které při zradě „Mizející dlaždice“ nevydrží, jsou matné (terakota <img src="../obrazky/ikony/terracotta.png" alt="" data-size="line">). Bonus za každých 10 kol +2 Bonbóny (dřív +5).
+* **Sbírka z jukeboxu:** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> počítá se do ní i disk Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">.
 
 Viz [Halloween minihry](../halloween/minihry.md).
 
@@ -125,7 +125,7 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ## 2.8.0009 · 11. 10. 2026
 
 ### Nové
-* **Halloween 2026** (11. 10. – 2. 11.): Halloween lobby s NPC na spawnu, hledání dýní, Bonbóny, 3 stánky a 5 miniher. Při prvním připojení dostaneš knihu <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> s přehledem a 25 Bonbónů do `/mail` (vyzvednout v Halloween lobby). Za nalezení všech dýní přijde do `/mail` hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">. Viz [Přehled eventu](../halloween/prehled.md).
+* **Halloween 2026** (11. 10. – 2. 11.): Halloween lobby s NPC na spawnu, hledání dýní <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line">, Bonbóny, 3 stánky a 5 miniher. Při prvním připojení dostaneš knihu <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> s přehledem a 25 Bonbónů do `/mail` (vyzvednout v Halloween lobby). Za nalezení všech dýní přijde do `/mail` hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">. Viz [Přehled eventu](../halloween/prehled.md).
 
 ### Změny
 * **Halloween světy:** nevytváří se hroby. Sedět (i na hráčích) jde jen v Halloween lobby.
@@ -229,7 +229,7 @@ Viz [Halloween minihry](../halloween/minihry.md).
 
 ### Změny
 * **Rock Bottom, moby:** životy a síla zásahu podle role moba a pásma místo tieru rudy. Role v 1. pásmu: pěšák 12 HP / 2,5, střelec 9–10 / 2, past a jed 10 / 1,5, léčitel 12 / 2, **Goblin Assassin 11 / 4** (rychlý, křehký), **Goblin Warrior 24 / 3,5** (tank), elity 36–40 / 4,5. Pásma: životy ×1,0 / 1,5 / 2,1 / 2,8, zásah ×1,0 / 1,2 / 1,45 / 1,7. Assassin má v každém pásmu méně životů než Warrior a elity jsou nejsilnější.
-* **Rock Bottom, meče:** poškození 4 · 4,5 · 5 · 6 · 6,5 · 7 · 8 (tier 1–7). Zlatý meč dřív dával jen 4 a byl slabší než železný. Meče se vymění samy, tier zůstává.
+* **Rock Bottom, meče:** <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> poškození 4 · 4,5 · 5 · 6 · 6,5 · 7 · 8 (tier 1–7). Zlatý meč dřív dával jen 4 a byl slabší než železný. Meče se vymění samy, tier zůstává.
 * **Rock Bottom:** rámečky <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> a obrazy <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> nejde zbourat, vzít z nich item, vložit ho ani otočit.
 * **Vylepšené truhly:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> z popisu zmizela věta „Polož a klikni pro otevření".
 

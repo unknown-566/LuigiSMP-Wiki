@@ -63,7 +63,7 @@ hodnota náboje = účinek × pečeť × kvalita × hod
 | **V hloubce** | každých 6 s, když jsi aspoň 30 bloků pod povrchem | +1 |
 | **Při vytěžení rudy** | šance 12 % za každý tier rudy (tier 1 = 12 %, tier 5 = 60 %, tier 9 = 100 %) | +1 |
 | **Při zabití moba** | pokaždé, i když moba zabije Schopnost nebo Ultimát | +1 |
-| **Při zásahu mečem** | šance 60 %, nejvýš 1× za sekundu | +1 |
+| **Při zásahu mečem** <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> | šance 60 %, nejvýš 1× za sekundu | +1 |
 | **Když tě zasáhne mob** | šance 70 %, nejvýš 1× za sekundu | +1 |
 | **Po Schopnosti** | když je do 12 bloků nepřítel | +2 |
 | **Po Ultimátu** | když je do 12 bloků nepřítel | +6 |
@@ -80,8 +80,8 @@ Po Schopnosti a Po Ultimátu potřebují nepřítele poblíž, aby se nedaly pln
 | **Bohatá ruda** <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | Těžba | +0,32 rudy navíc (desetiny = šance na další kus) | při vytěžení rudy | 6 |
 | **Kořist** <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | Těžba | zabitý mob dá +0,2 rudy tieru svého pásma | při zabití moba | 6 |
 | **Záchrana rudy** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line"> | Těžba | při recallu zůstane 10 % rudy | při recallu, všechny náboje najednou, nejvýš 75 % | 6 |
-| **Drtivý zásah** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Boj | +18 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> poškození k zásahu | při zásahu moba mečem, Schopností nebo Ultimátem (1 náboj na moba) | 6 |
-| **Rázová vlna** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Boj | zásah mečem dá 6 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> i ostatním mobům do 3 bloků | při zásahu mečem, když je poblíž další mob | 10 |
+| **Drtivý zásah** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Boj | +18 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> poškození k zásahu | při zásahu moba mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, Schopností nebo Ultimátem (1 náboj na moba) | 6 |
+| **Rázová vlna** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Boj | zásah mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> dá 6 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> i ostatním mobům do 3 bloků | při zásahu mečem, když je poblíž další mob | 10 |
 | **Nabití Schopnosti** <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | Boj | −3 s z nabíjení Schopnosti | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
 | **Nabití Ultimátu** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line"> | Boj | −12 s z nabíjení Ultimátu | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
 | **Léčení** <img src="../obrazky/ikony/glistering_melon_slice.png" alt="" data-size="line"> | Přežití | +3 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> | každou sekundu, když ti chybí aspoň tolik zdraví | 5 |
@@ -116,7 +116,7 @@ Vybíráš si tak mezi čistou sférou se sadou a smíšeným buildem.
 
 ## Sloty
 
-Vybavit můžeš až **5 artefaktů**. Sloty se odemykají podle **nejlepšího krumpáče, jaký jsi kdy měl**, a po rebirthu zůstávají:
+Vybavit můžeš až **5 artefaktů**. Sloty se odemykají podle **nejlepšího krumpáče, jaký jsi kdy měl** <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, a po rebirthu zůstávají:
 
 | Krumpáč | Sloty |
 |---|---|
@@ -146,6 +146,6 @@ Vyzkoušené v simulátoru hraní (12★, hod 100 %), čísla jsou příjem rudy
 |---|---|---|---|
 | **Začátečník** | 1 slot | Kyslík · Trvale · Rovnováha | delší ponory, ~+10 % rudy |
 | **Hlubinný horník** | těžba v jádru | Bohatá ruda · Trvale · Příprava, Kyslík · V hloubce · Zásoba, Léčení · V krizi · Rovnováha, Bohatá ruda · Při vytěžení rudy · Síla, Záchrana rudy · Trvale · Zásoba | ~×2 rudy, skoro žádné smrti |
-| **Lovec kořisti** | hodně bojuješ | Kořist · Při zabití moba · Síla, Rázová vlna · Při zásahu mečem · Rovnováha, Nabití Schopnosti · Po Schopnosti · Hazard, Štít · Když tě zasáhne mob · Zásoba, Léčení · V krizi · Rovnováha | z bojovníka, co skoro netěží, má příjem jako horník |
+| **Lovec kořisti** | hodně bojuješ | Kořist · Při zabití moba · Síla, Rázová vlna · Při zásahu mečem <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> · Rovnováha, Nabití Schopnosti · Po Schopnosti · Hazard, Štít · Když tě zasáhne mob · Zásoba, Léčení · V krizi · Rovnováha | z bojovníka, co skoro netěží, má příjem jako horník |
 | **Tank** | nebezpečné zóny | Štít · Když tě zasáhne mob · Rovnováha, Léčení · Když tě zasáhne mob · Zásoba, Léčení · V krizi · Hazard, Záchrana rudy · Trvale · Příprava, Kyslík · V hloubce · Rovnováha | poloviční počet smrtí, ~×2 rudy |
 | **Party podpora** | hraješ v partě | všechno s Ozvěnou: Léčení, Kyslík, Štít, Bohatá ruda, Záchrana rudy | pomáhá tobě i spoluhráčům kolem |

@@ -16,7 +16,7 @@ Koupené kusy máš navždy a zůstanou ti, i když se ti změní role. V `/home
 
 ## Pojištění ($500)
 
-Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> nebo kotva, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
+Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> nebo kotva <img src="../obrazky/ikony/respawn_anchor.png" alt="" data-size="line">, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
 
 - Když máš v ruce **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, zachrání tě totem a pojištění ti zůstane.
 - Do chatu ti přijde svět a souřadnice místa „smrti“ a můžeš se tam vrátit přes `/back` (za $300).

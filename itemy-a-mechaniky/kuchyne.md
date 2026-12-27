@@ -2,7 +2,7 @@
 
 Vlastní jídla ve stylu Farmer's Delight: pěstuješ rajčata <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, krájíš nožem <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, pečeš, vaříš v hrnci <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> a skládáš burgery. Názvy itemů na téhle stránce jsou stejné jako ve hře. Nasycení je ve stehýnkách <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> jako v liště hladu.
 
-Malá jídla (syrová i opečená slanina a plátky masa, vejce, zelenina, sušenky, plátky dortů a koláčů) sníš dvakrát rychleji než ostatní.
+Malá jídla (syrová i opečená slanina <img src="../obrazky/ikony/nx_cooked_bacon.png" alt="" data-size="line"> a plátky masa, vejce <img src="../obrazky/ikony/egg.png" alt="" data-size="line">, zelenina, sušenky <img src="../obrazky/ikony/cookie.png" alt="" data-size="line">, plátky dortů <img src="../obrazky/ikony/nx_cake_slice.png" alt="" data-size="line"> a koláčů) sníš dvakrát rychleji než ostatní.
 
 Textury nožů <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, rajčat <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, hrnce <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> a většiny jídel pochází z módu Farmer's Delight (vectorwing, licence MIT).
 
@@ -11,7 +11,7 @@ Textury nožů <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="l
 | Co | Kde |
 |---|---|
 | Semínka rajčat <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | sniffer, wandering trader, truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> ve vesnicích, veverky, farmář |
-| Zelí <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> a cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | pobřeží, květina Allium <img src="../obrazky/ikony/allium.png" alt="" data-size="line">, kypření motykou, trader, truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, farmář |
+| Zelí <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> a cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | pobřeží, květina Allium <img src="../obrazky/ikony/allium.png" alt="" data-size="line">, kypření motykou <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line">, trader, truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, farmář |
 | Krájení | nůž <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line"> na krájecím prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> |
 | Pečení | pec <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, udírna <img src="../obrazky/ikony/smoker.png" alt="" data-size="line">, táborák <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
 | Vaření | hrnec <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> na táboráku <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
@@ -29,7 +29,7 @@ Textury nožů <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="l
 
 Krájí se na **Cutting Board** (krájecím prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line">).
 
-**Recept:** Stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> a 2 prkna (jakákoliv, obrázek je střídá), dvakrát pod sebou:
+**Recept:** Stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> a 2 prkna <img src="../obrazky/ikony/oak_planks.png" alt="" data-size="line"> (jakákoliv, obrázek je střídá), dvakrát pod sebou:
 
 ![Cutting Board recept](../obrazky/recepty/cutting_board.gif)
 
@@ -57,7 +57,7 @@ Položenou surovinu vezmeš zpátky pravým klikem prázdnou rukou. Když prkén
 | Zdroj | Jak |
 |---|---|
 | **Sniffer** | když něco vyhrabe, občas k tomu vyhrabe i semínko rajčete <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> |
-| **Wandering trader** | některý je prodává, 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> za 3 semínka |
+| **Wandering trader** | některý je prodává, 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> za 3 semínka <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> |
 | **Truhly** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | v domech ve vesnicích a v zásobách vraků lodí |
 | **Divoká veverka** | může semínko upustit |
 | **Ochočená veverka** | občas ti semínko sama přinese |
@@ -100,7 +100,7 @@ Cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> se sáz
 |---|---|---|
 | **Pobřeží** | tráva nebo kapradí u písku či vody, v úrovni moře: šance na Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
 | **Allium** <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> | | utržená květina Allium (cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> je stejný rod) občas dá i cibuli |
-| **Kypření motykou** | | když v louce, pláni nebo lese uděláš ze trávy nebo hlíny záhon, občas vyhrabeš divokou cibuli <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
+| **Kypření motykou** <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line"> | | když v louce, pláni nebo lese uděláš ze trávy <img src="../obrazky/ikony/grass_block.png" alt="" data-size="line"> nebo hlíny <img src="../obrazky/ikony/dirt.png" alt="" data-size="line"> záhon, občas vyhrabeš divokou cibuli <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
 | **Truhly** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | zásoby vraků lodí, domy ve vesnicích | domy ve vesnicích |
 | **Wandering trader** | některý prodává 3 semínka za 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | některý prodává 4 cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> za 1 Emerald |
 | **Farmář** | jako u rajčat <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> (Apprentice) | jako u rajčat (Apprentice) |
@@ -147,7 +147,7 @@ Když hrnec <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="lin
 | **Bone Broth** (Glow Berries, Brown Mushroom nebo Red Mushroom) · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 4<br>![Bone Broth](../obrazky/recepty/pot_bone_broth.gif) | **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) |
 | **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) | **Glow Berry Custard** *(Glass Bottle)* · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |
 
-Po snědení ti zůstane miska nebo láhev.
+Po snědení ti zůstane miska <img src="../obrazky/ikony/bowl.png" alt="" data-size="line"> nebo láhev <img src="../obrazky/ikony/glass_bottle.png" alt="" data-size="line">.
 
 ## Crafting
 
@@ -172,7 +172,7 @@ Samy se nejí, vyrábí se z nich další jídla.
 
 ### Hotová jídla
 
-Po snědení ti zůstane miska (u špízu klacek <img src="../obrazky/ikony/stick.png" alt="" data-size="line">).
+Po snědení ti zůstane miska <img src="../obrazky/ikony/bowl.png" alt="" data-size="line"> (u špízu klacek <img src="../obrazky/ikony/stick.png" alt="" data-size="line">).
 
 | | |
 |---|---|
@@ -212,7 +212,7 @@ Na prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="l
 
 ## Pizza
 
-1. **Pizzu** <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> polož na zem jako dort.
+1. **Pizzu** <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> polož na zem jako dort <img src="../obrazky/ikony/cake.png" alt="" data-size="line">.
 2. Pravým klikem ujídej po dílcích: 4 dílky, každý <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5. S plným hladem jíst nejde.
 3. Nakousnutou pizzu můžeš rozbít, sebrat (Pizza 3/4 <img src="../obrazky/ikony/nx_pizza_3.png" alt="" data-size="line">, 1/2, 1/4) a položit jinde.
 

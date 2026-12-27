@@ -10,7 +10,7 @@
 ## The basic loop
 
 1. Go into the mine (through the entrance).
-2. Break ore veins with your pickaxe. There are 9 kinds, from coal <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> to ancient debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line">.
+2. Break ore veins with your pickaxe <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">. There are 9 kinds, from coal <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> to ancient debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line">.
 3. The ore **isn't gone forever**. After a while the vein comes back and you can mine it again.
 4. Sell the ore to the **Banker** for Rock Bottom money (a separate currency from the SMP map).
 5. Use the money to buy better gear from the other NPCs and [make progress](postup.md).
@@ -21,10 +21,10 @@ In Rock Bottom (and in the boss arena) you can **only drop food**. Ore, tools an
 
 ## Tools
 
-* **Pickaxes** (7 tiers, wooden to netherite) **decide how deep an ore you're allowed to mine.** A weaker pickaxe can't mine rarer ore at all. The pickaxe's description shows the best ore it can mine and what the next level unlocks.
-* **Swords** (7 tiers) only help you fight mobs in the mine and don't affect mining. Damage: **4, 4.5, 5, 6, 6.5, 7, 8** (tiers 1–7). The description shows the damage and how to use your Ability and Ultimate.
+* **Pickaxes** <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> (7 tiers, wooden to netherite) **decide how deep an ore you're allowed to mine.** A weaker pickaxe can't mine rarer ore at all. The pickaxe's description shows the best ore it can mine and what the next level unlocks.
+* **Swords** <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (7 tiers) only help you fight mobs in the mine and don't affect mining. Damage: **4, 4.5, 5, 6, 6.5, 7, 8** (tiers 1–7). The description shows the damage and how to use your Ability and Ultimate.
 
-Both are unbreakable, and you buy them from the **Blacksmith** (`/miningshop`). If you change your language (`/lang`), your pickaxe and sword are swapped for the version in the new language.
+Both are unbreakable, and you buy them from the **Blacksmith** (`/miningshop`). If you change your language (`/lang`), your pickaxe <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> and sword <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> are swapped for the version in the new language.
 
 ## Oxygen
 
@@ -40,7 +40,7 @@ Whether a mob kills you, you run out of oxygen or something else happens, you al
 |---|---|
 | **Banker** | Buys your ore |
 | **Black Market** | Buys your ore for more money, but with a risk |
-| **Blacksmith** | Pickaxes, swords, [upgrades](postup.md) |
+| **Blacksmith** | Pickaxes <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, swords <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line">, [upgrades](postup.md) |
 | **Cook** | Food (you get hungry normally in the mine, but not outside it) |
 | **Smuggler** | Swaps [artifact](artefakty.md) fragments, sells the Tremor Ability <img src="../obrazky/ikony/slime_ball.png" alt="" data-size="line"> |
 

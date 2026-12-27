@@ -4,7 +4,7 @@
 |---|---|
 | `/miningspawn` (`/mspawn`, `/miningjoin`) | Teleport to the Rock Bottom spawn |
 | `/miningpoints` | Your Rock Bottom money |
-| `/miningshop` | Buy pickaxes and swords (Blacksmith) |
+| `/miningshop` | Buy pickaxes <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> and swords <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (Blacksmith) |
 | `/miningmarket` | Buy food (Cook) |
 | `/miningupgrades` | Upgrade menu |
 | `/miningrebirth` | Rebirth |

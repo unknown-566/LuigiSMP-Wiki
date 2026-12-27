@@ -4,7 +4,7 @@
 |---|---|
 | `/miningspawn` (`/mspawn`, `/miningjoin`) | Teleport na Rock Bottom spawn |
 | `/miningpoints` | Zůstatek peněz Rock Bottomu |
-| `/miningshop` | Nákup krumpáčů/mečů (Kovář) |
+| `/miningshop` | Nákup krumpáčů <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">/mečů <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (Kovář) |
 | `/miningmarket` | Nákup jídla (Kuchař) |
 | `/miningupgrades` | Menu upgradů |
 | `/miningrebirth` | Znovuzrození |

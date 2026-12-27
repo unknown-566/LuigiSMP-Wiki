@@ -1,6 +1,6 @@
 # Emeraldová výbava
 
-Vylepšená železná výbava. Železný nástroj nebo kus brnění proměníš na **kovářském stole** <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> v emeraldový. Je **o něco silnější než železná, slabší než diamantová** a každý kus má navíc **vlastní bonus**, jaký diamant ani netherite nemají.
+Vylepšená železná výbava. Železný nástroj <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> nebo kus brnění <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line"> proměníš na **kovářském stole** <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> v emeraldový. Je **o něco silnější než železná, slabší než diamantová** a každý kus má navíc **vlastní bonus**, jaký diamant ani netherite nemají.
 
 ## Jak ji vyrobit
 
@@ -9,7 +9,7 @@ Na každý kus dáš do kovářského stolu <img src="../obrazky/ikony/smithing_
 | Slot | Co tam patří |
 |---|---|
 | Šablona | **Emerald Upgrade** <img src="../obrazky/ikony/nx_emerald_upgrade.png" alt="" data-size="line"> |
-| Předmět | železný nástroj, meč nebo kus brnění |
+| Předmět | železný nástroj <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, meč <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> nebo kus brnění <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line"> |
 | Materiál | **Magic Core** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line"> |
 
 * Šablona i Magic Core <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line"> se při výrobě **spotřebují**, na celou sadu (9 kusů) jich tedy potřebuješ po devíti.
@@ -80,11 +80,11 @@ Pro srovnání: železný meč <img src="../obrazky/ikony/iron_sword.png" alt=""
 | Diamantová <img src="../obrazky/ikony/diamond_chestplate.png" alt="" data-size="line"> | 20 | 8 |
 | Netheritová <img src="../obrazky/ikony/netherite_chestplate.png" alt="" data-size="line"> | 20 | 12 |
 
-Kusy můžeš i kombinovat: třeba netheritová zbroj <img src="../obrazky/ikony/netherite_boots.png" alt="" data-size="line"> a k ní emeraldové kalhoty, když chceš chodit do schodů bez skákání.
+Kusy můžeš i kombinovat: třeba netheritová zbroj <img src="../obrazky/ikony/netherite_boots.png" alt="" data-size="line"> a k ní emeraldové kalhoty <img src="../obrazky/ikony/nx_emerald_leggings.png" alt="" data-size="line">, když chceš chodit do schodů bez skákání.
 
 ## Advancementy
 
 | Advancement | Za co |
 |---|---|
-| **Etched Squiggles** | vyrob první emeraldový kus |
-| **Green Armor** | měj u sebe všechny 4 kusy emeraldového brnění |
+| **Etched Squiggles** | vyrob první emeraldový kus <img src="../obrazky/ikony/nx_emerald_pickaxe.png" alt="" data-size="line"> |
+| **Green Armor** | měj u sebe všechny 4 kusy emeraldového brnění <img src="../obrazky/ikony/nx_emerald_chestplate.png" alt="" data-size="line"> |

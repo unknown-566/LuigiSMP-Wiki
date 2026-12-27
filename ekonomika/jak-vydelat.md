@@ -42,13 +42,13 @@ Advancementy, které máš splněné z dřívějška, se ti vyplatí **najednou*
 
 U **Výkupčího** na spawnu prodáš věci za peníze. Klikni na něj (nebo napiš `/vykup`, když stojíš do 5 bloků od něj), dej věci do menu, uvidíš, kolik za ně dostaneš, a klikni na **Prodat**. Co výkupčí nebere, ti vrátí.
 
-Výkupčí bere skoro všechno, co jde v survivalu získat: suroviny, bloky, rostliny, květiny, jídlo, nástroje, brnění i vzácnosti jako elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> nebo music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
+Výkupčí bere skoro všechno, co jde v survivalu získat: suroviny, bloky, rostliny, květiny <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, jídlo, nástroje <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, brnění <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line"> i vzácnosti jako elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> nebo music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
 
 **Ceny:**
-- Suroviny (rudy, dřevo, květiny, jídlo z farem…) mají pevnou cenu. Rudy vytěžené se Silk Touch stojí tolik jako to, co by z nich padlo.
-- Zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton stejně jako betonový prášek.
+- Suroviny (rudy, dřevo, květiny <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, jídlo z farem…) mají pevnou cenu. Rudy vytěžené se Silk Touch stojí tolik jako to, co by z nich padlo.
+- Zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> stejně jako betonový prášek.
 - Vyrobené věci mají cenu podle surovin z receptu, vždy podle **nejlevnějšího** receptu. Craftěním se tedy vydělat nedá.
-- Nástroje a brnění: čím víc opotřebené, tím levnější.
+- Nástroje <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> a brnění <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line">: čím víc opotřebené, tím levnější.
 - Výkupčí **nebere** věci se jménem, s enchanty, custom itemy, lektvary <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchantované knihy <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> ani plné shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 
 **Cenu zjistíš** přes `/value` (item v ruce), rovnou v menu výkupu, kde vidíš, kolik dostaneš, nebo v [Ceníku výkupu](cenik-vykupu.md) se všemi věcmi.
