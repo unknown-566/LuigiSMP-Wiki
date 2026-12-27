@@ -67,6 +67,8 @@ Vyrobíš ho z obyčejného kompasu <img src="../obrazky/ikony/compass.png" alt=
 
 Vezmi si s sebou všech 5 jablek předem, mládě se líhne rovnou v jeskyni. Za prvního draka je advancement **How to train a dragon**.
 
+Od každého druhu můžeš mít **jen jednoho draka**. Když vychováš druhého stejného, v `/mcpets` ti nepřibude a zůstane ti ten původní i s levelem. O 5 jablek přijdeš, takže si radši najdi jiný druh.
+
 ## Jak draka ovládat
 
 Všechny svoje draky najdeš v `/mcpets`. Odtud je přivoláš, venku s tebou může být vždy jen jeden. Když na draka klikneš pravým, otevře se jeho menu:

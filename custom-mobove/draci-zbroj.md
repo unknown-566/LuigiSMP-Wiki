@@ -60,6 +60,14 @@ Sílu máš, jen když na sobě máš všechny 4 kusy od stejného draka.
 - Water a Night se nespustí, když držíš v ruce blok. Při stavění tě to tak neshodí z mostu.
 - Vyhození od Water a Cloud samo o sobě nebolí. Když ale spadneš hlouběji, než odkud jsi letěl, zranění dostaneš.
 
+## Disk Blossoming
+
+Z jedné šupiny od každého z osmi druhů draků a libovolného vanilla disku <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line"> vyrobíš hudební disk **Blossoming** <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+
+![Disk Blossoming recept](../obrazky/recepty/blossoming_disc.gif)
+
+Skladbu složil [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo) a na serveru je s jeho svolením.
+
 ## Advancementy
 
 | Advancement | Za co |

@@ -1,6 +1,6 @@
 # Profil (`/profil`)
 
-`/profil` (nebo `/profile`) je jedno menu, ve kterém najdeš **úplně všechno, co jde na SMP dělat**. Otevřeš ho i tlačítkem **Profil** v pauze (Esc). Nahoře je tvoje hlava s penězi a odehraným časem, pod ní tlačítka.
+`/profil` (nebo `/profile`) je jedno menu, ve kterém najdeš **úplně všechno, co jde na SMP dělat**. V pauze (Esc) je tlačítko **Profil** s rychlou nabídkou: celý profil, domovy, claimy, warpy, objednávky, pošta, jmenovky a nastavení. Nahoře je tvoje hlava s penězi a odehraným časem, pod ní tlačítka.
 
 **Cestování:** domovy, spawn, náhodný teleport (`/rtp`), teleport k hráči (`/tpa`, pravým klikem `/tpahere`), zpět na místo smrti (`/back`), AFK a odkaz na web.
 

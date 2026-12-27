@@ -1,6 +1,6 @@
 # Profile (`/profile`)
 
-`/profile` (or `/profil`) is one menu with **absolutely everything you can do on the SMP**. The **Profile** button in the pause menu (Esc) opens it too. At the top is your head with your money and playtime, below it are the buttons.
+`/profile` (or `/profil`) is one menu with **absolutely everything you can do on the SMP**. The pause menu (Esc) has a **Profile** button with shortcuts to the full profile, homes, claims, warps, orders, mail, nameplates and settings. At the top is your head with your money and playtime, below it are the buttons.
 
 **Travel:** homes, spawn, random teleport (`/rtp`), teleport to a player (`/tpa`, right click for `/tpahere`), back to where you died (`/back`), AFK and a link to the website.
 

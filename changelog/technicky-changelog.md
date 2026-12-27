@@ -11,6 +11,7 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 ### Nové
 * **Draci:** v overworldu je ukrytých osm druhů dračích jeskyní a v každé leží vejce. Draka si vychováš zlatými jablky <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line">, létáš na něm, má vlastní kouzlo a vylepšíš ho až na pět hvězd. K jeskyním vedou kompasy, pro každý druh jeden.
 * **Dračí zbroj:** osm sad ze šupin, které drak shodí s každou novou hvězdou. Celá sada na sobě má sílu podle druhu draka.
+* **Disk Blossoming** <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">: vyrobíš ho z libovolného vanilla disku <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line"> a jedné šupiny od každého z osmi draků. Hudba: [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo).
 * **Roční období:** jaro, léto, podzim a zima po 21 dnech. Mění barvu trávy a listí, růst plodin, výkupní ceny i počasí. Aktuální období ukáže `/season`, růst plodin `/season crops`.
 * **Kosa:** sklidí a znovu osadí pole od 3x3 do 7x7 a pravým klikem se roztočí kolem tebe. Vyrobíš ji v sedmi materiálech.
 * **Kladivo:** těží 3x3, taky v sedmi materiálech.

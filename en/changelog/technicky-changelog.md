@@ -11,6 +11,7 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 ### New
 * **Dragons:** eight kinds of dragon caves are hidden in the overworld, each with an egg inside. Raise your dragon on golden apples <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line"> and fly on it. It has its own spell and can reach five stars. Compasses lead to the caves, one for each kind.
 * **Dragon armor:** eight sets made from the scales a dragon sheds with every new star. Wearing a full set gives you a power that depends on the kind of dragon.
+* **Blossoming disc** <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">: made from any vanilla music disc <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line"> and one scale from each of the eight dragons. Music by [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo).
 * **Seasons:** spring, summer, autumn and winter, 21 days each. They change the color of grass and leaves, crop growth, what the Buyer pays and the weather. `/season` shows the current one, `/season crops` shows how fast crops grow.
 * **Scythe:** harvests and replants a field, from 3x3 up to 7x7, and right-clicking spins it around you. You can craft it in seven materials.
 * **Hammer:** mines 3x3, also in seven materials.

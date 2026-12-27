@@ -60,6 +60,14 @@ A power only works while you wear all 4 pieces from the same dragon.
 - Water and Night don't trigger while you're holding a block, so they won't throw you off a bridge you're building.
 - Being launched by Water or Cloud doesn't hurt by itself. You do take damage if you fall lower than where you took off.
 
+## Blossoming music disc
+
+One scale from each of the eight kinds of dragons and any vanilla music disc <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line"> make the **Blossoming** disc <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+
+![Blossoming disc recipe](../obrazky/recepty/blossoming_disc.gif)
+
+The track is by [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo), who gave us permission to use it.
+
 ## Advancements
 
 | Advancement | How to get it |

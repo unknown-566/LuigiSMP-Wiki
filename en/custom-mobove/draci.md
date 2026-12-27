@@ -67,6 +67,8 @@ You craft it from a normal compass <img src="../obrazky/ikony/compass.png" alt="
 
 Bring all 5 apples with you, because the egg hatches right there in the cave. Your first dragon gives you the **How to train a dragon** advancement.
 
+You can only have **one dragon of each kind**. If you raise a second one of the same kind, it isn't added to `/mcpets` and you keep the one you had, with its level. The 5 apples are gone, so go for a different kind instead.
+
 ## Controlling your dragon
 
 All your dragons are in `/mcpets`. That's where you call them, and only one can be out at a time. Right-click your dragon to open its menu:
