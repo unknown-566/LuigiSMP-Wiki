@@ -16,9 +16,9 @@ Koupené kusy máš navždy a zůstanou ti, i když se ti změní role. V `/home
 
 ## Pojištění ($500)
 
-Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel nebo kotva, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
+Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> nebo kotva, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
 
-- Když máš v ruce **totem**, zachrání tě totem a pojištění ti zůstane.
+- Když máš v ruce **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, zachrání tě totem a pojištění ti zůstane.
 - Do chatu ti přijde svět a souřadnice místa „smrti“ a můžeš se tam vrátit přes `/back` (za $300).
 
 ## Veřejné warpy ($100 za den)
@@ -51,16 +51,16 @@ Stopy za tebou při chůzi. Koupíš je jednou, pak je v `/profil` > **Kosmetika
 
 | Stopa | Cena |
 |---|---|
-| 🍀 Štěstí | $4 000 |
-| 💖 Srdíčka | $5 000 |
-| ❄️ Sněhové vločky | $5 000 |
-| 🎵 Noty | $5 000 |
-| 🌸 Sakura | $6 500 |
-| 🔥 Plameny | $6 500 |
-| 💙 Modré plameny | $8 000 |
-| ⚡ Jiskry | $8 000 |
-| ⭐ Hvězdičky | $10 000 |
-| ✨ Záře | $10 000 |
+| Štěstí <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | $4 000 |
+| Srdíčka <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line"> | $5 000 |
+| Sněhové vločky <img src="../obrazky/ikony/snowball.png" alt="" data-size="line"> | $5 000 |
+| Noty <img src="../obrazky/ikony/note_block.png" alt="" data-size="line"> | $5 000 |
+| Sakura <img src="../obrazky/ikony/pink_petals.png" alt="" data-size="line"> | $6 500 |
+| Plameny <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> | $6 500 |
+| Modré plameny <img src="../obrazky/ikony/soul_lantern.png" alt="" data-size="line"> | $8 000 |
+| Jiskry <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | $8 000 |
+| Hvězdičky <img src="../obrazky/ikony/end_rod.png" alt="" data-size="line"> | $10 000 |
+| Záře <img src="../obrazky/ikony/glow_ink_sac.png" alt="" data-size="line"> | $10 000 |
 
 Nákup je na dva kliky, ať si nic nekoupíš omylem.
 

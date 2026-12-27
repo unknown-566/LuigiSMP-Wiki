@@ -16,9 +16,9 @@ What you buy is yours for good, even if your role changes. `/home` shows how man
 
 ## Insurance ($500)
 
-It saves you on your **next death** on the SMP: instead of dying, you appear at your spawn with full health (bed or anchor, otherwise the server spawn) and **keep your items and XP**. It covers one death, then you need a new one.
+It saves you on your **next death** on the SMP: instead of dying, you appear at your spawn with full health (bed <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> or anchor, otherwise the server spawn) and **keep your items and XP**. It covers one death, then you need a new one.
 
-- If you're holding a **totem**, the totem saves you and you keep the insurance.
+- If you're holding a **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, the totem saves you and you keep the insurance.
 - Chat shows the world and coordinates of your "death", and you can go back there with `/back` (for $300).
 
 ## Public warps ($100 a day)
@@ -51,16 +51,16 @@ Trails behind you when you walk. You buy them once and then turn them on and off
 
 | Trail | Price |
 |---|---|
-| 🍀 Luck | $4,000 |
-| 💖 Hearts | $5,000 |
-| ❄️ Snowflakes | $5,000 |
-| 🎵 Notes | $5,000 |
-| 🌸 Sakura | $6,500 |
-| 🔥 Flames | $6,500 |
-| 💙 Soul flames | $8,000 |
-| ⚡ Sparks | $8,000 |
-| ⭐ Stars | $10,000 |
-| ✨ Glow | $10,000 |
+| Luck <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | $4,000 |
+| Hearts <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line"> | $5,000 |
+| Snowflakes <img src="../obrazky/ikony/snowball.png" alt="" data-size="line"> | $5,000 |
+| Notes <img src="../obrazky/ikony/note_block.png" alt="" data-size="line"> | $5,000 |
+| Sakura <img src="../obrazky/ikony/pink_petals.png" alt="" data-size="line"> | $6,500 |
+| Flames <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> | $6,500 |
+| Soul flames <img src="../obrazky/ikony/soul_lantern.png" alt="" data-size="line"> | $8,000 |
+| Sparks <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | $8,000 |
+| Stars <img src="../obrazky/ikony/end_rod.png" alt="" data-size="line"> | $10,000 |
+| Glow <img src="../obrazky/ikony/glow_ink_sac.png" alt="" data-size="line"> | $10,000 |
 
 Buying takes two clicks, so you don't buy anything by accident.
 
