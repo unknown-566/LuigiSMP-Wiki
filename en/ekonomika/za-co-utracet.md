@@ -62,6 +62,46 @@ Trails behind you when you walk. You buy them once and then turn them on and off
 | Stars <img src="../obrazky/ikony/end_rod.png" alt="" data-size="line"> | $10,000 |
 | Glow <img src="../obrazky/ikony/glow_ink_sac.png" alt="" data-size="line"> | $10,000 |
 
+You buy auras, arrow <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> trails and kill effects once and then turn them on and off in `/profile` > **Cosmetics**. You can have one of each kind on, so an aura, an arrow trail and a kill effect all work together. Others see them from up to 48 blocks away. They don't show while you're invisible or in spectator mode.
+
+### Auras
+
+An animation around you while you stand still.
+
+| Aura | What you see | Price |
+|---|---|---|
+| Halo <img src="../obrazky/ikony/golden_helmet.png" alt="" data-size="line"> | a golden ring above your head | $8,000 |
+| Storm cloud <img src="../obrazky/ikony/water_bucket.png" alt="" data-size="line"> | a small raining cloud above your head | $10,000 |
+| Planets <img src="../obrazky/ikony/ender_pearl.png" alt="" data-size="line"> | three colored orbits around you | $12,000 |
+| Double helix <img src="../obrazky/ikony/twisting_vines.png" alt="" data-size="line"> | two strands rising around your body | $12,000 |
+| Rune circle <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | a circle on the ground with runes rising from it | $15,000 |
+| Wings <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> | wings on your back | $20,000 |
+
+### Arrow trails
+
+An effect behind the arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> you shoot and the tridents <img src="../obrazky/ikony/trident.png" alt="" data-size="line"> you throw.
+
+| Arrow trail | What you see | Price |
+|---|---|---|
+| Ink <img src="../obrazky/ikony/ink_sac.png" alt="" data-size="line"> | a black line of ink | $4,000 |
+| Rainbow trail <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> | a rainbow stripe | $6,000 |
+| Rings <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | rings along the flight path | $6,000 |
+| Spiral <img src="../obrazky/ikony/nautilus_shell.png" alt="" data-size="line"> | two colored spirals | $7,000 |
+| Comet <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | a fiery tail | $8,000 |
+
+### Kill effects
+
+An animation where you kill something (at most two per second).
+
+| Effect | What you see | Price |
+|---|---|---|
+| Soul <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> | souls rising up | $8,000 |
+| Coins <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | a fountain of gold nuggets (you can't pick them up) | $8,000 |
+| Lightning <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | a jagged bolt that doesn't set anything on fire | $10,000 |
+| Firework <img src="../obrazky/ikony/firework_rocket.png" alt="" data-size="line"> | a colored ball that expands | $10,000 |
+| Vortex <img src="../obrazky/ikony/crying_obsidian.png" alt="" data-size="line"> | a purple vortex | $10,000 |
+| Tombstone <img src="../obrazky/ikony/cobblestone_wall.png" alt="" data-size="line"> | a tombstone with a cross for 3 seconds | $12,000 |
+
 Buying takes two clicks, so you don't buy anything by accident.
 
 ## `/back` ($300)

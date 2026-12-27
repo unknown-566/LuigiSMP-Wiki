@@ -13,6 +13,7 @@
 * [Homes and travel](hrani/domovy-a-cestovani.md)
 * [Claims](hrani/claimy.md)
 * [Mail](hrani/posta.md)
+* [Skipping the night](hrani/preskoceni-noci.md)
 
 ## VIP
 * [VIP perks](vip/vyhody.md)
@@ -28,16 +29,22 @@
 * [Emerald gear](itemy-a-mechaniky/emeraldova-vybava.md)
 * [Game mechanics](itemy-a-mechaniky/mechaniky.md)
 * [Kitchen](itemy-a-mechaniky/kuchyne.md)
+* [Scythe and hammer](itemy-a-mechaniky/kosa-a-kladivo.md)
+* [Backpacks](itemy-a-mechaniky/batohy.md)
+* [Seasons](itemy-a-mechaniky/rocni-obdobi.md)
 
 ## Custom mobs
 * [Overview](custom-mobove/prehled.md)
 * [Animals](custom-mobove/zvirata.md)
+* [Dragons](custom-mobove/draci.md)
+* [Dragon armor](custom-mobove/draci-zbroj.md)
 
 ## Fun and community
 * [Plushies](zabava/plysaci.md)
 * [Nameplates](zabava/nameplaty.md)
 * [Creators](zabava/tvurci.md)
 * [Advent calendar](zabava/advent.md)
+* [Item Speedrun](zabava/item-speedrun.md)
 
 ## Halloween 2026
 * [Event overview](halloween/prehled.md)

@@ -1,0 +1,39 @@
+# Batohy
+
+Batoh je truhla <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, kterou nosíš u sebe. Vezmi ho do ruky a otevři pravým klikem.
+
+| Batoh | Místa |
+|---|---|
+| **Small Backpack** <img src="../obrazky/ikony/nx_backpack_small.png" alt="" data-size="line"> | 27, jako truhla <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> |
+| **Medium Backpack** <img src="../obrazky/ikony/nx_backpack_medium.png" alt="" data-size="line"> | 36 |
+| **Large Backpack** <img src="../obrazky/ikony/nx_backpack_large.png" alt="" data-size="line"> | 54, jako dvojitá truhla <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> |
+
+## Recepty
+
+Větší batoh se vyrábí z menšího.
+
+### Small Backpack
+
+![Small Backpack](../obrazky/recepty/backpack_small.png)
+
+### Medium Backpack
+
+![Medium Backpack](../obrazky/recepty/backpack_medium.png)
+
+### Large Backpack
+
+![Large Backpack](../obrazky/recepty/backpack_large.png)
+
+## Dobré vědět
+
+- Před vylepšením batoh vyprázdni. S věcmi uvnitř ho vylepšit nejde.
+- Do batohu nedáš jiný batoh ani shulker box <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
+- Obsah patří ke konkrétnímu batohu. Když ho někomu dáš, dostane i věci v něm, a když ho ztratíš, přijdeš o ně.
+- Jeden batoh může mít otevřený jen jeden hráč.
+
+## Advancementy
+
+| Advancement | Za co |
+|---|---|
+| **Pack Mule** | vyrob batoh |
+| **Everything but the Kitchen Sink** | zaplň ve velkém batohu všechna místa |

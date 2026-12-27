@@ -13,6 +13,7 @@
 * [Domovy a cestování](hrani/domovy-a-cestovani.md)
 * [Claimy](hrani/claimy.md)
 * [Pošta](hrani/posta.md)
+* [Přeskočení noci](hrani/preskoceni-noci.md)
 
 ## VIP
 * [Výhody VIP](vip/vyhody.md)
@@ -28,16 +29,22 @@
 * [Emeraldová výbava](itemy-a-mechaniky/emeraldova-vybava.md)
 * [Herní mechaniky](itemy-a-mechaniky/mechaniky.md)
 * [Kuchyně](itemy-a-mechaniky/kuchyne.md)
+* [Kosa a kladivo](itemy-a-mechaniky/kosa-a-kladivo.md)
+* [Batohy](itemy-a-mechaniky/batohy.md)
+* [Roční období](itemy-a-mechaniky/rocni-obdobi.md)
 
 ## Custom mobové
 * [Přehled](custom-mobove/prehled.md)
 * [Zvířata](custom-mobove/zvirata.md)
+* [Draci](custom-mobove/draci.md)
+* [Dračí zbroj](custom-mobove/draci-zbroj.md)
 
 ## Zábava a komunita
 * [Plyšáci](zabava/plysaci.md)
 * [Nameplaty](zabava/nameplaty.md)
 * [Tvůrci](zabava/tvurci.md)
 * [Adventní kalendář](zabava/advent.md)
+* [Item Speedrun](zabava/item-speedrun.md)
 
 ## Halloween 2026
 * [Přehled eventu](halloween/prehled.md)

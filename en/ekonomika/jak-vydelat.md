@@ -38,6 +38,21 @@ Every vanilla advancement pays you money depending on its frame:
 
 Advancements you finished earlier are paid out **all at once** when you first join.
 
+### Starter tasks
+
+If you've played for less than 10 hours, you have five one-time tasks to do. The money arrives by itself when you finish one, and `/checklist` shows how you're doing.
+
+| Task | Reward |
+|---|---|
+| Set a home (`/sethome`) | $200 |
+| Make a claim (`/claim`) | $200 |
+| Finish a daily quest (`/quests`) | $200 |
+| Sell something to the Buyer at spawn | $200 |
+| Play for 1 hour, AFK doesn't count | $300 |
+| Bonus for all five | $500 |
+
+That's **$1,600** in total.
+
 ## Selling to the Buyer
 
 The **Buyer** at spawn pays you for items. Click them (or type `/buyer` within 5 blocks), put your items in the menu, see how much you'd get, and click **Sell**. Anything the Buyer doesn't take comes back to you.

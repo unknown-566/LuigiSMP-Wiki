@@ -2,7 +2,32 @@
 
 Small server changes, build by build. Big news is announced on Discord, this is the list of all the smaller things that changed.
 
-**Version** `2.8.XXXX`: `2.8` is the server's main version, `XXXX` is the build number (each entry here = +1). Builds up to 2.8.0004b were beta (`b` at the end), from 2.8.0005 the version is released.
+**Version** `2.8.XXXX`: `2.8` is the server's main version, `XXXX` is the build number (each entry here = +1). Builds up to 2.8.0004b were beta (`b` at the end), from 2.8.0005 the version is released. Since update 2.9b the main version is `2.9b`.
+
+---
+
+## 2.9b, DATE
+
+### New
+* **Dragons:** eight kinds of dragon caves are hidden in the overworld, each with an egg inside. Raise your dragon on golden apples <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line"> and fly on it. It has its own spell and can reach five stars. Compasses lead to the caves, one for each kind.
+* **Dragon armor:** eight sets made from the scales a dragon sheds with every new star. Wearing a full set gives you a power that depends on the kind of dragon.
+* **Seasons:** spring, summer, autumn and winter, 21 days each. They change the color of grass and leaves, crop growth, what the Buyer pays and the weather. `/season` shows the current one, `/season crops` shows how fast crops grow.
+* **Scythe:** harvests and replants a field, from 3x3 up to 7x7, and right-clicking spins it around you. You can craft it in seven materials.
+* **Hammer:** mines 3x3, also in seven materials.
+* **Enchantments for the scythe and hammer:** Swath, Swift, Honed, Momentum, Delve and Searing. You get them from the enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> and from librarians.
+* **Backpacks:** three sizes with 27, 36 and 54 slots.
+* **Item Speedrun (`/isr`):** a wheel picks an item and you race to get it in a fresh world, alone or against another player. Winning a versus match pays $250.
+* **Cosmetics:** `/profile` > Cosmetics has 6 auras, 5 arrow <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> trails and 6 kill effects.
+* **Mail, Claim all:** a button in your mail, or `/mail claimall`, claims every reward for the world you're in at once.
+* **Skipping the night:** when someone goes to sleep, the night is skipped after 15 seconds. If you're against it, click [Do not skip] in chat or type `/noc`.
+* **Starter tasks (`/checklist`):** five tasks for players with less than 10 hours of playtime, worth $1,600 in total.
+* **Advancements:** new ones for the scythe, hammer, backpacks, dragon compasses, dragons and dragon armor.
+
+### Changes
+* **Resource pack:** the season colors are a second required resource pack, it downloads by itself.
+* **VIP:** unlimited rerolls in Item Speedrun, everyone else has 5 per run.
+
+See [Dragons](../custom-mobove/draci.md), [Dragon armor](../custom-mobove/draci-zbroj.md), [Seasons](../itemy-a-mechaniky/rocni-obdobi.md), [Scythe and hammer](../itemy-a-mechaniky/kosa-a-kladivo.md), [Backpacks](../itemy-a-mechaniky/batohy.md), [Item Speedrun](../zabava/item-speedrun.md), [Skipping the night](../hrani/preskoceni-noci.md), [Mail](../hrani/posta.md), [How to earn money](../ekonomika/jak-vydelat.md) and [What to spend it on](../ekonomika/za-co-utracet.md).
 
 ---
 

@@ -34,6 +34,7 @@ The language dialog also reminds you if you aren't linked yet. Is it worth it? H
 * Set your first home → [Homes](../hrani/domovy-a-cestovani.md)
 * Protect a piece of land → [Claims](../hrani/claimy.md)
 * Check out the main gamemode → [Rock Bottom](../rock-bottom/zaklady.md)
+* Finish five tasks for money → [Starter tasks](../ekonomika/jak-vydelat.md) (`/checklist`)
 
 ## Handy commands
 

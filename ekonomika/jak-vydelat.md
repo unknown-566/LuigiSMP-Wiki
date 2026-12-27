@@ -38,6 +38,21 @@ Za každý vanilla advancement dostaneš peníze podle rámečku:
 
 Advancementy, které máš splněné z dřívějška, se ti vyplatí **najednou** při prvním připojení.
 
+### Úkoly pro začátek
+
+Když máš odehráno méně než 10 hodin, čeká na tebe pět jednorázových úkolů. Peníze přijdou samy po splnění a přehled ukáže `/checklist`.
+
+| Úkol | Odměna |
+|---|---|
+| Nastav si domov (`/sethome`) | $200 |
+| Zaber si claim (`/claim`) | $200 |
+| Splň denní úkol (`/ukoly`) | $200 |
+| Prodej něco Výkupčímu na spawnu | $200 |
+| Odehraj 1 hodinu, AFK se nepočítá | $300 |
+| Bonus za všech pět | $500 |
+
+Dohromady je to **$1 600**.
+
 ## Výkup
 
 U **Výkupčího** na spawnu prodáš věci za peníze. Klikni na něj (nebo napiš `/vykup`, když stojíš do 5 bloků od něj), dej věci do menu, uvidíš, kolik za ně dostaneš, a klikni na **Prodat**. Co výkupčí nebere, ti vrátí.

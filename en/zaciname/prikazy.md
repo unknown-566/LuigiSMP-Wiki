@@ -13,6 +13,7 @@ Many commands have a Czech and an English name. They do the same thing, so use w
 | `/settings` (`/nastaveni`) | [Personal settings](nastaveni.md) |
 | `/link` | Links your Discord, see [Activity rewards](odmeny-za-aktivitu.md) |
 | `/mail` | [Mail](../hrani/posta.md) |
+| `/mail claimall` | Claims all [mail](../hrani/posta.md) rewards at once |
 | `/playtime`, `/pttop` | Your playtime and the leaderboard |
 | `/web` | Link to the server website |
 
@@ -56,6 +57,7 @@ Details: [How to earn money](../ekonomika/jak-vydelat.md).
 | `/quests` (`/ukoly`) | Daily quests |
 | `/buyer` (`/vykup`), `/value` | Selling items, and the price of the item in your hand |
 | `/order` | [Orders](../ekonomika/jak-vydelat.md): trading between players |
+| `/checklist` | [Starter tasks](../ekonomika/jak-vydelat.md) |
 
 ## Other
 
@@ -66,3 +68,7 @@ Details: [How to earn money](../ekonomika/jak-vydelat.md).
 | `/advent`, `/kalendar` | Advent calendar (December) |
 | `/narozeniny` | Calendar with everyone's birthdays |
 | `/narozeniny <day> <month>` | Sets your birthday (once only), you get a gift that day |
+| `/mcpets` | Your [dragons](../custom-mobove/draci.md) |
+| `/isr` | [Item Speedrun](../zabava/item-speedrun.md) |
+| `/season`, `/season crops` | The current [season](../itemy-a-mechaniky/rocni-obdobi.md), how fast crops grow |
+| `/noc` | Votes against [skipping the night](../hrani/preskoceni-noci.md) |

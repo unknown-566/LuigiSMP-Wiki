@@ -15,7 +15,7 @@ Skoro všechny hlášky na serveru (claimy, pošta, Rock Bottom...) respektují 
 
 ## 2. Pravidla serveru
 
-Při prvním připojení se ti ukáže **Code of Conduct**, vanilkový obrazovka s pravidly, kterou musíš potvrdit, než vstoupíš do světa.
+Při prvním připojení se ti ukáže **Code of Conduct**, vanilková obrazovka s pravidly, kterou musíš potvrdit, než vstoupíš do světa.
 
 ## 3. Info o serveru
 
@@ -34,6 +34,7 @@ Propojení se ti připomene i přímo v dialogu s jazykem, pokud ještě nejsi p
 * Nastav si první domov → [Domovy](../hrani/domovy-a-cestovani.md)
 * Zkus si ochránit pozemek → [Claimy](../hrani/claimy.md)
 * Zajdi se podívat do hlavního gamemode → [Rock Bottom](../rock-bottom/zaklady.md)
+* Splň si pět úkolů za peníze → [Úkoly pro začátek](../ekonomika/jak-vydelat.md) (`/checklist`)
 
 ## Užitečné základní příkazy
 

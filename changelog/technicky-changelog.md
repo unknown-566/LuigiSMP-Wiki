@@ -2,7 +2,32 @@
 
 Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na Discordu, tady je seznam všeho menšího, co se změnilo.
 
-**Verze** `2.8.XXXX`: `2.8` je hlavní verze serveru, `XXXX` číslo buildu (každý zápis sem = +1). Buildy do 2.8.0004b byly beta (`b` na konci), od 2.8.0005 je verze vydaná.
+**Verze** `2.8.XXXX`: `2.8` je hlavní verze serveru, `XXXX` číslo buildu (každý zápis sem = +1). Buildy do 2.8.0004b byly beta (`b` na konci), od 2.8.0005 je verze vydaná. Od updatu 2.9b je hlavní verze `2.9b`.
+
+---
+
+## 2.9b · DATUM
+
+### Nové
+* **Draci:** v overworldu je ukrytých osm druhů dračích jeskyní a v každé leží vejce. Draka si vychováš zlatými jablky <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line">, létáš na něm, má vlastní kouzlo a vylepšíš ho až na pět hvězd. K jeskyním vedou kompasy, pro každý druh jeden.
+* **Dračí zbroj:** osm sad ze šupin, které drak shodí s každou novou hvězdou. Celá sada na sobě má sílu podle druhu draka.
+* **Roční období:** jaro, léto, podzim a zima po 21 dnech. Mění barvu trávy a listí, růst plodin, výkupní ceny i počasí. Aktuální období ukáže `/season`, růst plodin `/season crops`.
+* **Kosa:** sklidí a znovu osadí pole od 3x3 do 7x7 a pravým klikem se roztočí kolem tebe. Vyrobíš ji v sedmi materiálech.
+* **Kladivo:** těží 3x3, taky v sedmi materiálech.
+* **Enchanty na kosu a kladivo:** Swath, Swift, Honed, Momentum, Delve a Searing. Padají v enchantovacím stole <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> a prodávají je knihovníci.
+* **Batohy:** tři velikosti na 27, 36 a 54 míst.
+* **Item Speedrun (`/isr`):** kolo ti vylosuje item a ty ho v novém světě sháníš na čas, sám nebo proti jinému hráči. Za výhru v souboji je $250.
+* **Kosmetika:** v `/profil` > Kosmetika přibylo 6 aur, 5 stop šípů <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> a 6 efektů zabití.
+* **Pošta, Vyzvednout vše:** tlačítko v poště nebo `/mail claimall` vyzvedne naráz všechny odměny pro svět, kde právě jsi.
+* **Přeskočení noci:** když jde někdo spát, noc se po 15 sekundách přeskočí. Kdo je proti, zmáčkne v chatu [Nepřeskakovat] nebo napíše `/noc`.
+* **Úkoly pro začátek (`/checklist`):** pět úkolů pro hráče, kteří mají odehráno méně než 10 hodin, dohromady za $1 600.
+* **Advancementy:** nové za kosu, kladivo, batohy, dračí kompasy, draky a dračí zbroj.
+
+### Změny
+* **Resource pack:** barvy ročních období jsou druhý povinný resource pack, stáhne se sám.
+* **VIP:** neomezené rerolly v Item Speedrunu, ostatní mají 5 na běh.
+
+Viz [Draci](../custom-mobove/draci.md), [Dračí zbroj](../custom-mobove/draci-zbroj.md), [Roční období](../itemy-a-mechaniky/rocni-obdobi.md), [Kosa a kladivo](../itemy-a-mechaniky/kosa-a-kladivo.md), [Batohy](../itemy-a-mechaniky/batohy.md), [Item Speedrun](../zabava/item-speedrun.md), [Přeskočení noci](../hrani/preskoceni-noci.md), [Pošta](../hrani/posta.md), [Jak vydělat](../ekonomika/jak-vydelat.md) a [Za co utrácet](../ekonomika/za-co-utracet.md).
 
 ---
 

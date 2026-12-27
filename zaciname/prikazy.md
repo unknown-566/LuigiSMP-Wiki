@@ -11,6 +11,7 @@ Všechny příkazy SMP na jednom místě. Skoro všechno z toho najdeš i jako t
 | `/nastaveni` | [Osobní nastavení](nastaveni.md) |
 | `/link` | Propojení s Discordem, viz [Odměny za aktivitu](odmeny-za-aktivitu.md) |
 | `/mail` | [Pošta](../hrani/posta.md) |
+| `/mail claimall` | Vyzvedne naráz všechny odměny z [pošty](../hrani/posta.md) |
 | `/playtime`, `/pttop` | Odehraný čas a žebříček |
 | `/web` | Odkaz na web serveru |
 
@@ -54,6 +55,7 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 | `/ukoly` | Denní úkoly |
 | `/vykup`, `/value` | Výkup věcí a cena itemu v ruce |
 | `/order` | [Objednávky](../ekonomika/jak-vydelat.md): nákup a prodej mezi hráči |
+| `/checklist` | [Úkoly pro začátek](../ekonomika/jak-vydelat.md) |
 
 ## Ostatní
 
@@ -64,3 +66,7 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 | `/advent`, `/kalendar` | Adventní kalendář (prosinec) |
 | `/narozeniny` | Kalendář narozenin všech hráčů |
 | `/narozeniny <den> <měsíc>` | Nastaví tvoje narozeniny (jen jednou), v ten den dostaneš dárek |
+| `/mcpets` | Tvoji [draci](../custom-mobove/draci.md) |
+| `/isr` | [Item Speedrun](../zabava/item-speedrun.md) |
+| `/season`, `/season crops` | Aktuální [období](../itemy-a-mechaniky/rocni-obdobi.md), rychlost růstu plodin |
+| `/noc` | Hlas proti [přeskočení noci](../hrani/preskoceni-noci.md) |
