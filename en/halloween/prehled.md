@@ -1,0 +1,45 @@
+# Halloween 2026
+
+> **The event is over.** Halloween 2026 ran from **11 October 2026 20:00** to **2 November 2026**. This page stays as a record of how it worked.
+
+## How to get there
+
+An NPC at the SMP spawn teleports you to the **Halloween lobby**. Use `/spawn` to get back to the SMP.
+
+## Start of the event
+
+When you first join during the event, you get:
+
+* **a book about the event**, which opens by itself,
+* **25 Candies in `/mail`**. You can claim them **only in the Halloween lobby**, and they go straight to your account.
+
+## Candies
+
+**Candies** are the event currency. You get them:
+
+* for **hidden pumpkins** in the lobby,
+* in **minigames** (see [Minigames](minihry.md)),
+* by exchanging SMP money in the shop (a very bad deal, see [Shop](obchod.md)).
+
+You spend them at the stalls in the lobby. The bar at the top of the Halloween lobby and the `/halloween` menu show how many you have.
+
+## Hidden pumpkins
+
+Pumpkins (heads) are hidden around the Halloween lobby. Click one:
+
+* each new pumpkin: **+5 Candies**,
+* all the pumpkins: **+50 Candies** and the **Trick or Treat** music disc in `/mail` (claim it on the SMP). The disc counts towards the *Jukebox Collection* advancement.
+
+You can find each pumpkin only once. `/halloween` shows how many you have.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/halloween` | Menu with your pumpkins and Candies |
+| `/lobby` | Leaves a minigame and takes you back to the lobby (only in a minigame) |
+| `/spawn` | Back to the SMP |
+
+## World rules
+
+In the Halloween lobby and the minigame arenas you can't build, break or use anything (doors, trapdoors, flower pots...).

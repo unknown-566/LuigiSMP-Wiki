@@ -1,0 +1,25 @@
+# Nameplates
+
+A graphic nameplate above your character's head instead of the plain vanilla name.
+
+## Collection: /plates
+
+```
+/plates
+```
+(or `/plate`)
+
+Opens a menu with all the nameplates:
+
+* **Starry Sky**: free, unlocks when you complete absolutely every advancement (vanilla and LuigiSMP's own). Rock Bottom advancements and easter eggs don't count, and for Jukebox Collection the discs without Spider Dance are enough.
+* **Banner**: costs $10,000.
+* **Oak Sign**: costs $50,000.
+* **Donator**: VIP only. When your VIP ends, the nameplate comes off by itself.
+
+VIPs who picked a name color (`/profile` > Cosmetics > Name color) have that color on the name in the nameplate too, whichever nameplate they use. See [VIP](../vip/vyhody.md).
+
+You pay from your SMP balance, see [Economy](../ekonomika/jak-vydelat.md). Click a nameplate you own to equip it, and use "Turn off nameplate" to take it off.
+
+## Seeing your own nameplate
+
+[Settings](../zaciname/nastaveni.md) has a **My nameplate** switch. It only decides whether you see your equipped nameplate above your own head. Other players always see it, whatever you choose there.

@@ -1,0 +1,23 @@
+# Rock Bottom, command list
+
+| Command | What it does |
+|---|---|
+| `/miningspawn` (`/mspawn`, `/miningjoin`) | Teleport to the Rock Bottom spawn |
+| `/miningpoints` | Your Rock Bottom money |
+| `/miningshop` | Buy pickaxes and swords (Blacksmith) |
+| `/miningmarket` | Buy food (Cook) |
+| `/miningupgrades` | Upgrade menu |
+| `/miningrebirth` | Rebirth |
+| `/artifacts` (`/artefakty`) | Artifacts: equipping, the Forge, fragments ([more](artefakty.md)) |
+| `/miningpasak` | Smuggler: swaps fragments 3 → 1, sells the Tremor Ability |
+| `/loadout` | Equip an Ability and an Ultimate |
+| `/gacha` | Gacha pulls and banners ([how they work](gacha.md)) |
+| `/miningcontract` | Daily contracts |
+| `/goals` (`/cile`) | Weekly global goals and your share |
+| `/miningparty` | Mining party |
+| `/mboss` | Boss Dungeon (Tower Skeleton) |
+| `/miningprofile` (`/mp`) | Your profile and statistics, gacha collection and pull history |
+| `/miningbook` | Gives you the Miner's Guide again (a short overview + links to the wiki) |
+| `/miningtop` | Leaderboard |
+
+For details on each system see [The basics](zaklady.md), [Progress](postup.md), [Combat and events](boj-a-eventy.md), [Leaderboard and party](obsah-a-komunita.md).

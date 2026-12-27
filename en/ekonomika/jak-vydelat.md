@@ -1,0 +1,70 @@
+# Economy and money
+
+The SMP map has its own currency (Rock Bottom has [its own money](../rock-bottom/zaklady.md), completely separate).
+
+| Command | What it does |
+|---|---|
+| `/send <player> <amount>` | Sends money to another player |
+| `/balance [player]` | Balance (yours or someone else's) |
+| `/balancetop [page]` | Leaderboard of the richest players |
+| `/quests` | Your quests for today |
+| `/buyer` | Sells items to the Buyer at spawn |
+| `/value` | How much you get for the item in your hand |
+
+It's all in the [`/profile`](../hrani/profil.md) menu too. For ways to use your money, see [What to spend it on](za-co-utracet.md).
+
+## How to earn
+
+### Playtime
+Every **hour you play** gives you **$50**. Time spent AFK doesn't count.
+
+If you don't move your camera, click, chat or use a command for **5 minutes**, you go AFK automatically and others see it in chat. Move and you're back.
+
+### Daily quests (`/quests`)
+Every day you get **3 quests**, each of a different type: mining, killing, fishing, crafting, food, breeding, taming, enchanting and trading with villagers. The same quest won't come back for at least 7 days. Each quest shows its reward.
+
+- Quests only count on the SMP (overworld, Nether, End).
+- Blocks you placed yourself don't count when you mine them.
+- Crops (wheat, carrots, potatoes, beetroot, nether wart, cocoa) only count when fully grown.
+
+### Advancements
+Every vanilla advancement pays you money depending on its frame:
+
+| Frame | Reward |
+|---|---|
+| normal | $25 |
+| goal | $60 |
+| challenge | $150 |
+
+Advancements you finished earlier are paid out **all at once** when you first join.
+
+## Selling to the Buyer
+
+The **Buyer** at spawn pays you for items. Click them (or type `/buyer` within 5 blocks), put your items in the menu, see how much you'd get, and click **Sell**. Anything the Buyer doesn't take comes back to you.
+
+The Buyer takes almost everything you can get in survival: raw materials, blocks, plants, flowers, food, tools, armor, and rare things like elytra or music discs.
+
+**Prices:**
+- Raw materials (ores, wood, flowers, farmed food...) have a fixed price. Ores mined with Silk Touch cost as much as what they would have dropped.
+- Oxidized and waxed copper costs the same as plain copper, and concrete the same as concrete powder.
+- Crafted items are priced by the materials in their recipe, always the **cheapest** recipe. So you can't make money just by crafting.
+- Tools and armor: the more worn, the cheaper.
+- The Buyer **doesn't take** named items, enchanted items, custom items, potions, enchanted books or filled shulker boxes.
+
+**To check a price**, use `/value` (item in hand), look in the sell menu, which shows what you'd get, or open the [Price list](cenik-vykupu.md) with everything in it.
+
+**Daily limit:** for each kind of item you can sell **$150** worth per day (always at least 16 pieces, at most 512). Anything above the limit sells for only **10 %** of the price. The limit resets at midnight. `/value` tells you how much you have left.
+
+## Orders (`/order`)
+
+Trading between players. If you need something, you make an **order**: pick an item, how many you want and what you'll pay for each. The money is taken right away and waits in the order.
+
+- **Selling:** `/order` lists everyone else's orders (sort them by price per item, newest, number of deliveries...). Click an order, put the items in, and you get the money immediately.
+- **Buying:** `/order` > **Your orders** > **New order**. Delivered items wait for you there. You can also cancel an order, and the unused money comes back to you.
+- An order expires after **7 days**.
+
+`/orders` works the same.
+
+## Webshop
+
+The server also has a webshop for real-money purchases (cosmetics, VIP and so on). The link is on the server website (`/web`), and for VIP also in `/vip`. The perks are on the [VIP](../vip/vyhody.md) page.
