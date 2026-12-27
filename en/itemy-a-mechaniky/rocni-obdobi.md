@@ -1,6 +1,6 @@
 # Seasons
 
-The server goes through spring, summer, autumn and winter. Each one lasts **21 days** and then changes by itself. `/season` shows the current one.
+The server goes through spring, summer, autumn and winter. Each one lasts **21 days** and then changes by itself. `/season` shows the current one. To see when it ends, open `/profile` and hover over your head.
 
 The season changes the color of grass and leaves, how fast crops grow, what the Buyer pays and the weather. Growth and weather only change in the main world.
 

@@ -1,6 +1,6 @@
 # Roční období
 
-Na serveru se střídá jaro, léto, podzim a zima. Každé trvá **21 dní** a změní se samo. Aktuální období ukáže `/season`.
+Na serveru se střídá jaro, léto, podzim a zima. Každé trvá **21 dní** a změní se samo. Aktuální období ukáže `/season`. Kdy skončí, uvidíš v `/profil`, když najedeš myší na svoji hlavu.
 
 Období mění barvu trávy a listí, rychlost růstu plodin, výkupní ceny a počasí. Růst a počasí se týkají jen hlavního světa.
 
