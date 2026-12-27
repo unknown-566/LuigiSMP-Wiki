@@ -25,7 +25,7 @@ Když vejce někdo vezme před tebou, musíš najít jinou jeskyni. Na začátku
 
 Každý druh má svůj kompas. Drž ho v ruce a ukáže ti cestu k nejbližší jeskyni svého druhu, kde ještě leží vejce. Když se vejce mezitím někomu vylíhne, kompas přeskočí na další jeskyni. Pokud se střelka jen točí, žádné vejce toho druhu už nezbývá, nebo jsi mimo overworld.
 
-Vyrobíš ho z obyčejného kompasu <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 ametystových střepů <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> a 4 kusů suroviny, která k drakovi patří. Recept se ti objeví v knize receptů, jakmile tu surovinu poprvé získáš. Výšku kompas neukazuje, k drakovi Dark se musíš prokopat.
+Vyrobíš ho z obyčejného kompasu <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 ametystových střepů <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> a 4 kusů suroviny, která k drakovi patří. Všech osm receptů najdeš v knize receptů. Výšku kompas neukazuje, k drakovi Dark se musíš prokopat.
 
 ### Fire: ohnivá hůl
 

@@ -25,7 +25,7 @@ If someone took the egg before you, you have to find another cave. At the start 
 
 Each kind has its own compass. Hold it and it leads you to the nearest cave of its kind that still has an egg. If someone hatches that egg in the meantime, the compass switches to the next cave. If the needle just spins, there are no eggs of that kind left, or you're not in the overworld.
 
-You craft it from a normal compass <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 amethyst shards <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> and 4 of a material that suits the dragon. The recipe shows up in your recipe book once you first get that material. The compass doesn't show height, so for Dark you have to dig down.
+You craft it from a normal compass <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 amethyst shards <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> and 4 of a material that suits the dragon. All eight recipes are in your recipe book. The compass doesn't show height, so for Dark you have to dig down.
 
 ### Fire: blaze rod
 
