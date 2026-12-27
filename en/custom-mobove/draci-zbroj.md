@@ -66,7 +66,7 @@ One scale from each of the eight kinds of dragons and any vanilla music disc <im
 
 ![Blossoming disc recipe](../obrazky/recepty/blossoming_disc.gif)
 
-The track is by [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo), who gave us permission to use it.
+The track is by [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo), who gave us permission to use it. The disc counts towards the *Jukebox Collection* <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> advancement.
 
 ## Advancements
 

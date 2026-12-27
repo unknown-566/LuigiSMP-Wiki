@@ -66,7 +66,7 @@ Z jedné šupiny od každého z osmi druhů draků a libovolného vanilla disku 
 
 ![Disk Blossoming recept](../obrazky/recepty/blossoming_disc.gif)
 
-Skladbu složil [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo) a na serveru je s jeho svolením.
+Skladbu složil [MongooseOST](https://www.youtube.com/watch?v=zx6aolRAumo) a na serveru je s jeho svolením. Disk se počítá do advancementu *Jukebox Collection* <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line">.
 
 ## Advancementy
 
