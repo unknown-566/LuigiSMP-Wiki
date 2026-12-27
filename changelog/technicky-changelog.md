@@ -6,7 +6,7 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 
 ---
 
-## 2.9b · DATUM
+## 2.9b · 27. 12. 2026
 
 ### Nové
 * **Draci:** v overworldu je ukrytých osm druhů dračích jeskyní a v každé leží vejce. Draka si vychováš zlatými jablky <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line">, létáš na něm, má vlastní kouzlo a vylepšíš ho až na pět hvězd. K jeskyním vedou kompasy, pro každý druh jeden.

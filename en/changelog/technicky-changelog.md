@@ -6,7 +6,7 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 
 ---
 
-## 2.9b, DATE
+## 2.9b, 27 December 2026
 
 ### New
 * **Dragons:** eight kinds of dragon caves are hidden in the overworld, each with an egg inside. Raise your dragon on golden apples <img src="../obrazky/ikony/golden_apple.png" alt="" data-size="line"> and fly on it. It has its own spell and can reach five stars. Compasses lead to the caves, one for each kind.
