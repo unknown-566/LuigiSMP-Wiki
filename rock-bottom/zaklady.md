@@ -5,12 +5,12 @@
 ```
 /miningspawn
 ```
-(nebo `/mspawn`, `/miningjoin`) teleportuje tě na spawn Rock Bottomu. Při úplně prvním vstupu dostaneš uvítací zprávu a knihu **Průvodce horníka**: na pár stránkách stručně všechno podstatné a na konci klikací odkazy na tuhle wiki. Je v jazyce, který máš nastavený přes `/lang`, a když se na serveru něco změní, vymění se ti v inventáři sama za novou. Ztratíš ji? Znovu ji dá `/miningbook`.
+(nebo `/mspawn`, `/miningjoin`) teleportuje tě na spawn Rock Bottomu. Při úplně prvním vstupu dostaneš uvítací zprávu a knihu <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> **Průvodce horníka**: na pár stránkách stručně všechno podstatné a na konci klikací odkazy na tuhle wiki. Je v jazyce, který máš nastavený přes `/lang`, a když se na serveru něco změní, vymění se ti v inventáři sama za novou. Ztratíš ji? Znovu ji dá `/miningbook`.
 
 ## Základní smyčka
 
 1. Vejdeš do dolu (projdeš vchodem).
-2. Rozbíjíš rudné žíly krumpáčem, je jich 9 druhů, od uhlí až po ancient debris.
+2. Rozbíjíš rudné žíly krumpáčem, je jich 9 druhů, od uhlí <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> až po ancient debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line">.
 3. Ruda **nezmizí navždy**, žíla se po chvíli obnoví, aby se dala těžit znovu.
 4. Prodáváš vytěženou rudu u **Bankéře** za peníze Rock Bottomu (samostatná měna, jiná než na SMP mapě).
 5. Za peníze si u dalších NPC kupuješ lepší vybavení a [postupuješ dál](postup.md).
@@ -42,7 +42,7 @@ Ať už tě zabije mob, dojde ti kyslík, nebo cokoliv jiného, vždycky tě to 
 | **Black Market** | Prodej rudy za víc peněz, ale s rizikem |
 | **Kovář** | Krumpáče, meče, [upgrady](postup.md) |
 | **Kuchař** | Jídlo (v dole se hlad ubírá normálně, venku ne) |
-| **Pašerák** | Výměna úlomků [artefaktů](artefakty.md), Schopnost Otřes |
+| **Pašerák** | Výměna úlomků [artefaktů](artefakty.md), Schopnost Otřes <img src="../obrazky/ikony/slime_ball.png" alt="" data-size="line"> |
 
 ## Co dál
 

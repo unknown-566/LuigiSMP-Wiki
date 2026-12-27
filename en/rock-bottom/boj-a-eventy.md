@@ -84,16 +84,16 @@ Every mob has a role. The numbers below are for the first zone. In deeper zones 
 | Skeleton | grunt | 12 | 2.5 | attacks up close |
 | Trapper Spider | trap | 10 | 1.5 | lays traps |
 | Poison Spider | poison | 10 | 1.5 | makes a poisonous area |
-| Skeleton Archer | shooter | 9 | 2 | shoots a bow |
+| Skeleton Archer | shooter | 9 | 2 | shoots a bow <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> |
 | Skeleton Mage | shooter | 9 | 2 | casts spells from a distance |
-| Goblin Archer | shooter | 10 | 2 | shoots a bow, throws bombs |
+| Goblin Archer | shooter | 10 | 2 | shoots a bow <img src="../obrazky/ikony/bow.png" alt="" data-size="line">, throws bombs |
 | Goblin Shaman | healer | 12 | 2 | heals other mobs and throws fireballs, kill it first |
 | **Goblin Assassin** | killer | 11 | **4** | fast and hits the hardest, but dies easily |
 | **Goblin Warrior** | tank | **24** | 3.5 | slow, takes a lot of hits |
 | Elite Spider | elite | 36 | 4.5 | stomp and lunge |
 | Elite Skeleton | elite | 40 | 4.5 | strong close attacks |
 
-A mob's attacks aren't all the same: a light one deals about half the hit, a heavy one up to 1.5×. For example, a Goblin Assassin in the Crystal Core has **31 health** and usually takes about **7 HP** from you (3.5 hearts), and a Goblin Warrior there has **67 health**.
+A mob's attacks aren't all the same: a light one deals about half the hit, a heavy one up to 1.5×. For example, a Goblin Assassin in the Crystal Core has **31 health** and usually takes about **7 HP** from you (3.5 hearts <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line">), and a Goblin Warrior there has **67 health**.
 
 ## Boss Dungeon: Tower Skeleton
 
@@ -149,10 +149,10 @@ With more people the boss has more health: 2 players ×1.5, 3 players ×2, 4 pla
 
 | | Money | Artifact fragments | Refined ore | Extra |
 |---|---|---|---|---|
-| I | 2,000 | 2× 3★ | 4× Diamond | |
-| II | 5,000 | 2× 3★, 1× 4★ | 5× Emerald | |
-| III | 9,000 | 2× 4★ | 6× Amethyst Shard | 10 % chance of a new Ability |
-| IV | 15,000 | 3× 4★ | 8× Netherite Scrap | 20 % chance of a new Ability |
+| I | 2,000 | 2× 3★ | 4× Diamond <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | |
+| II | 5,000 | 2× 3★, 1× 4★ | 5× Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | |
+| III | 9,000 | 2× 4★ | 6× Amethyst Shard <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | 10 % chance of a new Ability |
+| IV | 15,000 | 3× 4★ | 8× Netherite Scrap <img src="../obrazky/ikony/netherite_scrap.png" alt="" data-size="line"> | 20 % chance of a new Ability |
 
 **You get full rewards 3× a week** (resets on Monday). After that you can keep fighting, but you only get 10 % of the money.
 

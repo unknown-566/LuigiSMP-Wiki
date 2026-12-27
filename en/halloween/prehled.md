@@ -10,7 +10,7 @@ An NPC at the SMP spawn teleports you to the **Halloween lobby**. Use `/spawn` t
 
 When you first join during the event, you get:
 
-* **a book about the event**, which opens by itself,
+* **a book about the event** <img src="../obrazky/ikony/written_book.png" alt="" data-size="line">, which opens by itself,
 * **25 Candies in `/mail`**. You can claim them **only in the Halloween lobby**, and they go straight to your account.
 
 ## Candies
@@ -28,7 +28,7 @@ You spend them at the stalls in the lobby. The bar at the top of the Halloween l
 Pumpkins (heads) are hidden around the Halloween lobby. Click one:
 
 * each new pumpkin: **+5 Candies**,
-* all the pumpkins: **+50 Candies** and the **Trick or Treat** music disc in `/mail` (claim it on the SMP). The disc counts towards the *Jukebox Collection* advancement.
+* all the pumpkins: **+50 Candies** and the **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> music disc in `/mail` (claim it on the SMP). The disc counts towards the *Jukebox Collection* advancement.
 
 You can find each pumpkin only once. `/halloween` shows how many you have.
 
@@ -42,4 +42,4 @@ You can find each pumpkin only once. `/halloween` shows how many you have.
 
 ## World rules
 
-In the Halloween lobby and the minigame arenas you can't build, break or use anything (doors, trapdoors, flower pots...).
+In the Halloween lobby and the minigame arenas you can't build, break or use anything (doors <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, trapdoors <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line">, flower pots...).

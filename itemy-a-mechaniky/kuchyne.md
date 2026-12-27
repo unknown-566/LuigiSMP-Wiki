@@ -1,20 +1,20 @@
 # Kuchyně
 
-Vlastní jídla ve stylu Farmer's Delight: pěstuješ rajčata, krájíš nožem, pečeš, vaříš v hrnci a skládáš burgery. Názvy itemů na téhle stránce jsou stejné jako ve hře. Nasycení je ve stehýnkách 🍗 jako v liště hladu.
+Vlastní jídla ve stylu Farmer's Delight: pěstuješ rajčata <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, krájíš nožem <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, pečeš, vaříš v hrnci <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> a skládáš burgery. Názvy itemů na téhle stránce jsou stejné jako ve hře. Nasycení je ve stehýnkách <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> jako v liště hladu.
 
 Malá jídla (syrová i opečená slanina a plátky masa, vejce, zelenina, sušenky, plátky dortů a koláčů) sníš dvakrát rychleji než ostatní.
 
-Textury nožů, rajčat, hrnce a většiny jídel pochází z módu Farmer's Delight (vectorwing, licence MIT).
+Textury nožů <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, rajčat <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, hrnce <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> a většiny jídel pochází z módu Farmer's Delight (vectorwing, licence MIT).
 
 ## Rychlý přehled
 
 | Co | Kde |
 |---|---|
-| Semínka rajčat | sniffer, wandering trader, truhly ve vesnicích, veverky, farmář |
-| Zelí a cibule | pobřeží, květina Allium, kypření motykou, trader, truhly, farmář |
-| Krájení | nůž na krájecím prkénku |
-| Pečení | pec, udírna, táborák |
-| Vaření | hrnec na táboráku |
+| Semínka rajčat <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | sniffer, wandering trader, truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> ve vesnicích, veverky, farmář |
+| Zelí <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> a cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | pobřeží, květina Allium <img src="../obrazky/ikony/allium.png" alt="" data-size="line">, kypření motykou, trader, truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, farmář |
+| Krájení | nůž <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line"> na krájecím prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> |
+| Pečení | pec <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, udírna <img src="../obrazky/ikony/smoker.png" alt="" data-size="line">, táborák <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
+| Vaření | hrnec <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> na táboráku <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> |
 | Burgery a sendviče | crafting |
 
 ## Nože
@@ -27,17 +27,17 @@ Textury nožů, rajčat, hrnce a většiny jídel pochází z módu Farmer's Del
 
 ## Krájení
 
-Krájí se na **Cutting Board** (krájecím prkénku).
+Krájí se na **Cutting Board** (krájecím prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line">).
 
-**Recept:** Stick a 2 prkna (jakákoliv, obrázek je střídá), dvakrát pod sebou:
+**Recept:** Stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> a 2 prkna (jakákoliv, obrázek je střídá), dvakrát pod sebou:
 
 ![Cutting Board recept](../obrazky/recepty/cutting_board.gif)
 
-1. Polož prkénko na blok.
+1. Polož prkénko <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> na blok.
 2. Pravým klikem na něj polož **surovinu** (1 kus). Položit jde jen to, co se dá nakrájet.
-3. Pravým klikem **nožem** ji nakrájej. Výsledek vypadne na prkénku a nůž ztratí 1 výdrž.
+3. Pravým klikem **nožem** <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line"> ji nakrájej. Výsledek vypadne na prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> a nůž ztratí 1 výdrž.
 
-Položenou surovinu vezmeš zpátky pravým klikem prázdnou rukou. Když prkénko rozbiješ, surovina vypadne.
+Položenou surovinu vezmeš zpátky pravým klikem prázdnou rukou. Když prkénko <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> rozbiješ, surovina vypadne.
 
 | | |
 |---|---|
@@ -56,66 +56,66 @@ Položenou surovinu vezmeš zpátky pravým klikem prázdnou rukou. Když prkén
 
 | Zdroj | Jak |
 |---|---|
-| **Sniffer** | když něco vyhrabe, občas k tomu vyhrabe i semínko rajčete |
-| **Wandering trader** | některý je prodává, 1 Emerald za 3 semínka |
-| **Truhly** | v domech ve vesnicích a v zásobách vraků lodí |
+| **Sniffer** | když něco vyhrabe, občas k tomu vyhrabe i semínko rajčete <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> |
+| **Wandering trader** | některý je prodává, 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> za 3 semínka |
+| **Truhly** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | v domech ve vesnicích a v zásobách vraků lodí |
 | **Divoká veverka** | může semínko upustit |
 | **Ochočená veverka** | občas ti semínko sama přinese |
-| **Farmář** | vesničan farmář, který postoupí na Apprentice, je může prodávat (1 Emerald za 4 semínka) |
+| **Farmář** | vesničan farmář, který postoupí na Apprentice, je může prodávat (1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> za 4 semínka) |
 
 ### Pěstování
 
-**Tomato Seeds** zasaď na **záhon**, jinam nejdou. Rostou ve 4 stádiích, stejně rychle jako pšenice a podle stejných pravidel:
+**Tomato Seeds** <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> zasaď na **záhon**, jinam nejdou. Rostou ve 4 stádiích, stejně rychle jako pšenice <img src="../obrazky/ikony/wheat.png" alt="" data-size="line"> a podle stejných pravidel:
 
 - zavlažovaný záhon a záhony kolem rostlinu zrychlují
 - rostliny natěsno (v obou směrech nebo úhlopříčně) rostou pomaleji, nejlepší je sázet v řadách
 - potřebují světlo
-- Bone Meal posune rostlinu o 1 stádium
+- Bone Meal <img src="../obrazky/ikony/bone_meal.png" alt="" data-size="line"> posune rostlinu o 1 stádium
 - rozšlapaný nebo rozbitý záhon rostlinu shodí
 
 ### Sklizeň
 
 | Jak | Dostaneš | Rostlina |
 |---|---|---|
-| **pravý klik** na zralé rajče | 2–3 Tomato, 1–2 Tomato Seeds | vrátí se do 1. stádia a roste dál |
-| **rozbití** zralého rajčete | 1–3 Tomato, 1–2 Tomato Seeds | zmizí |
-| **rozbití** nezralého rajčete | 1 Tomato Seeds | zmizí |
+| **pravý klik** na zralé rajče <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> | 2–3 Tomato, 1–2 Tomato Seeds <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | vrátí se do 1. stádia a roste dál |
+| **rozbití** zralého rajčete <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> | 1–3 Tomato, 1–2 Tomato Seeds <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | zmizí |
+| **rozbití** nezralého rajčete <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> | 1 Tomato Seeds <img src="../obrazky/ikony/nx_tomato_seeds.png" alt="" data-size="line"> | zmizí |
 
-**Tomato** se dá i sníst: 🍗 1,5.
+**Tomato** <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> se dá i sníst: <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5.
 
 ## Zelí a cibule
 
-**Cabbage Seeds** a **Onion** zasaď pravým klikem na **záhon**. Rostou podle stejných pravidel jako rajčata (voda, světlo, řady, Bone Meal) a dozrají za stejnou dobu. Ze začátku vypadají stejně jako mladé rajče, poznáš je až zralé.
+**Cabbage Seeds** <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> a **Onion** <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> zasaď pravým klikem na **záhon**. Rostou podle stejných pravidel jako rajčata <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> (voda, světlo, řady, Bone Meal <img src="../obrazky/ikony/bone_meal.png" alt="" data-size="line">) a dozrají za stejnou dobu. Ze začátku vypadají stejně jako mladé rajče, poznáš je až zralé.
 
 | Rostlina | Rozbití zralé | Rozbití nezralé |
 |---|---|---|
-| **Zelí** | 1 Cabbage, 1–2 Cabbage Seeds | 1 Cabbage Seeds |
-| **Cibule** | 2–4 Onion | 1 Onion |
+| **Zelí** <img src="../obrazky/ikony/nx_cabbage.png" alt="" data-size="line"> | 1 Cabbage, 1–2 Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | 1 Cabbage Seeds |
+| **Cibule** <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> | 2–4 Onion | 1 Onion |
 
-Cibule se sází přímo, semínka nemá. Obojí jde i sníst: 🍗 1.
+Cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> se sází přímo, semínka nemá. Obojí jde i sníst: <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1.
 
 ### Kde je vzít
 
 | Zdroj | Zelí | Cibule |
 |---|---|---|
-| **Pobřeží** | tráva nebo kapradí u písku či vody, v úrovni moře: šance na Cabbage Seeds | |
-| **Allium** | | utržená květina Allium (cibule je stejný rod) občas dá i cibuli |
-| **Kypření motykou** | | když v louce, pláni nebo lese uděláš ze trávy nebo hlíny záhon, občas vyhrabeš divokou cibuli |
-| **Truhly** | zásoby vraků lodí, domy ve vesnicích | domy ve vesnicích |
-| **Wandering trader** | některý prodává 3 semínka za 1 Emerald | některý prodává 4 cibule za 1 Emerald |
-| **Farmář** | jako u rajčat (Apprentice) | jako u rajčat (Apprentice) |
+| **Pobřeží** | tráva nebo kapradí u písku či vody, v úrovni moře: šance na Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
+| **Allium** <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> | | utržená květina Allium (cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> je stejný rod) občas dá i cibuli |
+| **Kypření motykou** | | když v louce, pláni nebo lese uděláš ze trávy nebo hlíny záhon, občas vyhrabeš divokou cibuli <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
+| **Truhly** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | zásoby vraků lodí, domy ve vesnicích | domy ve vesnicích |
+| **Wandering trader** | některý prodává 3 semínka za 1 Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | některý prodává 4 cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> za 1 Emerald |
+| **Farmář** | jako u rajčat <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line"> (Apprentice) | jako u rajčat (Apprentice) |
 
 ## Pečení
 
 | | |
 |---|---|
-| Minced Beef → **Beef Patty** · pec, udírna, táborák · 🍗 2<br>![Minced Beef](../obrazky/recepty/smelt_beef_patty.png) | Bacon → **Cooked Bacon** · pec, udírna, táborák · 🍗 2<br>![Bacon](../obrazky/recepty/smelt_cooked_bacon.png) |
-| Egg → **Fried Egg** · pec, udírna, táborák · 🍗 1,5<br>![Egg](../obrazky/recepty/smelt_fried_egg.png) | Raw Pizza → **Pizza** · jen pec · 🍗 2,5 za dílek<br>![Raw Pizza](../obrazky/recepty/smelt_pizza.png) |
-| Raw Chicken Cuts → **Cooked Chicken Cuts** · pec, udírna, táborák · 🍗 1,5<br>![Raw Chicken Cuts](../obrazky/recepty/smelt_cooked_chicken_cuts.png) | Raw Cod Slice → **Cooked Cod Slice** · pec, udírna, táborák · 🍗 1,5<br>![Raw Cod Slice](../obrazky/recepty/smelt_cooked_cod_slice.png) |
-| Raw Salmon Slice → **Cooked Salmon Slice** · pec, udírna, táborák · 🍗 1,5<br>![Raw Salmon Slice](../obrazky/recepty/smelt_cooked_salmon_slice.png) | Raw Mutton Chops → **Cooked Mutton Chops** · pec, udírna, táborák · 🍗 1,5<br>![Raw Mutton Chops](../obrazky/recepty/smelt_cooked_mutton_chops.png) |
-| Milk Bucket → **Cheese** · pec, udírna · 🍗 2,5<br>![Milk Bucket](../obrazky/recepty/smelt_cheese.png) |  |
+| Minced Beef → **Beef Patty** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2<br>![Minced Beef](../obrazky/recepty/smelt_beef_patty.png) | Bacon → **Cooked Bacon** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2<br>![Bacon](../obrazky/recepty/smelt_cooked_bacon.png) |
+| Egg → **Fried Egg** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5<br>![Egg](../obrazky/recepty/smelt_fried_egg.png) | Raw Pizza → **Pizza** · jen pec · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5 za dílek<br>![Raw Pizza](../obrazky/recepty/smelt_pizza.png) |
+| Raw Chicken Cuts → **Cooked Chicken Cuts** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5<br>![Raw Chicken Cuts](../obrazky/recepty/smelt_cooked_chicken_cuts.png) | Raw Cod Slice → **Cooked Cod Slice** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5<br>![Raw Cod Slice](../obrazky/recepty/smelt_cooked_cod_slice.png) |
+| Raw Salmon Slice → **Cooked Salmon Slice** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5<br>![Raw Salmon Slice](../obrazky/recepty/smelt_cooked_salmon_slice.png) | Raw Mutton Chops → **Cooked Mutton Chops** · pec, udírna, táborák · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5<br>![Raw Mutton Chops](../obrazky/recepty/smelt_cooked_mutton_chops.png) |
+| Milk Bucket → **Cheese** · pec, udírna · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5<br>![Milk Bucket](../obrazky/recepty/smelt_cheese.png) |  |
 
-U sýra zůstane prázdný kbelík v peci.
+U sýra <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line"> zůstane prázdný kbelík <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> v peci <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">.
 
 ## Hrnec
 
@@ -123,29 +123,29 @@ U sýra zůstane prázdný kbelík v peci.
 
 ![Cooking Pot recept](../obrazky/recepty/cooking_pot.png)
 
-Kbelík se ti vrátí prázdný.
+Kbelík <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> se ti vrátí prázdný.
 
 ### Jak vařit
 
-1. Postav hrnec na **zapálený táborák** (stačí i oheň nebo magma).
+1. Postav hrnec <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> na **zapálený táborák** <img src="../obrazky/ikony/campfire.png" alt="" data-size="line"> (stačí i oheň nebo magma).
 2. Pravým klikem ho otevři.
-3. Vlevo dej **přísady**, do slotu pod výsledkem dej **Bowl** (u pití **Glass Bottle**).
+3. Vlevo dej **přísady**, do slotu pod výsledkem dej **Bowl** <img src="../obrazky/ikony/bowl.png" alt="" data-size="line"> (u pití **Glass Bottle** <img src="../obrazky/ikony/glass_bottle.png" alt="" data-size="line">).
 4. Šipka ukazuje postup. Vaří se i se zavřeným oknem.
 5. Hotové jídlo si vezmi vpravo.
 
-Když hrnec rozbiješ, obsah vypadne.
+Když hrnec <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> rozbiješ, obsah vypadne.
 
 | | |
 |---|---|
-| **Tomato Sauce** · 1 min · přísada<br>![Tomato Sauce](../obrazky/recepty/pot_tomato_sauce.png) | **Vegetable Soup** · 1,5 min · 🍗 5<br>![Vegetable Soup](../obrazky/recepty/pot_vegetable_soup.png) |
-| **Pasta with Meatballs** · 1,5 min · 🍗 6<br>![Pasta with Meatballs](../obrazky/recepty/pot_pasta_with_meatballs.png) | **Beef Stew** · 1,5 min · 🍗 6<br>![Beef Stew](../obrazky/recepty/pot_beef_stew.png) |
-| **Chicken Soup** · 1,5 min · 🍗 6<br>![Chicken Soup](../obrazky/recepty/pot_chicken_soup.png) | **Fish Stew** (Raw Cod nebo Raw Salmon) · 1,5 min · 🍗 6<br>![Fish Stew](../obrazky/recepty/pot_fish_stew.gif) |
-| **Onion Soup** · 1,5 min · 🍗 6<br>![Onion Soup](../obrazky/recepty/pot_onion_soup.png) | **Ratatouille** · 1,5 min · 🍗 5<br>![Ratatouille](../obrazky/recepty/pot_ratatouille.png) |
-| **Noodle Soup** · 1,5 min · 🍗 7<br>![Noodle Soup](../obrazky/recepty/pot_noodle_soup.png) | **Cabbage Rolls** *(bez nádoby)* · 1 min · 🍗 2,5<br>![Cabbage Rolls](../obrazky/recepty/pot_cabbage_rolls.png) |
-| **Dumplings** *(bez nádoby)* · 1 min · 🍗 4<br>![Dumplings](../obrazky/recepty/pot_dumplings.png) | **Pumpkin Soup** · 1,5 min · 🍗 7<br>![Pumpkin Soup](../obrazky/recepty/pot_pumpkin_soup.png) |
-| **Baked Cod Stew** · 1,5 min · 🍗 7<br>![Baked Cod Stew](../obrazky/recepty/pot_baked_cod_stew.png) | **Pasta with Mutton Chop** · 1,5 min · 🍗 6<br>![Pasta with Mutton Chop](../obrazky/recepty/pot_pasta_with_mutton_chop.png) |
-| **Bone Broth** (Glow Berries, Brown Mushroom nebo Red Mushroom) · 1 min · 🍗 4<br>![Bone Broth](../obrazky/recepty/pot_bone_broth.gif) | **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) |
-| **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) | **Glow Berry Custard** *(Glass Bottle)* · 1 min · 🍗 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |
+| **Tomato Sauce** · 1 min · přísada<br>![Tomato Sauce](../obrazky/recepty/pot_tomato_sauce.png) | **Vegetable Soup** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5<br>![Vegetable Soup](../obrazky/recepty/pot_vegetable_soup.png) |
+| **Pasta with Meatballs** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Pasta with Meatballs](../obrazky/recepty/pot_pasta_with_meatballs.png) | **Beef Stew** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Beef Stew](../obrazky/recepty/pot_beef_stew.png) |
+| **Chicken Soup** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Chicken Soup](../obrazky/recepty/pot_chicken_soup.png) | **Fish Stew** (Raw Cod nebo Raw Salmon) · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Fish Stew](../obrazky/recepty/pot_fish_stew.gif) |
+| **Onion Soup** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Onion Soup](../obrazky/recepty/pot_onion_soup.png) | **Ratatouille** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5<br>![Ratatouille](../obrazky/recepty/pot_ratatouille.png) |
+| **Noodle Soup** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7<br>![Noodle Soup](../obrazky/recepty/pot_noodle_soup.png) | **Cabbage Rolls** *(bez nádoby)* · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5<br>![Cabbage Rolls](../obrazky/recepty/pot_cabbage_rolls.png) |
+| **Dumplings** *(bez nádoby)* · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 4<br>![Dumplings](../obrazky/recepty/pot_dumplings.png) | **Pumpkin Soup** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7<br>![Pumpkin Soup](../obrazky/recepty/pot_pumpkin_soup.png) |
+| **Baked Cod Stew** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7<br>![Baked Cod Stew](../obrazky/recepty/pot_baked_cod_stew.png) | **Pasta with Mutton Chop** · 1,5 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Pasta with Mutton Chop](../obrazky/recepty/pot_pasta_with_mutton_chop.png) |
+| **Bone Broth** (Glow Berries, Brown Mushroom nebo Red Mushroom) · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 4<br>![Bone Broth](../obrazky/recepty/pot_bone_broth.gif) | **Hot Cocoa** *(Glass Bottle)* · 1 min · odstraní špatné efekty<br>![Hot Cocoa](../obrazky/recepty/pot_hot_cocoa.png) |
+| **Apple Cider** *(Glass Bottle)* · 1 min · Absorpce na 1 min<br>![Apple Cider](../obrazky/recepty/pot_apple_cider.png) | **Glow Berry Custard** *(Glass Bottle)* · 1 min · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3,5, krátce svítíš<br>![Glow Berry Custard](../obrazky/recepty/pot_glow_berry_custard.png) |
 
 Po snědení ti zůstane miska nebo láhev.
 
@@ -157,10 +157,10 @@ Stačí dát suroviny kamkoliv do craftingu, na pozici nezáleží. Hotové jíd
 
 | | |
 |---|---|
-| **Hamburger** · 🍗 6<br>![Hamburger](../obrazky/recepty/hamburger.png) | **Cheeseburger** · 🍗 7<br>![Cheeseburger](../obrazky/recepty/cheeseburger.png) |
-| **Bacon Sandwich** · 🍗 6<br>![Bacon Sandwich](../obrazky/recepty/bacon_sandwich.png) | **Chicken Sandwich** · 🍗 7<br>![Chicken Sandwich](../obrazky/recepty/chicken_sandwich.png) |
-| **Egg Sandwich** · 🍗 5,5<br>![Egg Sandwich](../obrazky/recepty/egg_sandwich.png) | **Grilled Cheese** · 🍗 5<br>![Grilled Cheese](../obrazky/recepty/grilled_cheese.png) |
-| **Fried Cheese** · 🍗 5,5<br>![Fried Cheese](../obrazky/recepty/fried_cheese.png) |  |
+| **Hamburger** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Hamburger](../obrazky/recepty/hamburger.png) | **Cheeseburger** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7<br>![Cheeseburger](../obrazky/recepty/cheeseburger.png) |
+| **Bacon Sandwich** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6<br>![Bacon Sandwich](../obrazky/recepty/bacon_sandwich.png) | **Chicken Sandwich** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7<br>![Chicken Sandwich](../obrazky/recepty/chicken_sandwich.png) |
+| **Egg Sandwich** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5,5<br>![Egg Sandwich](../obrazky/recepty/egg_sandwich.png) | **Grilled Cheese** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5<br>![Grilled Cheese](../obrazky/recepty/grilled_cheese.png) |
+| **Fried Cheese** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5,5<br>![Fried Cheese](../obrazky/recepty/fried_cheese.png) |  |
 
 ### Přísady
 
@@ -172,76 +172,76 @@ Samy se nejí, vyrábí se z nich další jídla.
 
 ### Hotová jídla
 
-Po snědení ti zůstane miska (u špízu klacek).
+Po snědení ti zůstane miska (u špízu klacek <img src="../obrazky/ikony/stick.png" alt="" data-size="line">).
 
 | | |
 |---|---|
-| **Bacon and Eggs** · 🍗 5 <br>![Bacon and Eggs](../obrazky/recepty/bacon_and_eggs.png) | **Steak and Potatoes** · 🍗 6 <br>![Steak and Potatoes](../obrazky/recepty/steak_and_potatoes.png) |
-| **Grilled Salmon** · 🍗 7 <br>![Grilled Salmon](../obrazky/recepty/grilled_salmon.png) | **Roasted Mutton Chops** · 🍗 7 <br>![Roasted Mutton Chops](../obrazky/recepty/roasted_mutton_chops.png) |
-| **Fruit Salad** · 🍗 3, chvíli regenerace <br>![Fruit Salad](../obrazky/recepty/fruit_salad.png) | **Nether Salad** · 🍗 2,5, občas zamotá hlavu <br>![Nether Salad](../obrazky/recepty/nether_salad.png) |
-| **Barbecue on a Stick** · 🍗 4 <br>![Barbecue on a Stick](../obrazky/recepty/barbecue_stick.png) | **Mixed Salad** · 🍗 3, chvíli regenerace <br>![Mixed Salad](../obrazky/recepty/mixed_salad.png) |
-| **Stuffed Potato** · 🍗 5 *(láhev ti zůstane)*<br>![Stuffed Potato](../obrazky/recepty/stuffed_potato.png) |  |
+| **Bacon and Eggs** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5 <br>![Bacon and Eggs](../obrazky/recepty/bacon_and_eggs.png) | **Steak and Potatoes** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 6 <br>![Steak and Potatoes](../obrazky/recepty/steak_and_potatoes.png) |
+| **Grilled Salmon** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7 <br>![Grilled Salmon](../obrazky/recepty/grilled_salmon.png) | **Roasted Mutton Chops** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 7 <br>![Roasted Mutton Chops](../obrazky/recepty/roasted_mutton_chops.png) |
+| **Fruit Salad** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3, chvíli regenerace <br>![Fruit Salad](../obrazky/recepty/fruit_salad.png) | **Nether Salad** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5, občas zamotá hlavu <br>![Nether Salad](../obrazky/recepty/nether_salad.png) |
+| **Barbecue on a Stick** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 4 <br>![Barbecue on a Stick](../obrazky/recepty/barbecue_stick.png) | **Mixed Salad** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3, chvíli regenerace <br>![Mixed Salad](../obrazky/recepty/mixed_salad.png) |
+| **Stuffed Potato** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 5 *(láhev ti zůstane)*<br>![Stuffed Potato](../obrazky/recepty/stuffed_potato.png) |  |
 
 ### Pití
 
 | | |
 |---|---|
-| 4× **Milk Bottle** · jako mléko, odstraní všechny efekty<br>![Milk Bottle](../obrazky/recepty/milk_bottle.png) | **Melon Juice** · vyléčí 2 ❤<br>![Melon Juice](../obrazky/recepty/melon_juice.png) |
+| 4× **Milk Bottle** · jako mléko, odstraní všechny efekty<br>![Milk Bottle](../obrazky/recepty/milk_bottle.png) | **Melon Juice** · vyléčí 2 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"><br>![Melon Juice](../obrazky/recepty/melon_juice.png) |
 
-Další pití (Hot Cocoa, Apple Cider) se vaří v hrnci. Po vypití ti zůstane prázdná láhev.
+Další pití (Hot Cocoa <img src="../obrazky/ikony/nx_hot_cocoa.png" alt="" data-size="line">, Apple Cider <img src="../obrazky/ikony/nx_apple_cider.png" alt="" data-size="line">) se vaří v hrnci <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line">. Po vypití ti zůstane prázdná láhev <img src="../obrazky/ikony/glass_bottle.png" alt="" data-size="line">.
 
-Pití (i Oreo Milkshake) jde položit na stůl: **Shift + pravý klik** na horní stranu bloku. Prázdnou rukou ho zase vezmeš, rozbitím vypadne.
+Pití (i Oreo Milkshake <img src="../obrazky/ikony/nx_cookies_and_cream_milkshake.png" alt="" data-size="line">) jde položit na stůl: **Shift + pravý klik** na horní stranu bloku. Prázdnou rukou ho zase vezmeš, rozbitím vypadne.
 
 ### Koláče
 
-Celý koláč nakrájej na prkénku na 4 dílky. Každý dílek nasytí 🍗 1,5 a na 30 s tě zrychlí.
+Celý koláč nakrájej na prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> na 4 dílky. Každý dílek nasytí <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5 a na 30 s tě zrychlí.
 
 | | |
 |---|---|
 | **Pie Crust** *(láhev ti zůstane)*<br>![Pie Crust](../obrazky/recepty/pie_crust.png) | **Apple Pie** <br>![Apple Pie](../obrazky/recepty/apple_pie.png) |
 | **Chocolate Pie** <br>![Chocolate Pie](../obrazky/recepty/chocolate_pie.png) | **Sweet Berry Cheesecake** <br>![Sweet Berry Cheesecake](../obrazky/recepty/sweet_berry_cheesecake.png) |
 
-Na prkénku jde nakrájet i vanilla **Pumpkin Pie** (4 dílky) a **Cake** (7× Cake Slice, 🍗 1 a zrychlení na 20 s).
+Na prkénku <img src="../obrazky/ikony/nx_cutting_board.png" alt="" data-size="line"> jde nakrájet i vanilla **Pumpkin Pie** <img src="../obrazky/ikony/pumpkin_pie.png" alt="" data-size="line"> (4 dílky) a **Cake** <img src="../obrazky/ikony/cake.png" alt="" data-size="line"> (7× Cake Slice <img src="../obrazky/ikony/nx_cake_slice.png" alt="" data-size="line">, <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1 a zrychlení na 20 s).
 
 ### Sladkosti
 
 | | |
 |---|---|
-| 8× **Sweet Berry Cookie** · 🍗 1<br>![Sweet Berry Cookie](../obrazky/recepty/sweet_berry_cookie.png) | 8× **Honey Cookie** · 🍗 1<br>![Honey Cookie](../obrazky/recepty/honey_cookie.png) |
-| **Melon Popsicle** · 🍗 1,5, jde sníst i s plným hladem<br>![Melon Popsicle](../obrazky/recepty/melon_popsicle.png) |  |
+| 8× **Sweet Berry Cookie** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1<br>![Sweet Berry Cookie](../obrazky/recepty/sweet_berry_cookie.png) | 8× **Honey Cookie** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1<br>![Honey Cookie](../obrazky/recepty/honey_cookie.png) |
+| **Melon Popsicle** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5, jde sníst i s plným hladem<br>![Melon Popsicle](../obrazky/recepty/melon_popsicle.png) |  |
 
 ## Pizza
 
-1. **Pizzu** polož na zem jako dort.
-2. Pravým klikem ujídej po dílcích: 4 dílky, každý 🍗 2,5. S plným hladem jíst nejde.
-3. Nakousnutou pizzu můžeš rozbít, sebrat (Pizza 3/4, 1/2, 1/4) a položit jinde.
+1. **Pizzu** <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> polož na zem jako dort.
+2. Pravým klikem ujídej po dílcích: 4 dílky, každý <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5. S plným hladem jíst nejde.
+3. Nakousnutou pizzu můžeš rozbít, sebrat (Pizza 3/4 <img src="../obrazky/ikony/nx_pizza_3.png" alt="" data-size="line">, 1/2, 1/4) a položit jinde.
 
 ## Roast Chicken
 
-**Recept:** Cooked Chicken, Bread, Carrot, 2× Baked Potato, Bowl.
+**Recept:** Cooked Chicken <img src="../obrazky/ikony/cooked_chicken.png" alt="" data-size="line">, Bread <img src="../obrazky/ikony/bread.png" alt="" data-size="line">, Carrot <img src="../obrazky/ikony/carrot.png" alt="" data-size="line">, 2× Baked Potato <img src="../obrazky/ikony/baked_potato.png" alt="" data-size="line">, Bowl <img src="../obrazky/ikony/bowl.png" alt="" data-size="line">.
 
 ![Roast Chicken recept](../obrazky/recepty/roast_chicken.png)
 
 1. Pečené kuře polož na zem.
-2. Pravým klikem ujídej: 4 dílky, každý 🍗 3. S plným hladem jíst nejde.
-3. Po posledním dílku zůstanou zbytky. Když je rozbiješ, dostaneš kosti. Nakousnuté kuře už sebrat nejde, rozbitím z něj padnou taky jen kosti.
+2. Pravým klikem ujídej: 4 dílky, každý <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3. S plným hladem jíst nejde.
+3. Po posledním dílku zůstanou zbytky. Když je rozbiješ, dostaneš kosti <img src="../obrazky/ikony/bone.png" alt="" data-size="line">. Nakousnuté kuře už sebrat nejde, rozbitím z něj padnou taky jen kosti.
 
 ## Oreo
 
 | | |
 |---|---|
-| 8× **Cocoa Cookie** · 🍗 1 <br>![Cocoa Cookie](../obrazky/recepty/cocoa_cookie.png) | 4× **Cream Filling** · přísada <br>![Cream Filling](../obrazky/recepty/cream_filling.png) |
-| 2× **Oreo** · 🍗 1,5 *(Bowl ti zůstane)*<br>![Oreo](../obrazky/recepty/cocoa_cream_cookie.png) | **Oreo Milkshake** · 🍗 3 <br>![Oreo Milkshake](../obrazky/recepty/cookies_and_cream_milkshake.png) |
-| **Oreo Cheesecake** · nakrájej na prkénku *(Bowl ti zůstane)*<br>![Oreo Cheesecake](../obrazky/recepty/cookies_and_cream_cheesecake.png) | 4× **Oreo Cheesecake Slice** · 🍗 2 <br>![Oreo Cheesecake Slice](../obrazky/recepty/cut_cookies_and_cream_cheesecake.png) |
+| 8× **Cocoa Cookie** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1 <br>![Cocoa Cookie](../obrazky/recepty/cocoa_cookie.png) | 4× **Cream Filling** · přísada <br>![Cream Filling](../obrazky/recepty/cream_filling.png) |
+| 2× **Oreo** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 1,5 *(Bowl ti zůstane)*<br>![Oreo](../obrazky/recepty/cocoa_cream_cookie.png) | **Oreo Milkshake** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 3 <br>![Oreo Milkshake](../obrazky/recepty/cookies_and_cream_milkshake.png) |
+| **Oreo Cheesecake** · nakrájej na prkénku *(Bowl ti zůstane)*<br>![Oreo Cheesecake](../obrazky/recepty/cookies_and_cream_cheesecake.png) | 4× **Oreo Cheesecake Slice** · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2 <br>![Oreo Cheesecake Slice](../obrazky/recepty/cut_cookies_and_cream_cheesecake.png) |
 
-Cocoa Cookie, Oreo, Oreo Milkshake a Oreo Cheesecake Slice jdou sníst i s plným hladem.
+Cocoa Cookie <img src="../obrazky/ikony/nx_cocoa_cookie.png" alt="" data-size="line">, Oreo <img src="../obrazky/ikony/nx_cocoa_cream_cookie.png" alt="" data-size="line">, Oreo Milkshake <img src="../obrazky/ikony/nx_cookies_and_cream_milkshake.png" alt="" data-size="line"> a Oreo Cheesecake Slice <img src="../obrazky/ikony/nx_cookies_and_cream_cheesecake_slice.png" alt="" data-size="line"> jdou sníst i s plným hladem.
 
 ## Advancementy
 
 | Advancement | Jak |
 |---|---|
-| **Say Cheese** | Získej sýr. |
-| **Sharp as a Razor** | Vyrob si kuchyňský nůž. |
-| **Soup of the Day** | Uvař zeleninovou polévku v hrnci. |
+| **Say Cheese** | Získej sýr <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line">. |
+| **Sharp as a Razor** | Vyrob si kuchyňský nůž <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">. |
+| **Soup of the Day** | Uvař zeleninovou polévku v hrnci <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line">. |
 | **Mamma mia!** *(cíl)* | Upeč pizzu. |
-| **Sweet Finish** | Vyrob si Oreo milkshake. |
+| **Sweet Finish** | Vyrob si Oreo milkshake <img src="../obrazky/ikony/nx_cookies_and_cream_milkshake.png" alt="" data-size="line">. |

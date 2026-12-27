@@ -9,7 +9,7 @@
 | `/miningupgrades` | Menu upgradů |
 | `/miningrebirth` | Znovuzrození |
 | `/artefakty` | Artefakty: vybavení, Kovárna, úlomky ([více](artefakty.md)) |
-| `/miningpasak` | Pašerák: výměna úlomků 3 → 1, Schopnost Otřes |
+| `/miningpasak` | Pašerák: výměna úlomků 3 → 1, Schopnost Otřes <img src="../obrazky/ikony/slime_ball.png" alt="" data-size="line"> |
 | `/loadout` | Equip Schopnosti + Ultimátu |
 | `/gacha` | Gacha tahy a bannery ([jak fungují](gacha.md)) |
 | `/miningcontract` | Denní úkoly |
@@ -17,7 +17,7 @@
 | `/miningparty` | Skupinový nástroj |
 | `/mboss` | Boss Dungeon (Tower Skeleton) |
 | `/miningprofile` (`/mp`) | Tvůj profil a statistiky, sbírka z gachy a historie tahů |
-| `/miningbook` | Znovu dá knihu Průvodce horníka (stručný přehled + odkazy na wiki) |
+| `/miningbook` | Znovu dá knihu <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> Průvodce horníka (stručný přehled + odkazy na wiki) |
 | `/miningtop` | Žebříček |
 
 Podrobnosti ke každému systému viz [Základy](zaklady.md), [Postup](postup.md), [Boj a eventy](boj-a-eventy.md), [Obsah a komunita](obsah-a-komunita.md).

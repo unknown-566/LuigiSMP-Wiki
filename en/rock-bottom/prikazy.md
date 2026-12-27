@@ -9,7 +9,7 @@
 | `/miningupgrades` | Upgrade menu |
 | `/miningrebirth` | Rebirth |
 | `/artifacts` (`/artefakty`) | Artifacts: equipping, the Forge, fragments ([more](artefakty.md)) |
-| `/miningpasak` | Smuggler: swaps fragments 3 → 1, sells the Tremor Ability |
+| `/miningpasak` | Smuggler: swaps fragments 3 → 1, sells the Tremor Ability <img src="../obrazky/ikony/slime_ball.png" alt="" data-size="line"> |
 | `/loadout` | Equip an Ability and an Ultimate |
 | `/gacha` | Gacha pulls and banners ([how they work](gacha.md)) |
 | `/miningcontract` | Daily contracts |
@@ -17,7 +17,7 @@
 | `/miningparty` | Mining party |
 | `/mboss` | Boss Dungeon (Tower Skeleton) |
 | `/miningprofile` (`/mp`) | Your profile and statistics, gacha collection and pull history |
-| `/miningbook` | Gives you the Miner's Guide again (a short overview + links to the wiki) |
+| `/miningbook` | Gives you the Miner's Guide <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> again (a short overview + links to the wiki) |
 | `/miningtop` | Leaderboard |
 
 For details on each system see [The basics](zaklady.md), [Progress](postup.md), [Combat and events](boj-a-eventy.md), [Leaderboard and party](obsah-a-komunita.md).

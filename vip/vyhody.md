@@ -28,14 +28,14 @@ Až nákup projde, celý server uvidí poděkování a ty dostaneš titulek a ef
 
 | Výhoda | Co dělá |
 |---|---|
-| **Pracovní stoly kdekoliv** | V `/profil` nebo přes `/stoly`: ponk, kovadlina, brusný kámen, kovářský stůl, řezačka kamene, stav, kartografický a očarovací stůl, truhla Enderu, pec, vysoká pec, udírna a varný stojan. Funguje v SMP světech |
+| **Pracovní stoly kdekoliv** | V `/profil` nebo přes `/stoly`: ponk <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, kovadlina <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, brusný kámen <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line">, kovářský stůl <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line">, řezačka kamene <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line">, stav <img src="../obrazky/ikony/loom.png" alt="" data-size="line">, kartografický <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line"> a očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line">, truhla Enderu <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">, pec <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, vysoká pec <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line">, udírna <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> a varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line">. Funguje v SMP světech |
 | **Neomezené domovy** | `/sethome` bez limitu |
 | **Rychlý teleport** | Čekání na teleport 1 s místo 4 (domov, spawn, `/rtp`, `/tpa`, `/back`) |
 | **Kratší cooldown `/rtp`** | Náhodný teleport každých 30 s místo 60 |
 | **Víc claimů** | 10 claimů a 600 chunků |
 | **Teleport do claimu** | `/claim tp` a `/claim setspawn`, viz [Claimy](../hrani/claimy.md) |
 
-U pracovních stolů platí: po zavření okna se ti všechno, co v něm zůstalo, vrátí do inventáře. Pece a varný stojan proto pečou jen, dokud máš okno otevřené. Očarovací stůl nemá knihovny, takže dává jen nízké úrovně.
+U pracovních stolů platí: po zavření okna se ti všechno, co v něm zůstalo, vrátí do inventáře. Pece <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> a varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> proto pečou jen, dokud máš okno otevřené. Očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> nemá knihovny <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, takže dává jen nízké úrovně.
 
 ### Novinky dřív
 

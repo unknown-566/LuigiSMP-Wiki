@@ -15,7 +15,7 @@ Vyšší stupeň se odemkne až po nižším.
 | **Ore Tycoon** | Vytěž 100 000 rud | 1 000 peněz |
 | **Lucky Hand** | Získej 100× dvojitou rudu | sada úlomků 3★ |
 | **Double Dose** | Získej 500× dvojitou rudu | 200 peněz |
-| **First Shard of Darkness** | Vytěž první Ancient Debris | sada úlomků 3★ |
+| **First Shard of Darkness** | Vytěž první Ancient Debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line"> | sada úlomků 3★ |
 | **Ghost of the Depths** | Vydrž 10 minut v kuse v dole bez návratu na povrch | sada úlomků 3★ |
 
 ## Boj
@@ -25,7 +25,7 @@ Vyšší stupeň se odemkne až po nižším.
 | **Depth Hunter** | Zabij 200 mobů | sada úlomků 3★ |
 | **Bloody Mine** | Zabij 1 000 mobů | 300 peněz |
 | **Mine Beast** | Zabij 5 000 mobů | 800 peněz |
-| **Sharpshooter** | Zabij 50 mobů na dálku | Schopnost **Jiskra hlubin** |
+| **Sharpshooter** | Zabij 50 mobů na dálku | Schopnost **Jiskra hlubin** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> |
 | **Tunnel Sniper** | Zabij 250 mobů na dálku | 250 peněz |
 | **Raid Survivor** | Poraz 5 mobů v jedné výpravě bez návratu na povrch | 300 peněz |
 | **Trophy Collector** | Získej 20× bonusovou rudu z mobů | 200 peněz |
@@ -38,7 +38,7 @@ Detaily viz [Postup a odměny](postup.md).
 | Advancement | Splníš | Odměna |
 |---|---|---|
 | **Reborn** | První rebirth | 500 peněz |
-| **Nimble Miner** | Třetí rebirth | Schopnost **Rychlý úskok** |
+| **Nimble Miner** | Třetí rebirth | Schopnost **Rychlý úskok** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> |
 | **Master of the Depths** | Pátý rebirth | sada úlomků 4★ |
 | **Lord of the Crystal Core** | Desátý rebirth | jen sláva |
 

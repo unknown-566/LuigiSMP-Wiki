@@ -13,7 +13,7 @@ You start again from nothing, but each rebirth **permanently raises the price yo
 
 ### What you need
 
-* the **Netherite pickaxe and sword** unlocked (you don't have to be holding them),
+* the **Netherite pickaxe and sword** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> unlocked (you don't have to be holding them),
 * at least **80 % of all upgrade levels** bought (73 of 91),
 * the **rebirth price** on you (table below). All your money disappears either way, the price is only a condition.
 
@@ -33,9 +33,9 @@ Each rebirth adds **+0.5×** to your ore sell price (Banker and Black Market), u
 
 | Rebirth | Price | Ore sell price | Reward |
 |---|---|---|---|
-| 1st | 100,000 | ×1.5 | the music disc **Chaos Reigns** (in `/mail`, claim it on the SMP), advancement *Reborn* (+500 money) |
+| 1st | 100,000 | ×1.5 | the music disc **Chaos Reigns** <img src="../obrazky/ikony/nx_chaos_reigns_disc.png" alt="" data-size="line"> (in `/mail`, claim it on the SMP), advancement *Reborn* (+500 money) |
 | 2nd | 150,000 | ×2 | |
-| 3rd | 225,000 | ×2.5 | advancement *Nimble Miner* → the **Quick Dodge** Ability |
+| 3rd | 225,000 | ×2.5 | advancement *Nimble Miner* → the **Quick Dodge** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> Ability |
 | 4th | 337,500 | ×3 | |
 | 5th | 506,250 | ×3.5 | advancement *Master of the Depths* → a 4★ fragment set |
 | 6th | 759,375 | ×4 | |

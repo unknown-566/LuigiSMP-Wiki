@@ -18,12 +18,12 @@ Minihry spustíš u NPC v Halloween lobby. **První klik ukáže pravidla, druh�
 
 ## Pumpkin Hunt
 
-Kolem tebe létají dýně a ty je střílíš lukem (nekonečné šípy). Hra trvá **60 sekund**.
+Kolem tebe létají dýně a ty je střílíš lukem <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (nekonečné šípy <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). Hra trvá **60 sekund**.
 
 | Dýně | Body |
 |---|---|
-| vyřezávaná dýně | +1 |
-| obyčejná dýně | −1 |
+| vyřezávaná dýně <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +1 |
+| obyčejná dýně <img src="../obrazky/ikony/pumpkin.png" alt="" data-size="line"> | −1 |
 | svítící zlatá dýně | +4 |
 
 **Kombo:** každých 5 zásahů v řadě přidá +1 bod ke každému dalšímu zásahu (max. +3). Minutí nebo dýně za −1 kombo zruší.
@@ -84,7 +84,7 @@ Všichni mají **dvojskok** (2× mezerník).
 
 Spleef pro 4-9 hráčů na několika patrech.
 
-* Podlahu (podzol a soul sand) ničíš nástrojem **The Hexbreaker** hned na kliknutí. Soul sand tě nezpomaluje.
+* Podlahu (podzol <img src="../obrazky/ikony/podzol.png" alt="" data-size="line"> a soul sand <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line">) ničíš nástrojem **The Hexbreaker** hned na kliknutí. Soul sand tě nezpomaluje.
 * Kdo propadne pod poslední patro, vypadává a dívá se jako spectator.
 * Po 60 s se nejvyšší obsazené patro začne zmenšovat od kraje. Okraj, který bliká červeně a žlutě, zmizí.
 * Vyhrává poslední, kdo zůstane.

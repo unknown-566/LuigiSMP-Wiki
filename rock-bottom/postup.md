@@ -13,7 +13,7 @@ U Kováře (`/miningupgrades`) si za peníze kupuješ vylepšení, každé má v
 
 ### Co k tomu potřebuješ
 
-* odemčený **Netheritový krumpáč i meč** (nemusí být zrovna v ruce),
+* odemčený **Netheritový krumpáč i meč** <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> (nemusí být zrovna v ruce),
 * koupených alespoň **80 % úrovní upgradů** (73 z 91),
 * u sebe **cenu rebirthu** (tabulka níž). Peníze ti stejně všechny zmizí, cena je jen podmínka.
 
@@ -33,9 +33,9 @@ Každý rebirth přidá **+0,5×** k prodejní ceně rudy (Bankéř i Black Mark
 
 | Rebirth | Cena | Prodejní cena rudy | Odměna |
 |---|---|---|---|
-| 1. | 100 000 | ×1,5 | hudební disk **Chaos Reigns** (v `/mail`, vyzvedneš v SMP), advancement *Reborn* (+500 peněz) |
+| 1. | 100 000 | ×1,5 | hudební disk **Chaos Reigns** <img src="../obrazky/ikony/nx_chaos_reigns_disc.png" alt="" data-size="line"> (v `/mail`, vyzvedneš v SMP), advancement *Reborn* (+500 peněz) |
 | 2. | 150 000 | ×2 | |
-| 3. | 225 000 | ×2,5 | advancement *Nimble Miner* → Schopnost **Rychlý úskok** |
+| 3. | 225 000 | ×2,5 | advancement *Nimble Miner* → Schopnost **Rychlý úskok** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> |
 | 4. | 337 500 | ×3 | |
 | 5. | 506 250 | ×3,5 | advancement *Master of the Depths* → sada úlomků 4★ |
 | 6. | 759 375 | ×4 | |

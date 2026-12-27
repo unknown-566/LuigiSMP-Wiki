@@ -9,8 +9,8 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 ## 2.8.0016, 29 October 2026
 
 ### Changes
-* **The Buyer takes about 500 more items:** flowers, leaves, grass, moss, vines, corals, amethyst crystals, sculk, Nether plants and blocks, ores mined with Silk Touch (priced by what they drop), buckets of water, lava, milk and fish, heads, elytra, music discs, pottery sherds, trim templates, chainmail and horse armor.
-* **Buyer, colored items:** now that flowers and dyes have a price, the Buyer also takes colored wool, glass, terracotta, concrete, beds, candles and shulker boxes in every color.
+* **The Buyer takes about 500 more items:** flowers, leaves, grass, moss, vines, corals, amethyst crystals, sculk, Nether plants and blocks, ores mined with Silk Touch (priced by what they drop), buckets <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> of water, lava, milk and fish, heads, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherds, trim templates, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> and horse armor.
+* **Buyer, colored items:** now that flowers and dyes have a price, the Buyer also takes colored wool, glass, terracotta, concrete, beds <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, candles and shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> in every color.
 * **Buyer, copper and concrete:** oxidized and waxed copper costs the same as plain copper, and concrete the same as concrete powder.
 * **Buyer, cake:** a fixed price of $3.
 
@@ -25,8 +25,8 @@ See [How to earn money](../ekonomika/jak-vydelat.md).
 
 ### New
 * **Orders (`/order`):** trading between players. You make an order for an item with a price per piece, the money is taken right away, and others deliver the items to you. Orders expire after 7 days.
-* **Claims, attacking mobs by group:** separate settings for "Attack hostile mobs", "Attack animals" and the new "Attack pets" (tamed dogs, cats, parrots, horses and tamed wild animals). Wild bears and crocodiles count as hostile. It also applies to arrows, tridents, fishing rods and harmful potions.
-* **Claims, protection from outside:** nobody can push or pull blocks into someone else's claim with a piston, let water or lava flow in, or shoot and pour things in with a dispenser. Hostile mobs don't break blocks in claims (endermen, zombies at doors, withers).
+* **Claims, attacking mobs by group:** separate settings for "Attack hostile mobs", "Attack animals" and the new "Attack pets" (tamed dogs, cats, parrots, horses and tamed wild animals). Wild bears and crocodiles count as hostile. It also applies to arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">, tridents <img src="../obrazky/ikony/trident.png" alt="" data-size="line">, fishing rods <img src="../obrazky/ikony/fishing_rod.png" alt="" data-size="line"> and harmful potions <img src="../obrazky/ikony/potion.png" alt="" data-size="line">.
+* **Claims, protection from outside:** nobody can push or pull blocks into someone else's claim with a piston <img src="../obrazky/ikony/piston.png" alt="" data-size="line">, let water or lava flow in, or shoot and pour things in with a dispenser <img src="../obrazky/ikony/dispenser.png" alt="" data-size="line">. Hostile mobs don't break blocks in claims (endermen, zombies at doors <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, withers).
 
 ### Changes
 * **Spleef or Treat:** rewards are 4× higher (1st place 120, 2nd 60, 3rd 32, everyone else 12 Candies).
@@ -34,10 +34,10 @@ See [How to earn money](../ekonomika/jak-vydelat.md).
 * **Claims:** the "Mobs" flag also blocks slimes, ghasts, phantoms and wild bears and crocodiles.
 
 ### Fixes
-* **Claims, chests:** they could be opened from across the claim border. Now it matters where the chest is.
+* **Claims, chests:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> they could be opened from across the claim border. Now it matters where the chest is.
 * **Claims, menus:** a visitor in someone else's claim couldn't open `/profile`, VIP workstations or any other menu.
-* **Claims, doors:** copper and pale oak doors, trapdoors and gates weren't protected.
-* **Claims, entities:** boats and minecarts could be broken; boats, minecarts, armor stands, paintings and item frames could be placed; paintings could be knocked down with an arrow or explosion; gear could be taken off armor stands; and farmland could be trampled.
+* **Claims, doors:** <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line"> copper and pale oak doors, trapdoors <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line"> and gates <img src="../obrazky/ikony/oak_fence_gate.png" alt="" data-size="line"> weren't protected.
+* **Claims, entities:** boats <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> and minecarts <img src="../obrazky/ikony/minecart.png" alt="" data-size="line"> could be broken; boats, minecarts, armor stands <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line">, paintings <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> and item frames <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> could be placed; paintings could be knocked down with an arrow <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> or explosion; gear could be taken off armor stands; and farmland could be trampled.
 * **Claims, PvP:** in a claim with PvP on, you couldn't hit players unless attacking entities was allowed too.
 
 See [Claims](../hrani/claimy.md), [How to earn money](../ekonomika/jak-vydelat.md) and [Halloween minigames](../halloween/minihry.md).
@@ -69,7 +69,7 @@ See [VIP](../vip/vyhody.md) and [Nameplates](../zabava/nameplaty.md).
 * **Settings, No phantoms:** in `/settings` you can turn phantoms off. They then don't spawn because of you, even if you haven't slept for a long time.
 
 ### Fixes
-* **Claims:** blocking interaction with blocks now also covers buttons, levers, bells and similar blocks, both with an empty hand and with an item. Before, you could click anything with an item in your hand, and an empty hand told you that building wasn't allowed.
+* **Claims:** blocking interaction with blocks now also covers buttons <img src="../obrazky/ikony/stone_button.png" alt="" data-size="line">, levers <img src="../obrazky/ikony/lever.png" alt="" data-size="line">, bells <img src="../obrazky/ikony/bell.png" alt="" data-size="line"> and similar blocks, both with an empty hand and with an item. Before, you could click anything with an item in your hand, and an empty hand told you that building wasn't allowed.
 * **Cosmetics, the Notes trail:** it shows again.
 
 See [Profile](../hrani/profil.md), [What to spend it on](../ekonomika/za-co-utracet.md), [Settings](../zaciname/nastaveni.md) and [Claims](../hrani/claimy.md).
@@ -79,13 +79,13 @@ See [Profile](../hrani/profil.md), [What to spend it on](../ekonomika/za-co-utra
 ## 2.8.0012, 18 October 2026
 
 ### New
-* **VIP, Workstations:** in `/profile` (or `/workstations`) a crafting table, anvil, grindstone, smithing table, stonecutter, loom, cartography table, enchanting table, ender chest, furnace, blast furnace, smoker and brewing stand anywhere in the SMP worlds. When you close the window, everything goes back to your inventory.
+* **VIP, Workstations:** in `/profile` (or `/workstations`) a crafting table <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, anvil <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, grindstone <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line">, smithing table <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line">, stonecutter <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line">, loom <img src="../obrazky/ikony/loom.png" alt="" data-size="line">, cartography table <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line">, enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line">, ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">, furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, blast furnace <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line">, smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> and brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> anywhere in the SMP worlds. When you close the window, everything goes back to your inventory.
 
 ### Changes
 * **Pumpkin Infection, Decoy:** lasts until the end of the game, only a hunter's hit destroys it. Up to 3 alive at once.
 * **Pumpkin Infection, Swap:** the camera moves high above you, you pick a decoy with the scroll wheel and right click to move to it. Meanwhile your body stays where it is and a hunter can catch you. Left click or 15 s cancels it.
 * **Pumpkin Infection:** hiders can't take their leggings off. Damage indicators are turned off during the game.
-* **Spleef or Treat and Pumpkin Infection:** soul sand doesn't slow you down.
+* **Spleef or Treat and Pumpkin Infection:** soul sand <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> doesn't slow you down.
 
 See [Halloween minigames](../halloween/minihry.md) and [Profile](../hrani/profil.md).
 
@@ -116,7 +116,7 @@ See [Halloween minigames](../halloween/minihry.md).
 ### Changes
 * **Pumpkin Infection:** the border starts closing in after 4 minutes of the hunt (was 7). A decoy is a figure with your skin, and when it glows it has the same outline as a player. Scream lights up decoys too.
 * **Color Fury:** the tiles that won't hold during the "Vanishing tiles" twist are matte (terracotta). The bonus for every 10 rounds is +2 Candies (was +5).
-* **Jukebox Collection:** the Trick or Treat disc counts towards it too.
+* **Jukebox Collection:** the Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> disc counts towards it too.
 
 See [Halloween minigames](../halloween/minihry.md).
 
@@ -125,7 +125,7 @@ See [Halloween minigames](../halloween/minihry.md).
 ## 2.8.0009, 11 October 2026
 
 ### New
-* **Halloween 2026** (11 October to 2 November): a Halloween lobby with an NPC at spawn, a pumpkin hunt, Candies, 3 stalls and 5 minigames. When you first join, you get a book about the event and 25 Candies in `/mail` (claim them in the Halloween lobby). Finding all the pumpkins sends the **Trick or Treat** music disc to `/mail`. See [Event overview](../halloween/prehled.md).
+* **Halloween 2026** (11 October to 2 November): a Halloween lobby with an NPC at spawn, a pumpkin hunt, Candies, 3 stalls and 5 minigames. When you first join, you get a book <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> about the event and 25 Candies in `/mail` (claim them in the Halloween lobby). Finding all the pumpkins sends the **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> music disc to `/mail`. See [Event overview](../halloween/prehled.md).
 
 ### Changes
 * **Halloween worlds:** no graves are made. You can only sit (on players too) in the Halloween lobby.
@@ -149,14 +149,14 @@ See [Halloween minigames](../halloween/minihry.md).
 ## 2.8.0007, 2 October 2026
 
 ### New
-* **Cheese:** smelt a milk bucket in a furnace or smoker. The empty bucket stays in the furnace. Cheese gives 5 hunger points, and you can feed and tame rats with it. The **Say Cheese** advancement. See [Animals](../custom-mobove/zvirata.md).
+* **Cheese:** <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line"> smelt a milk bucket <img src="../obrazky/ikony/milk_bucket.png" alt="" data-size="line"> in a furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> or smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line">. The empty bucket <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> stays in the furnace. Cheese gives 5 hunger <img src="../obrazky/ikony/hud_food.png" alt="" data-size="line"> points, and you can feed and tame rats with it. The **Say Cheese** advancement. See [Animals](../custom-mobove/zvirata.md).
 
 ### Changes
 * **Animals:** they appear less often. Bears and squirrels no longer live on plains and meadows. See [Animals](../custom-mobove/zvirata.md).
 
 ### Fixes
 * **Tamed animals** turned into a dog with the animal's name when you came back to them. Now they have the right model, and ones that were already broken get repaired too.
-* **Pets** couldn't be told to sit with a stick or saddled after you came back.
+* **Pets** couldn't be told to sit with a stick <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> or saddled <img src="../obrazky/ikony/saddle.png" alt="" data-size="line"> after you came back.
 * **Mud crab:** after burying itself in sand it had the red crab's model on top of itself.
 * **Cuban crocodile:** catching a player in its jaws.
 
@@ -230,11 +230,11 @@ See [Halloween minigames](../halloween/minihry.md).
 ### Changes
 * **Rock Bottom, mobs:** health and hit strength depend on the mob's role and zone instead of the ore tier. Roles in zone 1: grunt 12 HP / 2.5, shooter 9–10 / 2, trap and poison 10 / 1.5, healer 12 / 2, **Goblin Assassin 11 / 4** (fast, fragile), **Goblin Warrior 24 / 3.5** (tank), elites 36–40 / 4.5. Zones: health ×1.0 / 1.5 / 2.1 / 2.8, hit ×1.0 / 1.2 / 1.45 / 1.7. The Assassin has less health than the Warrior in every zone, and elites are the strongest.
 * **Rock Bottom, swords:** damage 4, 4.5, 5, 6, 6.5, 7, 8 (tiers 1–7). The gold sword used to deal only 4 and was weaker than the iron one. Swords are swapped by themselves and keep their tier.
-* **Rock Bottom:** item frames and paintings can't be broken, and you can't take an item out of a frame, put one in or rotate it.
-* **Upgraded chests:** the line "Polož a klikni pro otevření" (Place and click to open) is gone from the description.
+* **Rock Bottom:** item frames <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> and paintings <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> can't be broken, and you can't take an item out of a frame, put one in or rotate it.
+* **Upgraded chests:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> the line "Polož a klikni pro otevření" (Place and click to open) is gone from the description.
 
 ### Fixes
-* **Upgraded chests:** the contents were lost after closing. Now they save properly. Upgrading with a module uses the module up.
+* **Upgraded chests:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> the contents were lost after closing. Now they save properly. Upgrading with a module <img src="../obrazky/ikony/nx_chest_upgrade_copper.png" alt="" data-size="line"> uses the module up.
 * **Rock Bottom, the "Money earned" leaderboard:** interest counts too (it used to be only sales to the Banker).
 
 ---
@@ -242,19 +242,19 @@ See [Halloween minigames](../halloween/minihry.md).
 ## 2.8.0001b, 26 September 2026
 
 ### New
-* **Upgraded chests 2.0.** Capacity in pages of 45 slots: Copper 45, Iron 90, Gold 135, Diamond 180, Obsidian 225. The upgrade module recipes are on. Several players can open a chest at once. Hoppers don't work with them, and they don't join with a chest next to them into a double chest.
+* **Upgraded chests 2.0.** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> Capacity in pages of 45 slots: Copper <img src="../obrazky/ikony/copper_ingot.png" alt="" data-size="line"> 45, Iron <img src="../obrazky/ikony/iron_ingot.png" alt="" data-size="line"> 90, Gold <img src="../obrazky/ikony/gold_ingot.png" alt="" data-size="line"> 135, Diamond <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> 180, Obsidian <img src="../obrazky/ikony/obsidian.png" alt="" data-size="line"> 225. The upgrade module <img src="../obrazky/ikony/nx_chest_upgrade_copper.png" alt="" data-size="line"> recipes are on. Several players can open a chest at once. Hoppers <img src="../obrazky/ikony/hopper.png" alt="" data-size="line"> don't work with them, and they don't join with a chest next to them into a double chest.
 * **`/pttop`**: top 10 players by playtime + your rank.
-* **Settings → Items on signs.** Shift + right click a sign to place the item from your hand. Off by default.
+* **Settings → Items on signs.** Shift + right click a sign <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line"> to place the item from your hand. Off by default.
 * **Rock Bottom, `/mp`:** a new line "Time in Rock Bottom" and a leaderboard by time in the Top 10.
 
 ### Changes
 * **Rock Bottom, mining:** ore crumbs when you mine, sparks for tier 6–9 ores, 4 sound variants (3 for rare ores), and a mining streak in the action bar from 3 (yellow from 10, gold from 25) with milestones at 10, 25 and 50. A regenerated ore sparkles.
 * **Rock Bottom, menus:** sounds for opening, buying and selling. A sale has 1–6 clinks depending on the amount, and the amount shows in the action bar afterwards.
 * **Rock Bottom, mobs:** they spawn in groups 9–15 blocks from the player, more often behind your back, depending on how much you mine. Types are mixed within a group. Mobs at rarer ores have more health.
-* **Description of upgraded chests:** capacity by the new numbers.
+* **Description of upgraded chests:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> capacity by the new numbers.
 
 ### Fixes
 * **Rock Bottom, full inventory:** gacha wins, Abilities, boss rewards and things from the Smuggler that don't fit go to `/mail`. Ore and mob drops fall at your feet. Such items used to be lost.
-* **Claims:** a trusted player who can build but not break can no longer break blocks or fill buckets.
-* **Musket:** you can put it in an item frame (it used to fire).
+* **Claims:** a trusted player who can build but not break can no longer break blocks or fill buckets <img src="../obrazky/ikony/bucket.png" alt="" data-size="line">.
+* **Musket:** <img src="../obrazky/ikony/nx_musket.png" alt="" data-size="line"> you can put it in an item frame <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> (it used to fire).
 * **Easter eggs:** clicking another egg no longer says you already have it.

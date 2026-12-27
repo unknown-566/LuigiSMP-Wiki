@@ -8,36 +8,36 @@ There are **3 stalls** (NPCs) in the Halloween lobby. You pay with **Candies**. 
 
 | Price | Item |
 |---|---|
-| 5 | 4× carved pumpkin |
-| 8 | 4× Jack o'Lantern |
-| 8 | 4× soul lantern |
-| 6 | 4× black candle |
-| 6 | 4× orange candle |
-| 10 | 8× cobweb |
-| 6 | 8× pumpkin pie |
-| 60 | music disc 13 |
-| 60 | music disc 11 |
-| 40 | wither rose |
-| 10 | 4× open eyeblossom |
-| 10 | 4× closed eyeblossom |
-| 10 | 16× pale oak log |
-| 10 | 16× pale moss block |
-| 8 | 8× pale hanging moss |
-| 80 | creaking heart |
-| 8 | 16× soul sand |
-| 8 | 16× soul soil |
-| 6 | 16× soul torch |
-| 10 | soul campfire |
-| 8 | 8× bone block |
+| 5 | 4× carved pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> |
+| 8 | 4× Jack o'Lantern <img src="../obrazky/ikony/jack_o_lantern.png" alt="" data-size="line"> |
+| 8 | 4× soul lantern <img src="../obrazky/ikony/soul_lantern.png" alt="" data-size="line"> |
+| 6 | 4× black candle <img src="../obrazky/ikony/black_candle.png" alt="" data-size="line"> |
+| 6 | 4× orange candle <img src="../obrazky/ikony/orange_candle.png" alt="" data-size="line"> |
+| 10 | 8× cobweb <img src="../obrazky/ikony/cobweb.png" alt="" data-size="line"> |
+| 6 | 8× pumpkin pie <img src="../obrazky/ikony/pumpkin_pie.png" alt="" data-size="line"> |
+| 60 | music disc 13 <img src="../obrazky/ikony/music_disc_13.png" alt="" data-size="line"> |
+| 60 | music disc 11 <img src="../obrazky/ikony/music_disc_11.png" alt="" data-size="line"> |
+| 40 | wither rose <img src="../obrazky/ikony/wither_rose.png" alt="" data-size="line"> |
+| 10 | 4× open eyeblossom <img src="../obrazky/ikony/open_eyeblossom.png" alt="" data-size="line"> |
+| 10 | 4× closed eyeblossom <img src="../obrazky/ikony/closed_eyeblossom.png" alt="" data-size="line"> |
+| 10 | 16× pale oak log <img src="../obrazky/ikony/pale_oak_log.png" alt="" data-size="line"> |
+| 10 | 16× pale moss block <img src="../obrazky/ikony/pale_moss_block.png" alt="" data-size="line"> |
+| 8 | 8× pale hanging moss <img src="../obrazky/ikony/pale_hanging_moss.png" alt="" data-size="line"> |
+| 80 | creaking heart <img src="../obrazky/ikony/creaking_heart.png" alt="" data-size="line"> |
+| 8 | 16× soul sand <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> |
+| 8 | 16× soul soil <img src="../obrazky/ikony/soul_soil.png" alt="" data-size="line"> |
+| 6 | 16× soul torch <img src="../obrazky/ikony/soul_torch.png" alt="" data-size="line"> |
+| 10 | soul campfire <img src="../obrazky/ikony/soul_campfire.png" alt="" data-size="line"> |
+| 8 | 8× bone block <img src="../obrazky/ikony/bone_block.png" alt="" data-size="line"> |
 
 ## Heads
 
 | Price | Item |
 |---|---|
-| 25 | skeleton skull |
-| 25 | zombie head |
-| 120 | wither skeleton skull |
-| 100 | **your own head** |
+| 25 | skeleton skull <img src="../obrazky/ikony/skeleton_skull.png" alt="" data-size="line"> |
+| 25 | zombie head <img src="../obrazky/ikony/zombie_head.png" alt="" data-size="line"> |
+| 120 | wither skeleton skull <img src="../obrazky/ikony/wither_skeleton_skull.png" alt="" data-size="line"> |
+| 100 | **your own head** <img src="../obrazky/ikony/player_head.png" alt="" data-size="line"> |
 | 25 | Happy Pumpkin |
 | 25 | Dead Pumpkin |
 | 25 | Apalled Pumpkin |
@@ -54,8 +54,8 @@ There are **3 stalls** (NPCs) in the Halloween lobby. You pay with **Candies**. 
 | 150 | +1 home |
 | 250 | +1 claim |
 | 60 | +1 chunk |
-| 300 | spawn egg: bat, spider, zombie, skeleton |
-| 350 | spawn egg: witch |
+| 300 | spawn egg: bat <img src="../obrazky/ikony/bat_spawn_egg.png" alt="" data-size="line">, spider <img src="../obrazky/ikony/spider_spawn_egg.png" alt="" data-size="line">, zombie <img src="../obrazky/ikony/zombie_spawn_egg.png" alt="" data-size="line">, skeleton <img src="../obrazky/ikony/skeleton_spawn_egg.png" alt="" data-size="line"> |
+| 350 | spawn egg: witch <img src="../obrazky/ikony/witch_spawn_egg.png" alt="" data-size="line"> |
 
 Extra homes, claims and chunks work the same as ones bought in `/profile`.
 

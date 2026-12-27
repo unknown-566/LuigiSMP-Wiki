@@ -1,6 +1,6 @@
 # Claimy, ochrana pozemku
 
-Claimy chrání tvoji stavbu před cizími hráči. Nikdo ti bez dovolení nerozbije bloky, neotevře truhly ani nic jiného. Funguje po **chunkách** (16×16 bloků).
+Claimy chrání tvoji stavbu před cizími hráči. Nikdo ti bez dovolení nerozbije bloky, neotevře truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> ani nic jiného. Funguje po **chunkách** (16×16 bloků).
 
 ## Založení a rozšíření
 
@@ -61,22 +61,22 @@ Kdo je v claimu trusted, uvidíš v `/claim list` → klik na claim (řádek **T
 ```
 /claim settings
 ```
-Otevře menu s podrobným nastavením, co smí dělat **trusted** hráči a co **ostatní**: stavět, bourat, otevírat truhly/dveře, sbírat/vyhazovat itemy, útočit na entity, a taky claim-wide nastavení jako PvP, exploze, mobové a šíření ohně.
+Otevře menu s podrobným nastavením, co smí dělat **trusted** hráči a co **ostatní**: stavět, bourat, otevírat truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line">/dveře <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, sbírat/vyhazovat itemy, útočit na entity, a taky claim-wide nastavení jako PvP, exploze, mobové a šíření ohně.
 
-Pod „stavět" spadá i **vylití kbelíku** (voda, láva, prášek sněhu), **položení loďky, vozíku, stojanu, obrazu nebo rámečku** a pod „bourat" **nabrání kbelíkem** a **rozšlapání pole nebo želvích vajíček**. Nikdo cizí ti tak do claimu nepustí vodu ani nevypustí jezírko.
+Pod „stavět" spadá i **vylití kbelíku** <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> (voda, láva, prášek sněhu), **položení loďky, vozíku, stojanu, obrazu nebo rámečku** <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> <img src="../obrazky/ikony/minecart.png" alt="" data-size="line"> <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line"> <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> a pod „bourat" **nabrání kbelíkem** a **rozšlapání pole nebo želvích vajíček** <img src="../obrazky/ikony/turtle_egg.png" alt="" data-size="line">. Nikdo cizí ti tak do claimu nepustí vodu ani nevypustí jezírko.
 
 Útok na moby má tři nastavení:
 - **„Útok na hostilní moby“:** zombie, creepeři, slizy, phantomové, a z divokých zvířat medvědi a krokodýli
 - **„Útok na zvířata“:** krávy, prasata, vesničané a ostatní nehostilní moby
 - **„Útok na mazlíčky“:** ochočení psi, kočky, papoušci, koně a ochočená divoká zvířata
 
-Můžeš tak třeba ostatním dovolit čistit claim od hostilních mobů a lovit krávy, ale zakázat jim sáhnout na tvého psa. Platí to i pro šípy, trojzubce, rybářský prut a škodlivé lektvary (otrava, slabost, poškození). Léčivé lektvary použít jde.
+Můžeš tak třeba ostatním dovolit čistit claim od hostilních mobů a lovit krávy, ale zakázat jim sáhnout na tvého psa. Platí to i pro šípy <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">, trojzubce <img src="../obrazky/ikony/trident.png" alt="" data-size="line">, rybářský prut <img src="../obrazky/ikony/fishing_rod.png" alt="" data-size="line"> a škodlivé lektvary <img src="../obrazky/ikony/potion.png" alt="" data-size="line"> (otrava, slabost, poškození). Léčivé lektvary použít jde.
 
-Pod „interakce s entitami" spadá rozbíjení a používání rámečků, obrazů, stojanů na brnění, loděk a vozíků, obchod s vesničany, vodítko, jízda na cizím zvířeti, krmení a podobně.
+Pod „interakce s entitami" spadá rozbíjení a používání rámečků <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line">, obrazů <img src="../obrazky/ikony/painting.png" alt="" data-size="line">, stojanů na brnění <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line">, loděk <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> a vozíků <img src="../obrazky/ikony/minecart.png" alt="" data-size="line">, obchod s vesničany, vodítko <img src="../obrazky/ikony/lead.png" alt="" data-size="line">, jízda na cizím zvířeti, krmení a podobně.
 
-Pod „interakce s bloky" spadá všechno, na co jde kliknout: truhly, tlačítka, páky, zvony, ponk, kovadlina, postele a podobně. Rozhoduje, kde truhla stojí, ne kde stojíš ty. Dveře, poklopy a branky mají vlastní nastavení.
+Pod „interakce s bloky" spadá všechno, na co jde kliknout: truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, tlačítka <img src="../obrazky/ikony/stone_button.png" alt="" data-size="line">, páky <img src="../obrazky/ikony/lever.png" alt="" data-size="line">, zvony <img src="../obrazky/ikony/bell.png" alt="" data-size="line">, ponk <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, kovadlina <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, postele <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> a podobně. Rozhoduje, kde truhla stojí, ne kde stojíš ty. Dveře <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, poklopy <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line"> a branky <img src="../obrazky/ikony/oak_fence_gate.png" alt="" data-size="line"> mají vlastní nastavení.
 
-**Ochrana zvenku platí vždycky:** do claimu nejde zvenku natlačit ani vytáhnout bloky pístem, natéct vodou nebo lávou, ani nic vystřelit nebo vylít dispenserem. Hostilní mobové (enderman, zombie u dveří, wither) v claimu neničí bloky.
+**Ochrana zvenku platí vždycky:** do claimu nejde zvenku natlačit ani vytáhnout bloky pístem <img src="../obrazky/ikony/piston.png" alt="" data-size="line">, natéct vodou nebo lávou, ani nic vystřelit nebo vylít dispenserem <img src="../obrazky/ikony/dispenser.png" alt="" data-size="line">. Hostilní mobové (enderman, zombie u dveří <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, wither) v claimu neničí bloky.
 
 ## Fly v claimu
 

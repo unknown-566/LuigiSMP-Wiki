@@ -25,7 +25,7 @@ Každý den dostaneš **3 úkoly**, každý jiného typu: těžba, zabíjení, r
 
 - Úkoly se počítají jen v SMP (overworld, Nether, End).
 - Bloky, které jsi sám položil, se po vytěžení nepočítají.
-- Plodiny (pšenice, mrkev, brambory, řepa, nether wart, kakao) se počítají jen dozrálé.
+- Plodiny (pšenice <img src="../obrazky/ikony/wheat.png" alt="" data-size="line">, mrkev <img src="../obrazky/ikony/carrot.png" alt="" data-size="line">, brambory <img src="../obrazky/ikony/potato.png" alt="" data-size="line">, řepa <img src="../obrazky/ikony/beetroot.png" alt="" data-size="line">, nether wart <img src="../obrazky/ikony/nether_wart.png" alt="" data-size="line">, kakao <img src="../obrazky/ikony/cocoa_beans.png" alt="" data-size="line">) se počítají jen dozrálé.
 
 ### Advancementy
 Za každý vanilla advancement dostaneš peníze podle rámečku:
@@ -42,14 +42,14 @@ Advancementy, které máš splněné z dřívějška, se ti vyplatí **najednou*
 
 U **Výkupčího** na spawnu prodáš věci za peníze. Klikni na něj (nebo napiš `/vykup`, když stojíš do 5 bloků od něj), dej věci do menu, uvidíš, kolik za ně dostaneš, a klikni na **Prodat**. Co výkupčí nebere, ti vrátí.
 
-Výkupčí bere skoro všechno, co jde v survivalu získat: suroviny, bloky, rostliny, květiny, jídlo, nástroje, brnění i vzácnosti jako elytra nebo music disky.
+Výkupčí bere skoro všechno, co jde v survivalu získat: suroviny, bloky, rostliny, květiny, jídlo, nástroje, brnění i vzácnosti jako elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> nebo music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
 
 **Ceny:**
 - Suroviny (rudy, dřevo, květiny, jídlo z farem…) mají pevnou cenu. Rudy vytěžené se Silk Touch stojí tolik jako to, co by z nich padlo.
 - Zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton stejně jako betonový prášek.
 - Vyrobené věci mají cenu podle surovin z receptu, vždy podle **nejlevnějšího** receptu. Craftěním se tedy vydělat nedá.
 - Nástroje a brnění: čím víc opotřebené, tím levnější.
-- Výkupčí **nebere** věci se jménem, s enchanty, custom itemy, lektvary, enchantované knihy ani plné shulkery.
+- Výkupčí **nebere** věci se jménem, s enchanty, custom itemy, lektvary <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchantované knihy <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> ani plné shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 
 **Cenu zjistíš** přes `/value` (item v ruce), rovnou v menu výkupu, kde vidíš, kolik dostaneš, nebo v [Ceníku výkupu](cenik-vykupu.md) se všemi věcmi.
 

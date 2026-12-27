@@ -28,14 +28,14 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 
 | Perk | What it does |
 |---|---|
-| **Workstations anywhere** | In `/profile` or through `/workstations`: crafting table, anvil, grindstone, smithing table, stonecutter, loom, cartography table, enchanting table, ender chest, furnace, blast furnace, smoker and brewing stand. Works in the SMP worlds |
+| **Workstations anywhere** | In `/profile` or through `/workstations`: crafting table <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, anvil <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, grindstone <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line">, smithing table <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line">, stonecutter <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line">, loom <img src="../obrazky/ikony/loom.png" alt="" data-size="line">, cartography table <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line">, enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line">, ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">, furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, blast furnace <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line">, smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> and brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line">. Works in the SMP worlds |
 | **Unlimited homes** | `/sethome` without a limit |
 | **Fast teleport** | You wait 1 s for a teleport instead of 4 (home, spawn, `/rtp`, `/tpa`, `/back`) |
 | **Shorter `/rtp` cooldown** | Random teleport every 30 s instead of 60 |
 | **More claims** | 10 claims and 600 chunks |
 | **Teleport to a claim** | `/claim tp` and `/claim setspawn`, see [Claims](../hrani/claimy.md) |
 
-About workstations: when you close the window, everything left inside goes back to your inventory. That's why the furnaces and the brewing stand only work while the window is open. The enchanting table has no bookshelves, so it only gives low levels.
+About workstations: when you close the window, everything left inside goes back to your inventory. That's why the furnaces <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> and the brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> only work while the window is open. The enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> has no bookshelves <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, so it only gives low levels.
 
 ### News first
 

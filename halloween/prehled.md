@@ -10,7 +10,7 @@ Na spawnu SMP stojí NPC, které tě teleportuje do **Halloween lobby**. Zpátky
 
 Při prvním připojení během eventu dostaneš:
 
-* **knihu s přehledem eventu**, otevře se sama,
+* **knihu s přehledem eventu** <img src="../obrazky/ikony/written_book.png" alt="" data-size="line">, otevře se sama,
 * **25 Bonbónů do `/mail`**. Vyzvednout je jde **jen v Halloween lobby**, připíšou se rovnou na účet.
 
 ## Bonbóny
@@ -28,7 +28,7 @@ Utratíš je u stánků v lobby. Kolik jich máš, ukazuje lišta nahoře v Hall
 Po Halloween lobby jsou schované dýně (hlavy). Klikni na ni:
 
 * každá nová dýně: **+5 Bonbónů**,
-* všechny dýně: **+50 Bonbónů** a hudební disk **Trick or Treat** do `/mail` (vyzvednout v SMP). Disk se počítá do advancementu *Jukebox Collection*.
+* všechny dýně: **+50 Bonbónů** a hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> do `/mail` (vyzvednout v SMP). Disk se počítá do advancementu *Jukebox Collection*.
 
 Každou dýni jde najít jen jednou. Kolik jich máš, ukáže `/halloween`.
 
@@ -42,4 +42,4 @@ Každou dýni jde najít jen jednou. Kolik jich máš, ukáže `/halloween`.
 
 ## Pravidla světa
 
-V Halloween lobby a v arénách miniher se nedá nic stavět, ničit ani používat (dveře, poklopy, květináče…).
+V Halloween lobby a v arénách miniher se nedá nic stavět, ničit ani používat (dveře <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, poklopy <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line">, květináče…).

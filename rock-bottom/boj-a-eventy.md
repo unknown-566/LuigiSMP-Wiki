@@ -84,16 +84,16 @@ Každý mob má roli. Čísla níže platí v prvním pásmu. V hlubších pásm
 | Kostra | pěšák | 12 | 2,5 | útočí na blízko |
 | Pavouk s pastmi | past | 10 | 1,5 | klade pasti |
 | Jedovatý pavouk | jed | 10 | 1,5 | vytváří jedovatou oblast |
-| Kostra lučištník | střelec | 9 | 2 | střílí z luku |
+| Kostra lučištník | střelec | 9 | 2 | střílí z luku <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> |
 | Kostra mág | střelec | 9 | 2 | sesílá kouzla na dálku |
-| Goblin Archer | střelec | 10 | 2 | střílí z luku, hází bomby |
+| Goblin Archer | střelec | 10 | 2 | střílí z luku <img src="../obrazky/ikony/bow.png" alt="" data-size="line">, hází bomby |
 | Goblin Shaman | léčitel | 12 | 2 | léčí ostatní moby a hází ohnivé koule, zab ho první |
 | **Goblin Assassin** | zabiják | 11 | **4** | rychlý a bije nejvíc, ale snadno padne |
 | **Goblin Warrior** | tank | **24** | 3,5 | pomalý, hodně vydrží |
 | Elitní pavouk | elita | 36 | 4,5 | dupnutí a výpad |
 | Elitní kostra | elita | 40 | 4,5 | silné útoky na blízko |
 
-Útoky moba nejsou stejně silné: lehký útok dá asi polovinu zásahu, těžký až 1,5×. Třeba Goblin Assassin v Krystalovém jádru má **31 životů** a běžně ti vezme kolem **7 HP** (3,5 srdíčka), Goblin Warrior tam má **67 životů**.
+Útoky moba nejsou stejně silné: lehký útok dá asi polovinu zásahu, těžký až 1,5×. Třeba Goblin Assassin v Krystalovém jádru má **31 životů** a běžně ti vezme kolem **7 HP** (3,5 srdíčka <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line">), Goblin Warrior tam má **67 životů**.
 
 ## Boss Dungeon: Tower Skeleton
 
@@ -149,10 +149,10 @@ Ve více lidech má boss víc zdraví: 2 hráči ×1,5, 3 hráči ×2, 4 hráči
 
 | | Peníze | Úlomky artefaktů | Rafinovaná ruda | Navíc |
 |---|---|---|---|---|
-| I | 2 000 | 2× 3★ | 4× Diamond | |
-| II | 5 000 | 2× 3★, 1× 4★ | 5× Emerald | |
-| III | 9 000 | 2× 4★ | 6× Amethyst Shard | 10 % šance na novou Schopnost |
-| IV | 15 000 | 3× 4★ | 8× Netherite Scrap | 20 % šance na novou Schopnost |
+| I | 2 000 | 2× 3★ | 4× Diamond <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | |
+| II | 5 000 | 2× 3★, 1× 4★ | 5× Emerald <img src="../obrazky/ikony/emerald.png" alt="" data-size="line"> | |
+| III | 9 000 | 2× 4★ | 6× Amethyst Shard <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | 10 % šance na novou Schopnost |
+| IV | 15 000 | 3× 4★ | 8× Netherite Scrap <img src="../obrazky/ikony/netherite_scrap.png" alt="" data-size="line"> | 20 % šance na novou Schopnost |
 
 **Plné odměny dostaneš 3× za týden** (obnova v pondělí). Pak můžeš bojovat dál, ale dostaneš jen 10 % peněz.
 

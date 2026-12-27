@@ -9,8 +9,8 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 ## 2.8.0016 · 29. 10. 2026
 
 ### Změny
-* **Výkup bere asi 500 dalších věcí:** květiny, listí, tráva, mech, popínavky, korály, ametystové krystaly, sculk, nether rostliny a bloky, rudy vytěžené se Silk Touch (cena podle toho, co z nich padá), kbelíky s vodou, lávou, mlékem a rybami, hlavy, elytra, music disky, pottery sherdy, trim templaty, chainmail a koňská brnění.
-* **Výkup, barevné věci:** díky cenám květin a barviv se vykupuje i barevná vlna, sklo, terakota, beton, postele, svíčky a shulkery ve všech barvách.
+* **Výkup bere asi 500 dalších věcí:** květiny, listí, tráva, mech, popínavky, korály, ametystové krystaly, sculk, nether rostliny a bloky, rudy vytěžené se Silk Touch (cena podle toho, co z nich padá), kbelíky s vodou <img src="../obrazky/ikony/bucket.png" alt="" data-size="line">, lávou, mlékem a rybami, hlavy, elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line">, music disky <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">, pottery sherdy, trim templaty, chainmail <img src="../obrazky/ikony/chainmail_chestplate.png" alt="" data-size="line"> a koňská brnění.
+* **Výkup, barevné věci:** díky cenám květin a barviv se vykupuje i barevná vlna, sklo, terakota, beton, postele <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line">, svíčky a shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> ve všech barvách.
 * **Výkup, měď a beton:** zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton stejně jako betonový prášek.
 * **Výkup, dort:** pevně za $3.
 
@@ -25,8 +25,8 @@ Viz [Jak vydělat](../ekonomika/jak-vydelat.md).
 
 ### Nové
 * **Objednávky (`/order`):** obchod mezi hráči. Vytvoříš objednávku na item s cenou za kus, peníze se strhnou hned a ostatní ti věci doručí. Vyprší po 7 dnech.
-* **Claimy, útok na moby po skupinách:** zvlášť „Útok na hostilní moby“, „Útok na zvířata“ a nový „Útok na mazlíčky“ (ochočení psi, kočky, papoušci, koně a ochočená divoká zvířata). Divocí medvědi a krokodýli se počítají jako hostilní. Platí i pro šípy, trojzubce, rybářský prut a škodlivé lektvary.
-* **Claimy, ochrana zvenku:** do cizího claimu nejde zvenku tlačit ani tahat bloky pístem, natéct vodou nebo lávou ani střílet a vylévat dispenserem. Hostilní mobové v claimech neničí bloky (enderman, zombie u dveří, wither).
+* **Claimy, útok na moby po skupinách:** zvlášť „Útok na hostilní moby“, „Útok na zvířata“ a nový „Útok na mazlíčky“ (ochočení psi, kočky, papoušci, koně a ochočená divoká zvířata). Divocí medvědi a krokodýli se počítají jako hostilní. Platí i pro šípy <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">, trojzubce <img src="../obrazky/ikony/trident.png" alt="" data-size="line">, rybářský prut <img src="../obrazky/ikony/fishing_rod.png" alt="" data-size="line"> a škodlivé lektvary <img src="../obrazky/ikony/potion.png" alt="" data-size="line">.
+* **Claimy, ochrana zvenku:** do cizího claimu nejde zvenku tlačit ani tahat bloky pístem <img src="../obrazky/ikony/piston.png" alt="" data-size="line">, natéct vodou nebo lávou ani střílet a vylévat dispenserem <img src="../obrazky/ikony/dispenser.png" alt="" data-size="line">. Hostilní mobové v claimech neničí bloky (enderman, zombie u dveří <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, wither).
 
 ### Změny
 * **Spleef or Treat:** odměny 4× vyšší (1. místo 120, 2. 60, 3. 32, ostatní 12 Bonbónů).
@@ -34,10 +34,10 @@ Viz [Jak vydělat](../ekonomika/jak-vydelat.md).
 * **Claimy:** flag „Mobové“ blokuje i slizy, ghasty, phantomy a divoké medvědy a krokodýly.
 
 ### Opravy
-* **Claimy, truhly:** šly otevřít zpoza hranice claimu, teď rozhoduje, kde truhla stojí.
+* **Claimy, truhly:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> šly otevřít zpoza hranice claimu, teď rozhoduje, kde truhla stojí.
 * **Claimy, menu:** návštěvník v cizím claimu si neotevřel `/profil`, VIP pracovní stoly ani jiná menu.
-* **Claimy, dveře:** měděné a bledě dubové dveře, poklopy a branky nebyly chráněné.
-* **Claimy, entity:** loďky a vozíky šly rozbít, loďky, vozíky, stojany, obrazy a rámečky položit, obrazy zbourat šípem nebo výbuchem, ze stojanů brát výbavu a pole rozšlapat.
+* **Claimy, dveře:** <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line"> měděné a bledě dubové dveře, poklopy <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line"> a branky <img src="../obrazky/ikony/oak_fence_gate.png" alt="" data-size="line"> nebyly chráněné.
+* **Claimy, entity:** loďky <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> a vozíky <img src="../obrazky/ikony/minecart.png" alt="" data-size="line"> šly rozbít, loďky, vozíky, stojany <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line">, obrazy <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> a rámečky <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> položit, obrazy zbourat šípem <img src="../obrazky/ikony/arrow.png" alt="" data-size="line"> nebo výbuchem, ze stojanů brát výbavu a pole rozšlapat.
 * **Claimy, PvP:** v claimu se zapnutým PvP nešlo bít hráče bez povoleného útoku na entity.
 
 Viz [Claimy](../hrani/claimy.md), [Jak vydělat](../ekonomika/jak-vydelat.md) a [Halloween minihry](../halloween/minihry.md).
@@ -69,7 +69,7 @@ Viz [VIP](../vip/vyhody.md) a [Nameplaty](../zabava/nameplaty.md).
 * **Nastavení, Bez phantomů:** v `/nastaveni` si vypneš phantomy. Kvůli tobě se pak nespawnují, ani když dlouho nespíš.
 
 ### Opravy
-* **Claimy:** zákaz interakce s bloky teď platí i pro tlačítka, páky, zvony a podobné bloky, a to s prázdnou rukou i s itemem. Dřív šlo s itemem v ruce kliknout na cokoliv a prázdná ruka hlásila zákaz stavění.
+* **Claimy:** zákaz interakce s bloky teď platí i pro tlačítka <img src="../obrazky/ikony/stone_button.png" alt="" data-size="line">, páky <img src="../obrazky/ikony/lever.png" alt="" data-size="line">, zvony <img src="../obrazky/ikony/bell.png" alt="" data-size="line"> a podobné bloky, a to s prázdnou rukou i s itemem. Dřív šlo s itemem v ruce kliknout na cokoliv a prázdná ruka hlásila zákaz stavění.
 * **Kosmetika, stopa Noty:** zase se zobrazuje.
 
 Viz [Profil](../hrani/profil.md), [Za co utrácet](../ekonomika/za-co-utracet.md), [Nastavení](../zaciname/nastaveni.md) a [Claimy](../hrani/claimy.md).
@@ -79,13 +79,13 @@ Viz [Profil](../hrani/profil.md), [Za co utrácet](../ekonomika/za-co-utracet.md
 ## 2.8.0012 · 18. 10. 2026
 
 ### Nové
-* **VIP, Pracovní stoly:** v `/profil` (nebo `/stoly`) ponk, kovadlina, brusný kámen, kovářský stůl, řezačka kamene, stav, kartografický a očarovací stůl, truhla Enderu, pec, vysoká pec, udírna a varný stojan kdekoliv v SMP světech. Po zavření okna se ti všechno vrátí do inventáře.
+* **VIP, Pracovní stoly:** v `/profil` (nebo `/stoly`) ponk <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, kovadlina <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, brusný kámen <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line">, kovářský stůl <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line">, řezačka kamene <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line">, stav <img src="../obrazky/ikony/loom.png" alt="" data-size="line">, kartografický <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line"> a očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line">, truhla Enderu <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">, pec <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, vysoká pec <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line">, udírna <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> a varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> kdekoliv v SMP světech. Po zavření okna se ti všechno vrátí do inventáře.
 
 ### Změny
 * **Pumpkin Infection, Návnada:** vydrží do konce hry, zničí ji jen úder lovce. Naživu max 3 naráz.
 * **Pumpkin Infection, Výměna:** kamera se přesune vysoko nad tebe, kolečkem myši vybereš návnadu a pravým klikem se na ni přeneseš. Tvoje tělo mezitím stojí na místě a lovec tě může chytit. Levý klik nebo 15 s výběr zruší.
 * **Pumpkin Infection:** kalhoty schovávačů nejdou sundat. Ukazatele poškození jsou ve hře vypnuté.
-* **Spleef or Treat a Pumpkin Infection:** soul sand nezpomaluje.
+* **Spleef or Treat a Pumpkin Infection:** soul sand <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> nezpomaluje.
 
 Viz [Halloween minihry](../halloween/minihry.md) a [Profil](../hrani/profil.md).
 
@@ -116,7 +116,7 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ### Změny
 * **Pumpkin Infection:** hranice se začne stahovat po 4 minutách lovu (dřív 7). Návnada je postava s tvým skinem, při svícení má stejný obrys jako hráč. Výkřik rozsvítí i návnady.
 * **Color Fury:** dlaždice, které při zradě „Mizející dlaždice“ nevydrží, jsou matné (terakota). Bonus za každých 10 kol +2 Bonbóny (dřív +5).
-* **Sbírka z jukeboxu:** počítá se do ní i disk Trick or Treat.
+* **Sbírka z jukeboxu:** počítá se do ní i disk Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">.
 
 Viz [Halloween minihry](../halloween/minihry.md).
 
@@ -125,7 +125,7 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ## 2.8.0009 · 11. 10. 2026
 
 ### Nové
-* **Halloween 2026** (11. 10. – 2. 11.): Halloween lobby s NPC na spawnu, hledání dýní, Bonbóny, 3 stánky a 5 miniher. Při prvním připojení dostaneš knihu s přehledem a 25 Bonbónů do `/mail` (vyzvednout v Halloween lobby). Za nalezení všech dýní přijde do `/mail` hudební disk **Trick or Treat**. Viz [Přehled eventu](../halloween/prehled.md).
+* **Halloween 2026** (11. 10. – 2. 11.): Halloween lobby s NPC na spawnu, hledání dýní, Bonbóny, 3 stánky a 5 miniher. Při prvním připojení dostaneš knihu <img src="../obrazky/ikony/written_book.png" alt="" data-size="line"> s přehledem a 25 Bonbónů do `/mail` (vyzvednout v Halloween lobby). Za nalezení všech dýní přijde do `/mail` hudební disk **Trick or Treat** <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">. Viz [Přehled eventu](../halloween/prehled.md).
 
 ### Změny
 * **Halloween světy:** nevytváří se hroby. Sedět (i na hráčích) jde jen v Halloween lobby.
@@ -149,14 +149,14 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ## 2.8.0007 · 2. 10. 2026
 
 ### Nové
-* **Sýr:** upeč kbelík mléka v peci nebo udírně. Prázdný kbelík zůstane v peci. Sýr dává 5 hladu a jde jím krmit a ochočit krysy. Advancement **Řekni sýr**. Viz [Zvířata](../custom-mobove/zvirata.md).
+* **Sýr:** <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line"> upeč kbelík mléka <img src="../obrazky/ikony/milk_bucket.png" alt="" data-size="line"> v peci <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> nebo udírně <img src="../obrazky/ikony/smoker.png" alt="" data-size="line">. Prázdný kbelík <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> zůstane v peci. Sýr dává 5 hladu <img src="../obrazky/ikony/hud_food.png" alt="" data-size="line"> a jde jím krmit a ochočit krysy. Advancement **Řekni sýr**. Viz [Zvířata](../custom-mobove/zvirata.md).
 
 ### Změny
 * **Zvířata:** objevují se vzácněji. Medvědi a veverky už nežijí na pláních a loukách. Viz [Zvířata](../custom-mobove/zvirata.md).
 
 ### Opravy
 * **Ochočená zvířata** se po návratu k nim měnila v psa se jménem zvířete. Teď mají správný model, opraví se i ta už rozbitá.
-* **Mazlíček** nešel po návratu posadit klackem ani osedlat.
+* **Mazlíček** nešel po návratu posadit klackem <img src="../obrazky/ikony/stick.png" alt="" data-size="line"> ani osedlat <img src="../obrazky/ikony/saddle.png" alt="" data-size="line">.
 * **Bahenní krab** měl po zahrabání do písku přes sebe model červeného kraba.
 * **Kubánský krokodýl:** chycení hráče do čelistí.
 
@@ -230,11 +230,11 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ### Změny
 * **Rock Bottom, moby:** životy a síla zásahu podle role moba a pásma místo tieru rudy. Role v 1. pásmu: pěšák 12 HP / 2,5, střelec 9–10 / 2, past a jed 10 / 1,5, léčitel 12 / 2, **Goblin Assassin 11 / 4** (rychlý, křehký), **Goblin Warrior 24 / 3,5** (tank), elity 36–40 / 4,5. Pásma: životy ×1,0 / 1,5 / 2,1 / 2,8, zásah ×1,0 / 1,2 / 1,45 / 1,7. Assassin má v každém pásmu méně životů než Warrior a elity jsou nejsilnější.
 * **Rock Bottom, meče:** poškození 4 · 4,5 · 5 · 6 · 6,5 · 7 · 8 (tier 1–7). Zlatý meč dřív dával jen 4 a byl slabší než železný. Meče se vymění samy, tier zůstává.
-* **Rock Bottom:** rámečky a obrazy nejde zbourat, vzít z nich item, vložit ho ani otočit.
-* **Vylepšené truhly:** z popisu zmizela věta „Polož a klikni pro otevření".
+* **Rock Bottom:** rámečky <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> a obrazy <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> nejde zbourat, vzít z nich item, vložit ho ani otočit.
+* **Vylepšené truhly:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> z popisu zmizela věta „Polož a klikni pro otevření".
 
 ### Opravy
-* **Vylepšené truhly:** obsah se po zavření ztrácel. Teď se ukládá správně. Upgrade modulem modul spotřebuje.
+* **Vylepšené truhly:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> obsah se po zavření ztrácel. Teď se ukládá správně. Upgrade modulem <img src="../obrazky/ikony/nx_chest_upgrade_copper.png" alt="" data-size="line"> modul spotřebuje.
 * **Rock Bottom, žebříček „Peníze celkem":** započítává se i úrok (dřív jen prodej u Bankéře).
 
 ---
@@ -242,19 +242,19 @@ Viz [Halloween minihry](../halloween/minihry.md).
 ## 2.8.0001b · 26. 9. 2026
 
 ### Nové
-* **Vylepšené truhly 2.0.** Kapacita po stránkách po 45 místech: Měděná 45, Železná 90, Zlatá 135, Diamantová 180, Obsidiánová 225. Recepty upgrade modulů jsou zapnuté. Otevřít ji může víc hráčů najednou. Hoppery s nimi nefungují a s truhlou vedle se nespojí do dvojité.
+* **Vylepšené truhly 2.0.** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> Kapacita po stránkách po 45 místech: Měděná <img src="../obrazky/ikony/copper_ingot.png" alt="" data-size="line"> 45, Železná <img src="../obrazky/ikony/iron_ingot.png" alt="" data-size="line"> 90, Zlatá <img src="../obrazky/ikony/gold_ingot.png" alt="" data-size="line"> 135, Diamantová <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> 180, Obsidiánová <img src="../obrazky/ikony/obsidian.png" alt="" data-size="line"> 225. Recepty upgrade modulů <img src="../obrazky/ikony/nx_chest_upgrade_copper.png" alt="" data-size="line"> jsou zapnuté. Otevřít ji může víc hráčů najednou. Hoppery <img src="../obrazky/ikony/hopper.png" alt="" data-size="line"> s nimi nefungují a s truhlou vedle se nespojí do dvojité.
 * **`/pttop`**: top 10 hráčů podle odehraného času + tvoje pořadí.
-* **Nastavení → Itemy na cedulích.** Shift + pravý klik na ceduli položí item z ruky. Výchozí stav: vypnuto.
+* **Nastavení → Itemy na cedulích.** Shift + pravý klik na ceduli <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line"> položí item z ruky. Výchozí stav: vypnuto.
 * **Rock Bottom, `/mp`:** nový řádek „Čas v Rock Bottom" a žebříček podle času v Top 10.
 
 ### Změny
 * **Rock Bottom, těžba:** drobky rudy při vytěžení, jiskry u rud tier 6–9, 4 varianty zvuku (u vzácných rud 3), série těžby v action baru od 3 (žlutá od 10, zlatá od 25) s milníky na 10, 25 a 50. Obnovená ruda zajiskří.
 * **Rock Bottom, menu:** zvuky při otevření, nákupu a prodeji. Prodej má 1–6 cinknutí podle částky, po prodeji se ukáže částka v action baru.
 * **Rock Bottom, moby:** spawnují ve skupinách 9–15 bloků od hráče, častěji za zády, podle toho, jak moc těžíš. Typy se v jedné skupině míchají. Mobi u vzácnějších rud mají víc životů.
-* **Lore vylepšených truhel:** kapacita podle nových čísel.
+* **Lore vylepšených truhel:** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> kapacita podle nových čísel.
 
 ### Opravy
 * **Rock Bottom, plný inventář:** výhry z gachy, Schopnosti, odměny z bosse a nákupy u Pašeráka, které se nevejdou, přijdou do `/mail`. Ruda a drop z mobů spadne k nohám. Dřív se takové itemy ztratily.
-* **Claimy:** trusted hráč s právem stavět, ale bez práva bourat, už nemůže bourat ani nabírat kbelíkem.
-* **Mušketa** jde vložit do rámečku (dřív vystřelila).
+* **Claimy:** trusted hráč s právem stavět, ale bez práva bourat, už nemůže bourat ani nabírat kbelíkem <img src="../obrazky/ikony/bucket.png" alt="" data-size="line">.
+* **Mušketa** <img src="../obrazky/ikony/nx_musket.png" alt="" data-size="line"> jde vložit do rámečku <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line"> (dřív vystřelila).
 * **Easter eggy:** klik na další egg už nehlásí „už máš".

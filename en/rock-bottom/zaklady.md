@@ -5,12 +5,12 @@
 ```
 /miningspawn
 ```
-(or `/mspawn`, `/miningjoin`) teleports you to the Rock Bottom spawn. The very first time, you get a welcome message and a book, the **Miner's Guide**: a few pages with the essentials and clickable links to this wiki at the end. It's in the language you set with `/lang`, and when something changes on the server, the copy in your inventory is swapped for a new one by itself. Lost it? `/miningbook` gives you another.
+(or `/mspawn`, `/miningjoin`) teleports you to the Rock Bottom spawn. The very first time, you get a welcome message and a book <img src="../obrazky/ikony/written_book.png" alt="" data-size="line">, the **Miner's Guide**: a few pages with the essentials and clickable links to this wiki at the end. It's in the language you set with `/lang`, and when something changes on the server, the copy in your inventory is swapped for a new one by itself. Lost it? `/miningbook` gives you another.
 
 ## The basic loop
 
 1. Go into the mine (through the entrance).
-2. Break ore veins with your pickaxe. There are 9 kinds, from coal to ancient debris.
+2. Break ore veins with your pickaxe. There are 9 kinds, from coal <img src="../obrazky/ikony/coal_ore.png" alt="" data-size="line"> to ancient debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line">.
 3. The ore **isn't gone forever**. After a while the vein comes back and you can mine it again.
 4. Sell the ore to the **Banker** for Rock Bottom money (a separate currency from the SMP map).
 5. Use the money to buy better gear from the other NPCs and [make progress](postup.md).
@@ -42,7 +42,7 @@ Whether a mob kills you, you run out of oxygen or something else happens, you al
 | **Black Market** | Buys your ore for more money, but with a risk |
 | **Blacksmith** | Pickaxes, swords, [upgrades](postup.md) |
 | **Cook** | Food (you get hungry normally in the mine, but not outside it) |
-| **Smuggler** | Swaps [artifact](artefakty.md) fragments, sells the Tremor Ability |
+| **Smuggler** | Swaps [artifact](artefakty.md) fragments, sells the Tremor Ability <img src="../obrazky/ikony/slime_ball.png" alt="" data-size="line"> |
 
 ## What's next
 

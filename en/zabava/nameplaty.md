@@ -11,9 +11,9 @@ A graphic nameplate above your character's head instead of the plain vanilla nam
 
 Opens a menu with all the nameplates:
 
-* **Starry Sky**: free, unlocks when you complete absolutely every advancement (vanilla and LuigiSMP's own). Rock Bottom advancements and easter eggs don't count, and for Jukebox Collection the discs without Spider Dance are enough.
+* **Starry Sky**: free, unlocks when you complete absolutely every advancement (vanilla and LuigiSMP's own). Rock Bottom advancements and easter eggs don't count, and for Jukebox Collection the discs without Spider Dance <img src="../obrazky/ikony/nx_spider_dance_disc.png" alt="" data-size="line"> are enough.
 * **Banner**: costs $10,000.
-* **Oak Sign**: costs $50,000.
+* **Oak Sign** <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line">: costs $50,000.
 * **Donator**: VIP only. When your VIP ends, the nameplate comes off by itself.
 
 VIPs who picked a name color (`/profile` > Cosmetics > Name color) have that color on the name in the nameplate too, whichever nameplate they use. See [VIP](../vip/vyhody.md).

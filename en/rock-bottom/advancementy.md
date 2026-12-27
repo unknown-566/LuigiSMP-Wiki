@@ -15,7 +15,7 @@ A higher step only unlocks after the lower one.
 | **Ore Tycoon** | Mine 100,000 ores | 1,000 money |
 | **Lucky Hand** | Get double ore 100× | 3★ fragment set |
 | **Double Dose** | Get double ore 500× | 200 money |
-| **First Shard of Darkness** | Mine your first Ancient Debris | 3★ fragment set |
+| **First Shard of Darkness** | Mine your first Ancient Debris <img src="../obrazky/ikony/ancient_debris.png" alt="" data-size="line"> | 3★ fragment set |
 | **Ghost of the Depths** | Stay in the mine for 10 minutes straight without going back up | 3★ fragment set |
 
 ## Combat
@@ -25,7 +25,7 @@ A higher step only unlocks after the lower one.
 | **Depth Hunter** | Kill 200 mobs | 3★ fragment set |
 | **Bloody Mine** | Kill 1,000 mobs | 300 money |
 | **Mine Beast** | Kill 5,000 mobs | 800 money |
-| **Sharpshooter** | Kill 50 mobs from a distance | the **Abyss Spark** Ability |
+| **Sharpshooter** | Kill 50 mobs from a distance | the **Abyss Spark** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> Ability |
 | **Tunnel Sniper** | Kill 250 mobs from a distance | 250 money |
 | **Raid Survivor** | Defeat 5 mobs in one trip without going back up | 300 money |
 | **Trophy Collector** | Get bonus ore from mobs 20× | 200 money |
@@ -38,7 +38,7 @@ Details are on [Progress and rewards](postup.md).
 | Advancement | How | Reward |
 |---|---|---|
 | **Reborn** | First rebirth | 500 money |
-| **Nimble Miner** | Third rebirth | the **Quick Dodge** Ability |
+| **Nimble Miner** | Third rebirth | the **Quick Dodge** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> Ability |
 | **Master of the Depths** | Fifth rebirth | 4★ fragment set |
 | **Lord of the Crystal Core** | Tenth rebirth | only the glory |
 

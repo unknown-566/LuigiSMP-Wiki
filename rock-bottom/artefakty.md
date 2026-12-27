@@ -77,17 +77,17 @@ Po Schopnosti a Po Ultimátu potřebují nepřítele poblíž, aby se nedaly pln
 
 | Účinek | Sféra | Jeden náboj | Použije se sám | Zásobník |
 |---|---|---|---|---|
-| **Bohatá ruda** | Těžba | +0,32 rudy navíc (desetiny = šance na další kus) | při vytěžení rudy | 6 |
-| **Kořist** | Těžba | zabitý mob dá +0,2 rudy tieru svého pásma | při zabití moba | 6 |
-| **Záchrana rudy** | Těžba | při recallu zůstane 10 % rudy | při recallu, všechny náboje najednou, nejvýš 75 % | 6 |
-| **Drtivý zásah** | Boj | +18 ❤ poškození k zásahu | při zásahu moba mečem, Schopností nebo Ultimátem (1 náboj na moba) | 6 |
-| **Rázová vlna** | Boj | zásah mečem dá 6 ❤ i ostatním mobům do 3 bloků | při zásahu mečem, když je poblíž další mob | 10 |
-| **Nabití Schopnosti** | Boj | −3 s z nabíjení Schopnosti | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
-| **Nabití Ultimátu** | Boj | −12 s z nabíjení Ultimátu | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
-| **Léčení** | Přežití | +3 ❤ | každou sekundu, když ti chybí aspoň tolik zdraví | 5 |
-| **Štít** | Přežití | zásah od moba o 80 % slabší | když tě zasáhne mob | 6 |
-| **Kyslík** | Přežití | +1,25 % maxima kyslíku | každou sekundu v dole, když ti chybí aspoň tolik | 5 |
-| **Sprint** | Přežití | 8 s rychlosti o úroveň výš (sčítá se s upgradem) | když sprintuješ a rychlost z artefaktu zrovna neběží | 4 |
+| **Bohatá ruda** <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | Těžba | +0,32 rudy navíc (desetiny = šance na další kus) | při vytěžení rudy | 6 |
+| **Kořist** <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | Těžba | zabitý mob dá +0,2 rudy tieru svého pásma | při zabití moba | 6 |
+| **Záchrana rudy** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line"> | Těžba | při recallu zůstane 10 % rudy | při recallu, všechny náboje najednou, nejvýš 75 % | 6 |
+| **Drtivý zásah** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Boj | +18 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> poškození k zásahu | při zásahu moba mečem, Schopností nebo Ultimátem (1 náboj na moba) | 6 |
+| **Rázová vlna** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Boj | zásah mečem dá 6 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> i ostatním mobům do 3 bloků | při zásahu mečem, když je poblíž další mob | 10 |
+| **Nabití Schopnosti** <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | Boj | −3 s z nabíjení Schopnosti | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
+| **Nabití Ultimátu** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line"> | Boj | −12 s z nabíjení Ultimátu | každou sekundu, když se nabíjí (nejvýš o polovinu jednoho nabíjení) | 6 |
+| **Léčení** <img src="../obrazky/ikony/glistering_melon_slice.png" alt="" data-size="line"> | Přežití | +3 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> | každou sekundu, když ti chybí aspoň tolik zdraví | 5 |
+| **Štít** <img src="../obrazky/ikony/shield.png" alt="" data-size="line"> | Přežití | zásah od moba o 80 % slabší | když tě zasáhne mob | 6 |
+| **Kyslík** <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | Přežití | +1,25 % maxima kyslíku | každou sekundu v dole, když ti chybí aspoň tolik | 5 |
+| **Sprint** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> | Přežití | 8 s rychlosti o úroveň výš (sčítá se s upgradem) | když sprintuješ a rychlost z artefaktu zrovna neběží | 4 |
 
 ## Pečetě (JAK)
 
@@ -120,11 +120,11 @@ Vybavit můžeš až **5 artefaktů**. Sloty se odemykají podle **nejlepšího 
 
 | Krumpáč | Sloty |
 |---|---|
-| Dřevěný | 1 |
-| Kamenný, Měděný | 2 |
-| Železný, Zlatý | 3 |
-| Diamantový | 4 |
-| Netheritový | 5 |
+| Dřevěný <img src="../obrazky/ikony/wooden_pickaxe.png" alt="" data-size="line"> | 1 |
+| Kamenný <img src="../obrazky/ikony/stone_pickaxe.png" alt="" data-size="line">, Měděný <img src="../obrazky/ikony/copper_pickaxe.png" alt="" data-size="line"> | 2 |
+| Železný <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, Zlatý <img src="../obrazky/ikony/golden_pickaxe.png" alt="" data-size="line"> | 3 |
+| Diamantový <img src="../obrazky/ikony/diamond_pickaxe.png" alt="" data-size="line"> | 4 |
+| Netheritový <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> | 5 |
 
 Dva artefakty se **stejným Spouštěčem i Účinkem** najednou vybavit nejde. Když artefakt sundáš, jeho náboje zmizí.
 
@@ -133,9 +133,9 @@ Dva artefakty se **stejným Spouštěčem i Účinkem** najednou vybavit nejde. 
 | Artefakt | Kvalita, hod | Co dělá |
 |---|---|---|
 | **Bohatá ruda · Po Ultimátu · Zásoba** | 11★, 104 % | po Ultimátu +6 nábojů (zásobník 12), každá vytěžená ruda použije 1 a dá +0,44 rudy navíc |
-| **Léčení · V krizi · Rovnováha** | 9★, 100 % | když ti klesne zdraví pod 35 % nebo kyslík pod 15 %, +5 nábojů; každou sekundu tě jeden vyléčí o 3,75 ❤ |
+| **Léčení · V krizi · Rovnováha** | 9★, 100 % | když ti klesne zdraví pod 35 % nebo kyslík pod 15 %, +5 nábojů; každou sekundu tě jeden vyléčí o 3,75 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> |
 | **Záchrana rudy · Trvale · Příprava** | 10★, 100 % | každých 30 s náboj (zásobník 6), při vstupu do dolu +3 navíc; při recallu každý zachrání 10,8 % rudy (nejvýš 75 %) |
-| **Drtivý zásah · Při zabití moba · Síla** | 9★, 100 % | za každé zabití náboj (zásobník 4); další zásah dá +23,4 ❤ |
+| **Drtivý zásah · Při zabití moba · Síla** | 9★, 100 % | za každé zabití náboj (zásobník 4); další zásah dá +23,4 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line"> |
 | **Kyslík · V hloubce · Zásoba** | 11★, 100 % | v hloubce každých 6 s náboj (zásobník 10); každý doplní 1,67 % maxima kyslíku |
 
 ## Ukázkové buildy

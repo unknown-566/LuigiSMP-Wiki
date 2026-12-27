@@ -31,7 +31,7 @@ Co přesně která Schopnost a který Ultimát dělá — damage, dosah, léčen
 
 ### Stálý banner
 
-Je tu pořád a nic nečekaného na něm není. Ultimáty z něj padají jen ze **standardního poolu** — to jsou ty základní: **Poslední úder** a **Drž se!** Hodí se, když chceš klidně táhnout Schopnosti.
+Je tu pořád a nic nečekaného na něm není. Ultimáty z něj padají jen ze **standardního poolu** — to jsou ty základní: **Poslední úder** <img src="../obrazky/ikony/nx_itemid1.png" alt="" data-size="line"> a **Drž se!** <img src="../obrazky/ikony/nx_itemid2.png" alt="" data-size="line"> Hodí se, když chceš klidně táhnout Schopnosti.
 
 ### Eventový banner
 
@@ -39,7 +39,7 @@ Běží jen omezenou dobu a propaguje **jeden limitovaný Ultimát**. Limitovan�
 
 Vedle Ultimátu propaguje banner i **tři Schopnosti**, které z něj padají častěji.
 
-Prvním eventovým bannerem je **💰 Zlatá horečka** — Ultimát pro horníky: na 12 sekund ti výrazně zvedne šanci na dvojitou rudu a každý zásah Schopnosti nebo Ultimátu dá navíc 6 ❤. Propaguje Schopnosti Rychlý úskok, Otřes a Průraz.
+Prvním eventovým bannerem je **Zlatá horečka** <img src="../obrazky/ikony/nx_itemid3.png" alt="" data-size="line"> — Ultimát pro horníky: na 12 sekund ti výrazně zvedne šanci na dvojitou rudu a každý zásah Schopnosti nebo Ultimátu dá navíc 6 <img src="../obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line">. Propaguje Schopnosti Rychlý úskok, Otřes a Průraz.
 
 Další limitované Ultimáty přibudou s dalšími eventy.
 

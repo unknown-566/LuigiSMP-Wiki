@@ -1,4 +1,4 @@
-# Vítej na LuigiSMP! 👋
+# Vítej na LuigiSMP!
 
 LuigiSMP je **forever world**: server, co se nikdy neresetuje, vyvíjený jedním člověkem s láskou k detailu. Kromě klasického přežívání tu najdeš spoustu vlastních systémů: claimy na ochranu stavby, ekonomiku, ochočitelná zvířata, vlastní itemy a hlubinný gamemode Rock Bottom.
 
@@ -29,4 +29,4 @@ Nic nemusíš stahovat ani instalovat, stačí se připojit a hrát.
 * TikTok: [@luigismp_mc](https://www.tiktok.com/@luigismp_mc)
 * Instagram: [@luigismp_mc](https://www.instagram.com/luigismp_mc/)
 
-Užij si hru! ❤️
+Užij si hru! <img src="obrazky/ikony/hud_heart.png" alt="srdíčka" data-size="line">

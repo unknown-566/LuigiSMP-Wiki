@@ -77,17 +77,17 @@ The numbers are for **9★ and a 100 % roll** without a seal.
 
 | Effect | Sphere | One charge | Used by itself | Capacity |
 |---|---|---|---|---|
-| **Rich Ore** | Mining | +0.32 extra ore (decimals = chance of another piece) | when you mine an ore | 6 |
-| **Loot** | Mining | a killed mob gives +0.2 ore of its zone's tier | when you kill a mob | 6 |
-| **Ore Rescue** | Mining | you keep 10 % of your ore on a recall | on a recall, all charges at once, up to 75 % | 6 |
-| **Crushing Blow** | Combat | +18 ❤ damage to a hit | when you hit a mob with your sword, Ability or Ultimate (1 charge per mob) | 6 |
-| **Shockwave** | Combat | a sword hit also deals 6 ❤ to other mobs within 3 blocks | on a sword hit, when another mob is nearby | 10 |
-| **Ability Charge** | Combat | −3 s from your Ability's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
-| **Ultimate Charge** | Combat | −12 s from your Ultimate's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
-| **Healing** | Survival | +3 ❤ | every second, when you're missing at least that much health | 5 |
-| **Shield** | Survival | a mob's hit is 80 % weaker | when a mob hits you | 6 |
-| **Oxygen** | Survival | +1.25 % of your maximum oxygen | every second in the mine, when you're missing at least that much | 5 |
-| **Sprint** | Survival | 8 s of speed one level higher (adds up with the upgrade) | when you sprint and speed from an artifact isn't already running | 4 |
+| **Rich Ore** <img src="../obrazky/ikony/diamond.png" alt="" data-size="line"> | Mining | +0.32 extra ore (decimals = chance of another piece) | when you mine an ore | 6 |
+| **Loot** <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | Mining | a killed mob gives +0.2 ore of its zone's tier | when you kill a mob | 6 |
+| **Ore Rescue** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line"> | Mining | you keep 10 % of your ore on a recall | on a recall, all charges at once, up to 75 % | 6 |
+| **Crushing Blow** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line"> | Combat | +18 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> damage to a hit | when you hit a mob with your sword, Ability or Ultimate (1 charge per mob) | 6 |
+| **Shockwave** <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | Combat | a sword hit also deals 6 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> to other mobs within 3 blocks | on a sword hit, when another mob is nearby | 10 |
+| **Ability Charge** <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> | Combat | −3 s from your Ability's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
+| **Ultimate Charge** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line"> | Combat | −12 s from your Ultimate's cooldown | every second while it's recharging (at most half of one cooldown) | 6 |
+| **Healing** <img src="../obrazky/ikony/glistering_melon_slice.png" alt="" data-size="line"> | Survival | +3 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> | every second, when you're missing at least that much health | 5 |
+| **Shield** <img src="../obrazky/ikony/shield.png" alt="" data-size="line"> | Survival | a mob's hit is 80 % weaker | when a mob hits you | 6 |
+| **Oxygen** <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | Survival | +1.25 % of your maximum oxygen | every second in the mine, when you're missing at least that much | 5 |
+| **Sprint** <img src="../obrazky/ikony/sugar.png" alt="" data-size="line"> | Survival | 8 s of speed one level higher (adds up with the upgrade) | when you sprint and speed from an artifact isn't already running | 4 |
 
 A recall is the forced return to the surface spawn when you die or run out of oxygen.
 
@@ -122,11 +122,11 @@ You can equip up to **5 artifacts**. Slots unlock with **the best pickaxe you've
 
 | Pickaxe | Slots |
 |---|---|
-| Wooden | 1 |
-| Stone, Copper | 2 |
-| Iron, Gold | 3 |
-| Diamond | 4 |
-| Netherite | 5 |
+| Wooden <img src="../obrazky/ikony/wooden_pickaxe.png" alt="" data-size="line"> | 1 |
+| Stone <img src="../obrazky/ikony/stone_pickaxe.png" alt="" data-size="line">, Copper <img src="../obrazky/ikony/copper_pickaxe.png" alt="" data-size="line"> | 2 |
+| Iron <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">, Gold <img src="../obrazky/ikony/golden_pickaxe.png" alt="" data-size="line"> | 3 |
+| Diamond <img src="../obrazky/ikony/diamond_pickaxe.png" alt="" data-size="line"> | 4 |
+| Netherite <img src="../obrazky/ikony/netherite_pickaxe.png" alt="" data-size="line"> | 5 |
 
 You can't equip two artifacts with **the same Trigger and the same Effect** at once. When you take an artifact off, its charges are gone.
 
@@ -135,9 +135,9 @@ You can't equip two artifacts with **the same Trigger and the same Effect** at o
 | Artifact | Quality, roll | What it does |
 |---|---|---|
 | **Rich Ore · After an Ultimate · Reserve** | 11★, 104 % | after an Ultimate +6 charges (capacity 12), each mined ore uses 1 and gives +0.44 extra ore |
-| **Healing · In a crisis · Balance** | 9★, 100 % | when your health drops below 35 % or oxygen below 15 %, +5 charges; every second one heals you by 3.75 ❤ |
+| **Healing · In a crisis · Balance** | 9★, 100 % | when your health drops below 35 % or oxygen below 15 %, +5 charges; every second one heals you by 3.75 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> |
 | **Ore Rescue · Always · Preparation** | 10★, 100 % | a charge every 30 s (capacity 6), +3 extra on entering the mine; on a recall each one saves 10.8 % of your ore (up to 75 %) |
-| **Crushing Blow · On mob kill · Might** | 9★, 100 % | a charge for each kill (capacity 4); your next hit deals +23.4 ❤ |
+| **Crushing Blow · On mob kill · Might** | 9★, 100 % | a charge for each kill (capacity 4); your next hit deals +23.4 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> |
 | **Oxygen · In the depths · Reserve** | 11★, 100 % | a charge every 6 s in the depths (capacity 10); each one restores 1.67 % of your maximum oxygen |
 
 ## Example builds

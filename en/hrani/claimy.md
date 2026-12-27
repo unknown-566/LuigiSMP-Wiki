@@ -1,6 +1,6 @@
 # Claims, protecting your land
 
-Claims protect your build from strangers. Without your permission nobody can break your blocks, open your chests or touch anything else. Claims work in **chunks** (16×16 blocks).
+Claims protect your build from strangers. Without your permission nobody can break your blocks, open your chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> or touch anything else. Claims work in **chunks** (16×16 blocks).
 
 ## Making and expanding a claim
 
@@ -61,22 +61,22 @@ To see who is trusted, open `/claim list` and click the claim (the **Trusted pla
 ```
 /claim settings
 ```
-Opens a menu where you set in detail what **trusted** players can do and what **everyone else** can do: build, break, open chests and doors, pick up and drop items, attack entities. It also has settings for the whole claim, such as PvP, explosions, mobs and fire spread.
+Opens a menu where you set in detail what **trusted** players can do and what **everyone else** can do: build, break, open chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> and doors <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, pick up and drop items, attack entities. It also has settings for the whole claim, such as PvP, explosions, mobs and fire spread.
 
-Building also covers **emptying buckets** (water, lava, powder snow) and **placing boats, minecarts, armor stands, paintings and item frames**. Breaking also covers **filling buckets** and **trampling farmland or turtle eggs**. So no stranger can flood your claim or drain your pond.
+Building also covers **emptying buckets** <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> (water, lava, powder snow) and **placing boats, minecarts, armor stands, paintings and item frames** <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> <img src="../obrazky/ikony/minecart.png" alt="" data-size="line"> <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line"> <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line">. Breaking also covers **filling buckets** and **trampling farmland or turtle eggs** <img src="../obrazky/ikony/turtle_egg.png" alt="" data-size="line">. So no stranger can flood your claim or drain your pond.
 
 Attacking mobs has three settings:
 - **"Attack hostile mobs":** zombies, creepers, slimes, phantoms, and from the wild animals bears and crocodiles
 - **"Attack animals":** cows, pigs, villagers and other non-hostile mobs
 - **"Attack pets":** tamed dogs, cats, parrots, horses and tamed wild animals
 
-That way you can let others clear hostile mobs and hunt cows in your claim, but keep them off your dog. It also applies to arrows, tridents, fishing rods and harmful potions (poison, weakness, harming). Healing potions are allowed.
+That way you can let others clear hostile mobs and hunt cows in your claim, but keep them off your dog. It also applies to arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">, tridents <img src="../obrazky/ikony/trident.png" alt="" data-size="line">, fishing rods <img src="../obrazky/ikony/fishing_rod.png" alt="" data-size="line"> and harmful potions <img src="../obrazky/ikony/potion.png" alt="" data-size="line"> (poison, weakness, harming). Healing potions are allowed.
 
-Interacting with entities covers breaking and using item frames, paintings, armor stands, boats and minecarts, trading with villagers, leads, riding someone else's animal, feeding and so on.
+Interacting with entities covers breaking and using item frames <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line">, paintings <img src="../obrazky/ikony/painting.png" alt="" data-size="line">, armor stands <img src="../obrazky/ikony/armor_stand.png" alt="" data-size="line">, boats <img src="../obrazky/ikony/oak_boat.png" alt="" data-size="line"> and minecarts <img src="../obrazky/ikony/minecart.png" alt="" data-size="line">, trading with villagers, leads <img src="../obrazky/ikony/lead.png" alt="" data-size="line">, riding someone else's animal, feeding and so on.
 
-Interacting with blocks covers everything you can click: chests, buttons, levers, bells, crafting tables, anvils, beds and so on. What counts is where the chest is, not where you're standing. Doors, trapdoors and gates have their own setting.
+Interacting with blocks covers everything you can click: chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, buttons <img src="../obrazky/ikony/stone_button.png" alt="" data-size="line">, levers <img src="../obrazky/ikony/lever.png" alt="" data-size="line">, bells <img src="../obrazky/ikony/bell.png" alt="" data-size="line">, crafting tables <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, anvils <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, beds <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> and so on. What counts is where the chest is, not where you're standing. Doors <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, trapdoors <img src="../obrazky/ikony/oak_trapdoor.png" alt="" data-size="line"> and gates <img src="../obrazky/ikony/oak_fence_gate.png" alt="" data-size="line"> have their own setting.
 
-**Protection from outside is always on:** nobody can push or pull blocks into a claim with a piston, let water or lava flow in, or shoot or pour anything in with a dispenser. Hostile mobs (endermen, zombies at doors, withers) don't break blocks in a claim.
+**Protection from outside is always on:** nobody can push or pull blocks into a claim with a piston <img src="../obrazky/ikony/piston.png" alt="" data-size="line">, let water or lava flow in, or shoot or pour anything in with a dispenser <img src="../obrazky/ikony/dispenser.png" alt="" data-size="line">. Hostile mobs (endermen, zombies at doors <img src="../obrazky/ikony/oak_door.png" alt="" data-size="line">, withers) don't break blocks in a claim.
 
 ## Flying in a claim
 

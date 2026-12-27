@@ -18,12 +18,12 @@ You start a minigame at its NPC in the Halloween lobby. **The first click shows 
 
 ## Pumpkin Hunt
 
-Pumpkins fly around you and you shoot them with a bow (infinite arrows). The game lasts **60 seconds**.
+Pumpkins fly around you and you shoot them with a bow <img src="../obrazky/ikony/bow.png" alt="" data-size="line"> (infinite arrows <img src="../obrazky/ikony/arrow.png" alt="" data-size="line">). The game lasts **60 seconds**.
 
 | Pumpkin | Points |
 |---|---|
-| carved pumpkin | +1 |
-| plain pumpkin | −1 |
+| carved pumpkin <img src="../obrazky/ikony/carved_pumpkin.png" alt="" data-size="line"> | +1 |
+| plain pumpkin <img src="../obrazky/ikony/pumpkin.png" alt="" data-size="line"> | −1 |
 | glowing golden pumpkin | +4 |
 
 **Combo:** every 5 hits in a row add +1 point to each following hit (up to +3). A miss or a −1 pumpkin ends the combo.
@@ -84,7 +84,7 @@ Everyone has a **double jump** (2× space).
 
 Spleef for 4-9 players on several floors.
 
-* You break the floor (podzol and soul sand) with **The Hexbreaker**, instantly on click. Soul sand doesn't slow you down.
+* You break the floor (podzol <img src="../obrazky/ikony/podzol.png" alt="" data-size="line"> and soul sand <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line">) with **The Hexbreaker**, instantly on click. Soul sand doesn't slow you down.
 * If you fall below the last floor, you're out and watch as a spectator.
 * After 60 s the highest floor with players on it starts shrinking from the edge. An edge flashing red and yellow is about to vanish.
 * The last one left wins.

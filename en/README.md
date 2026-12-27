@@ -1,4 +1,4 @@
-# Welcome to LuigiSMP! 👋
+# Welcome to LuigiSMP!
 
 LuigiSMP is a **forever world**: the server never resets, and one person builds it with a lot of care for the details. On top of regular survival you get claims that protect your builds, an economy, tameable animals, custom items and an underground gamemode called Rock Bottom.
 
@@ -29,4 +29,4 @@ There is nothing to download or install. Just join and play.
 * TikTok: [@luigismp_mc](https://www.tiktok.com/@luigismp_mc)
 * Instagram: [@luigismp_mc](https://www.instagram.com/luigismp_mc/)
 
-Enjoy the game! ❤️
+Enjoy the game! <img src="obrazky/ikony/hud_heart.png" alt="hearts" data-size="line">

@@ -25,7 +25,7 @@ Every day you get **3 quests**, each of a different type: mining, killing, fishi
 
 - Quests only count on the SMP (overworld, Nether, End).
 - Blocks you placed yourself don't count when you mine them.
-- Crops (wheat, carrots, potatoes, beetroot, nether wart, cocoa) only count when fully grown.
+- Crops (wheat <img src="../obrazky/ikony/wheat.png" alt="" data-size="line">, carrots <img src="../obrazky/ikony/carrot.png" alt="" data-size="line">, potatoes <img src="../obrazky/ikony/potato.png" alt="" data-size="line">, beetroot <img src="../obrazky/ikony/beetroot.png" alt="" data-size="line">, nether wart <img src="../obrazky/ikony/nether_wart.png" alt="" data-size="line">, cocoa <img src="../obrazky/ikony/cocoa_beans.png" alt="" data-size="line">) only count when fully grown.
 
 ### Advancements
 Every vanilla advancement pays you money depending on its frame:
@@ -42,14 +42,14 @@ Advancements you finished earlier are paid out **all at once** when you first jo
 
 The **Buyer** at spawn pays you for items. Click them (or type `/buyer` within 5 blocks), put your items in the menu, see how much you'd get, and click **Sell**. Anything the Buyer doesn't take comes back to you.
 
-The Buyer takes almost everything you can get in survival: raw materials, blocks, plants, flowers, food, tools, armor, and rare things like elytra or music discs.
+The Buyer takes almost everything you can get in survival: raw materials, blocks, plants, flowers, food, tools, armor, and rare things like elytra <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> or music discs <img src="../obrazky/ikony/music_disc_cat.png" alt="" data-size="line">.
 
 **Prices:**
 - Raw materials (ores, wood, flowers, farmed food...) have a fixed price. Ores mined with Silk Touch cost as much as what they would have dropped.
 - Oxidized and waxed copper costs the same as plain copper, and concrete the same as concrete powder.
 - Crafted items are priced by the materials in their recipe, always the **cheapest** recipe. So you can't make money just by crafting.
 - Tools and armor: the more worn, the cheaper.
-- The Buyer **doesn't take** named items, enchanted items, custom items, potions, enchanted books or filled shulker boxes.
+- The Buyer **doesn't take** named items, enchanted items, custom items, potions <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchanted books <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> or filled shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 
 **To check a price**, use `/value` (item in hand), look in the sell menu, which shows what you'd get, or open the [Price list](cenik-vykupu.md) with everything in it.
 

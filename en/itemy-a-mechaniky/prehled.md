@@ -2,10 +2,10 @@
 
 Custom items, blocks and mechanics you won't find in plain vanilla. They look and work like normal vanilla things, they can just do a bit more.
 
-* [Blocks and tools](bloky-a-nastroje.md): autoplacer, upgraded chests, musket, throwing brick
+* [Blocks and tools](bloky-a-nastroje.md): autoplacer <img src="../obrazky/ikony/nx_autoplacer.png" alt="" data-size="line">, upgraded chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, musket <img src="../obrazky/ikony/nx_musket.png" alt="" data-size="line">, throwing brick <img src="../obrazky/ikony/nx_throwing_brick.png" alt="" data-size="line">
 * [Emerald gear](emeraldova-vybava.md): armor and tools between iron and diamond
-* [Game mechanics](mechaniky.md): double jump, fast minecarts, tamed fox, invisible frames
+* [Game mechanics](mechaniky.md): double jump, fast minecarts <img src="../obrazky/ikony/minecart.png" alt="" data-size="line">, tamed fox, invisible frames <img src="../obrazky/ikony/item_frame.png" alt="" data-size="line">
 
 ## Community ideas
 
-Anything marked 💡 *Community idea* was suggested by players on Discord. Do you have an idea of your own? Post it there, it may end up on the server one day.
+Anything marked <img src="../obrazky/ikony/redstone_lamp_on.png" alt="idea" data-size="line"> *Community idea* was suggested by players on Discord. Do you have an idea of your own? Post it there, it may end up on the server one day.

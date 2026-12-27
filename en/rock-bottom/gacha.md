@@ -31,7 +31,7 @@ What exactly each Ability and Ultimate does (damage, range, healing, cooldown) i
 
 ### Permanent Banner
 
-It's always there, and there are no surprises on it. Its Ultimates only come from the **standard pool**, which means the basic ones: **Last Strike** and **Hold on!** It's a good choice if you mainly want Abilities.
+It's always there, and there are no surprises on it. Its Ultimates only come from the **standard pool**, which means the basic ones: **Last Strike** <img src="../obrazky/ikony/nx_itemid1.png" alt="" data-size="line"> and **Hold on!** <img src="../obrazky/ikony/nx_itemid2.png" alt="" data-size="line"> It's a good choice if you mainly want Abilities.
 
 ### Event banner
 
@@ -39,7 +39,7 @@ It runs for a limited time and features **one limited Ultimate**. You **can't ge
 
 Next to the Ultimate, the banner also features **three Abilities** that drop from it more often.
 
-The first event banner is **💰 Gold Rush**, an Ultimate for miners: for 12 seconds it gives you a much higher chance of double ore, and every Ability or Ultimate hit deals 6 ❤ more. It features the Abilities Quick Dodge, Tremor and Piercing Strike.
+The first event banner is **Gold Rush** <img src="../obrazky/ikony/nx_itemid3.png" alt="" data-size="line">, an Ultimate for miners: for 12 seconds it gives you a much higher chance of double ore, and every Ability or Ultimate hit deals 6 <img src="../obrazky/ikony/hud_heart.png" alt="hearts" data-size="line"> more. It features the Abilities Quick Dodge, Tremor and Piercing Strike.
 
 More limited Ultimates will come with more events.
 
