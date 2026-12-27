@@ -6,6 +6,38 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 
 ---
 
+## 2.8.0017, 27 December 2026
+
+### New
+* **Kitchen:** cooking in a pot, a cutting board, tomatoes, cabbage, onions and plenty of new food and drinks. You can also place the drinks on a block.
+* **Advent calendar (`/advent`):** one reward for every day in December.
+* **Mail, archive:** tidy up messages you've read with the small square to the right of each one.
+* **Claims:** a new claim comes with a home of the same name, if you have a free one.
+* **Homes:** new icons, Pizza <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> and Fox.
+* **Settings, Double Jump:** VIPs can also turn it on and off in `/settings`.
+
+### Changes
+* **Private messages (`/msg`, `/tell`, `/w`):** they have a new look. Click the name to reply. If the player is AFK, you'll be told.
+* **Discord:** when someone replies on Discord, chat shows which message they're replying to.
+* **Insurance:** when it saves you, it tells you the coordinates and offers `/back`.
+* **Small foods** take half as long to eat.
+* **Advancements:** they have English names and descriptions.
+* **Autoplacer:** it can place another autoplacer.
+* **TNT, carpets and rails** <img src="../obrazky/ikony/tnt.png" alt="" data-size="line"> can be duplicated with pistons <img src="../obrazky/ikony/piston.png" alt="" data-size="line">.
+
+### Fixes
+* **Autoplacer:** it placed torches <img src="../obrazky/ikony/torch.png" alt="" data-size="line">, flowers and cacti <img src="../obrazky/ikony/cactus.png" alt="" data-size="line"> where they can't stand.
+* **Teleports:** you could start several countdowns at once and spam `/tpa`. Every accepted `/tpa` also came with a message that the teleport was cancelled.
+* **Claims:** expanding with `/claim` counted the chunk limit from one claim only, now it's all of them together.
+* **Double Jump:** it cancelled damage from every fall, now only after a jump. You also jump in the direction you're looking.
+* **AFK:** the message sometimes came twice.
+* **Settings, My nameplate:** the button did nothing.
+* **Spawn:** farmland could be trampled by jumping on it.
+
+See [Kitchen](../itemy-a-mechaniky/kuchyne.md), [Mail](../hrani/posta.md), [Claims](../hrani/claimy.md), [Settings](../zaciname/nastaveni.md), [Advent calendar](../zabava/advent.md) and [Nameplates](../zabava/nameplaty.md).
+
+---
+
 ## 2.8.0016, 29 October 2026
 
 ### Changes

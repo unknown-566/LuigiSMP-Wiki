@@ -6,6 +6,38 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 
 ---
 
+## 2.8.0017 · 27. 12. 2026
+
+### Nové
+* **Kuchyně:** vaření v hrnci, krájecí prkénko, rajčata, zelí, cibule a spousta nových jídel a pití. Nápoje jdou i položit na blok.
+* **Adventní kalendář (`/advent`):** na každý prosincový den jedna odměna.
+* **Pošta, archiv:** přečtené zprávy si uklidíš čtverečkem vpravo vedle zprávy.
+* **Claimy:** s novým claimem dostaneš rovnou i domov, který se jmenuje stejně, pokud máš volné místo.
+* **Domovy:** nové ikony Pizza <img src="../obrazky/ikony/nx_pizza.png" alt="" data-size="line"> a Liška.
+* **Nastavení, Double Jump:** VIP si ho zapnou a vypnou i v `/nastaveni`.
+
+### Změny
+* **Soukromé zprávy (`/msg`, `/tell`, `/w`):** mají nový vzhled. Klikneš na jméno a rovnou odepisuješ. Když je hráč AFK, dozvíš se to.
+* **Discord:** u odpovědi z Discordu je v chatu vidět, na jakou zprávu odpovídá.
+* **Pojištění:** když tě zachrání, napíše ti souřadnice a nabídne `/back`.
+* **Malá jídla** se jí dvakrát rychleji.
+* **Advancementy:** mají anglické názvy a popisy.
+* **Autoplacer:** umí položit další autoplacer.
+* **TNT, koberce a koleje** <img src="../obrazky/ikony/tnt.png" alt="" data-size="line"> jdou duplikovat písty <img src="../obrazky/ikony/piston.png" alt="" data-size="line">.
+
+### Opravy
+* **Autoplacer:** pokládal pochodně <img src="../obrazky/ikony/torch.png" alt="" data-size="line">, květiny a kaktusy <img src="../obrazky/ikony/cactus.png" alt="" data-size="line"> i tam, kde nemůžou stát.
+* **Teleporty:** šlo spustit několik odpočtů naráz a spamovat `/tpa`. Po každém přijetí `/tpa` navíc přišla hláška, že byl teleport zrušen.
+* **Claimy:** rozšíření přes `/claim` počítalo limit chunků jen z jednoho claimu, teď ze všech dohromady.
+* **Double Jump:** rušil zranění z každého pádu, teď jen po skoku. Skáčeš taky tam, kam se díváš.
+* **AFK:** hláška chodila někdy dvakrát.
+* **Nastavení, Můj nameplate:** tlačítko nic nedělalo.
+* **Spawn:** pole šlo rozšlapat skokem.
+
+Viz [Kuchyně](../itemy-a-mechaniky/kuchyne.md), [Pošta](../hrani/posta.md), [Claimy](../hrani/claimy.md), [Nastavení](../zaciname/nastaveni.md), [Adventní kalendář](../zabava/advent.md) a [Nameplaty](../zabava/nameplaty.md).
+
+---
+
 ## 2.8.0016 · 29. 10. 2026
 
 ### Změny
