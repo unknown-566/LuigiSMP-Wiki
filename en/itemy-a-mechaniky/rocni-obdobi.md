@@ -6,7 +6,7 @@ The season changes the color of grass and leaves, how fast crops grow, what the 
 
 ## Colors
 
-In autumn, grass and leaves turn brown and orange, in winter they're frozen. The colors download by themselves with the required resource pack.
+In autumn, grass and leaves turn brown and orange, in winter they're frozen. The dappled forest keeps an orange tint all year. The colors download by themselves with the required resource pack.
 
 ## Crop growth
 

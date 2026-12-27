@@ -6,7 +6,7 @@ Období mění barvu trávy a listí, rychlost růstu plodin, výkupní ceny a p
 
 ## Barvy
 
-Na podzim jsou tráva a listí hnědé a oranžové, v zimě zmrzlé. Barvy se stáhnou samy s povinným resource packem.
+Na podzim jsou tráva a listí hnědé a oranžové, v zimě zmrzlé. Dappled forest si nechává oranžový nádech celý rok. Barvy se stáhnou samy s povinným resource packem.
 
 ## Růst plodin
 
