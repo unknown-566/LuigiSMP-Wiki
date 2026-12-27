@@ -4,15 +4,18 @@ You buy everything in [`/profile`](../hrani/profil.md). How to get money is on [
 
 ## Upgrades
 
-A home, claim or chunk **on top** of what your role gives you. Each one costs more than the last:
+A home, claim, chunk or public map **on top** of what your role gives you. Each one costs more than the last:
 
 | Upgrade | First one | Each next one adds |
 |---|---|---|
 | Home | $750 | +$250 |
 | Claim | $2,500 | +$1,500 |
 | Chunk | $250 | +$50 |
+| Public map in `/unkfox` | $2,000 | +$1,000 |
 
 What you buy is yours for good, even if your role changes. `/home` shows how many homes come from your role and how many you bought (for example 3/9, with 6 from your role and 3 bought).
+
+In `/unkfox` you can have 2 of your own maps public, or 10 with [VIP](../vip/vyhody.md). Bought ones are added to that.
 
 ## Insurance ($500)
 
@@ -70,12 +73,12 @@ An animation around you while you stand still.
 
 | Aura | What you see | Price |
 |---|---|---|
-| Halo <img src="../obrazky/ikony/golden_helmet.png" alt="" data-size="line"> | a golden ring above your head | $8,000 |
-| Storm cloud <img src="../obrazky/ikony/water_bucket.png" alt="" data-size="line"> | a small raining cloud above your head | $10,000 |
-| Planets <img src="../obrazky/ikony/ender_pearl.png" alt="" data-size="line"> | three colored orbits around you | $12,000 |
-| Double helix <img src="../obrazky/ikony/twisting_vines.png" alt="" data-size="line"> | two strands rising around your body | $12,000 |
-| Rune circle <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | a circle on the ground with runes rising from it | $15,000 |
-| Wings <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> | wings on your back | $20,000 |
+| Halo <img src="../obrazky/ikony/golden_helmet.png" alt="" data-size="line"> | a golden ring above your head with a gleam running around it | $8,000 |
+| Storm cloud <img src="../obrazky/ikony/water_bucket.png" alt="" data-size="line"> | a cloud above your head that rains and sometimes strikes lightning | $10,000 |
+| Planets <img src="../obrazky/ikony/ender_pearl.png" alt="" data-size="line"> | three planets on their own orbits, one has a ring | $12,000 |
+| Double helix <img src="../obrazky/ikony/twisting_vines.png" alt="" data-size="line"> | a blue and a pink strand turning around your body | $12,000 |
+| Rune circle <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | a circle with a star on the ground, runes rise from its points | $15,000 |
+| Wings <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> | white wings on your back that flap slowly | $20,000 |
 
 ### Arrow trails
 
@@ -83,11 +86,11 @@ An effect behind the arrows <img src="../obrazky/ikony/arrow.png" alt="" data-si
 
 | Arrow trail | What you see | Price |
 |---|---|---|
-| Ink <img src="../obrazky/ikony/ink_sac.png" alt="" data-size="line"> | a black line of ink | $4,000 |
-| Rainbow trail <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> | a rainbow stripe | $6,000 |
-| Rings <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | rings along the flight path | $6,000 |
-| Spiral <img src="../obrazky/ikony/nautilus_shell.png" alt="" data-size="line"> | two colored spirals | $7,000 |
-| Comet <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | a fiery tail | $8,000 |
+| Ink <img src="../obrazky/ikony/ink_sac.png" alt="" data-size="line"> | black ink with drops falling from it | $4,000 |
+| Rainbow trail <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> | a stripe in six colors | $6,000 |
+| Rings <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | rings that spread out along the flight path | $6,000 |
+| Spiral <img src="../obrazky/ikony/nautilus_shell.png" alt="" data-size="line"> | three colored spirals wound together | $7,000 |
+| Comet <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | a fiery tail going from white to red | $8,000 |
 
 ### Kill effects
 
@@ -95,12 +98,12 @@ An animation where you kill something (at most two per second).
 
 | Effect | What you see | Price |
 |---|---|---|
-| Soul <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> | souls rising up | $8,000 |
-| Coins <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | a fountain of gold nuggets (you can't pick them up) | $8,000 |
-| Lightning <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | a jagged bolt that doesn't set anything on fire | $10,000 |
-| Firework <img src="../obrazky/ikony/firework_rocket.png" alt="" data-size="line"> | a colored ball that expands | $10,000 |
-| Vortex <img src="../obrazky/ikony/crying_obsidian.png" alt="" data-size="line"> | a purple vortex | $10,000 |
-| Tombstone <img src="../obrazky/ikony/cobblestone_wall.png" alt="" data-size="line"> | a tombstone with a cross for 3 seconds | $12,000 |
+| Soul <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> | a ghost that floats up and vanishes | $8,000 |
+| Coins <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | gold nuggets and ingots bounce over the ground (you can't pick them up) | $8,000 |
+| Lightning <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | a branching bolt strikes three times and doesn't set anything on fire | $10,000 |
+| Firework <img src="../obrazky/ikony/firework_rocket.png" alt="" data-size="line"> | a rocket goes up and bursts in two colors | $10,000 |
+| Vortex <img src="../obrazky/ikony/crying_obsidian.png" alt="" data-size="line"> | a purple vortex that pulls into its center and bursts | $10,000 |
+| Tombstone <img src="../obrazky/ikony/cobblestone_wall.png" alt="" data-size="line"> | a tombstone with a cross rises from the ground and sinks after 3 seconds | $12,000 |
 
 Buying takes two clicks, so you don't buy anything by accident.
 

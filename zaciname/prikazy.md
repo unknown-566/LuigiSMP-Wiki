@@ -68,5 +68,6 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 | `/narozeniny <den> <měsíc>` | Nastaví tvoje narozeniny (jen jednou), v ten den dostaneš dárek |
 | `/mcpets` | Tvoji [draci](../custom-mobove/draci.md) |
 | `/isr` | [Item Speedrun](../zabava/item-speedrun.md) |
+| `/unkfox` | Parkour závod s pastmi pro 2 až 8 hráčů, můžeš si postavit i vlastní mapu |
 | `/season`, `/season crops` | Aktuální [období](../itemy-a-mechaniky/rocni-obdobi.md), rychlost růstu plodin |
 | `/noc` | Hlas proti [přeskočení noci](../hrani/preskoceni-noci.md) |

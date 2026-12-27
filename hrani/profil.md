@@ -1,14 +1,14 @@
 # Profil (`/profil`)
 
-`/profil` (nebo `/profile`) je jedno menu, ve kterém najdeš **úplně všechno, co jde na SMP dělat**. Nahoře je tvoje hlava s penězi a odehraným časem, pod ní tlačítka.
+`/profil` (nebo `/profile`) je jedno menu, ve kterém najdeš **úplně všechno, co jde na SMP dělat**. Otevřeš ho i tlačítkem **Profil** v pauze (Esc). Nahoře je tvoje hlava s penězi a odehraným časem, pod ní tlačítka.
 
 **Cestování:** domovy, spawn, náhodný teleport (`/rtp`), teleport k hráči (`/tpa`, pravým klikem `/tpahere`), zpět na místo smrti (`/back`), AFK a odkaz na web.
 
 **Majetek a peníze:**
 - peníze: poslat hráči, pravým klikem žebříček;
 - claimy;
-- **Vylepšení**: domov, claim nebo chunk navíc;
-- **Kosmetika**: stopy při chůzi, velikost postavy a s VIP i barva jména v chatu a tabu;
+- **Vylepšení**: domov, claim, chunk nebo veřejná mapa navíc;
+- **Kosmetika**: stopy při chůzi, aury, stopy šípů, efekty zabití, velikost postavy a s VIP i barva jména v chatu a tabu;
 - denní úkoly, hodnota itemu ve výkupu, žebříčky, jmenovky.
 
 **Ostatní:** pošta, nastavení, jazyk, [VIP](../vip/vyhody.md), propojení s Discordem, novinky a narozeniny.

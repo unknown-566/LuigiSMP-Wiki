@@ -34,6 +34,7 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 | **Unlimited rerolls** | Pick a new item in [Item Speedrun](../zabava/item-speedrun.md) as often as you want. Everyone else has 5 per run |
 | **Shorter `/rtp` cooldown** | Random teleport every 30 s instead of 60 |
 | **More claims** | 10 claims and 600 chunks |
+| **More public maps** | You can have 10 in `/unkfox`, everyone else 2 |
 | **Teleport to a claim** | `/claim tp` and `/claim setspawn`, see [Claims](../hrani/claimy.md) |
 
 About workstations: when you close the window, everything left inside goes back to your inventory. That's why the furnaces <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> and the brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> only work while the window is open. The enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> has no bookshelves <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, so it only gives low levels.

@@ -1,14 +1,14 @@
 # Profile (`/profile`)
 
-`/profile` (or `/profil`) is one menu with **absolutely everything you can do on the SMP**. At the top is your head with your money and playtime, below it are the buttons.
+`/profile` (or `/profil`) is one menu with **absolutely everything you can do on the SMP**. The **Profile** button in the pause menu (Esc) opens it too. At the top is your head with your money and playtime, below it are the buttons.
 
 **Travel:** homes, spawn, random teleport (`/rtp`), teleport to a player (`/tpa`, right click for `/tpahere`), back to where you died (`/back`), AFK and a link to the website.
 
 **Property and money:**
 - money: send it to a player, right click for the leaderboard;
 - claims;
-- **Upgrades**: an extra home, claim or chunk;
-- **Cosmetics**: walking trails, your size, and with VIP also your name color in chat and tab;
+- **Upgrades**: an extra home, claim, chunk or public map;
+- **Cosmetics**: walking trails, auras, arrow trails, kill effects, your size, and with VIP also your name color in chat and tab;
 - daily quests, the sell value of an item, leaderboards, nameplates.
 
 **Other:** mail, settings, language, [VIP](../vip/vyhody.md), linking Discord, news and birthdays.

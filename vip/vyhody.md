@@ -34,6 +34,7 @@ Až nákup projde, celý server uvidí poděkování a ty dostaneš titulek a ef
 | **Neomezené rerolly** | V [Item Speedrunu](../zabava/item-speedrun.md) si můžeš item losovat, kolikrát chceš. Ostatní mají 5 na běh |
 | **Kratší cooldown `/rtp`** | Náhodný teleport každých 30 s místo 60 |
 | **Víc claimů** | 10 claimů a 600 chunků |
+| **Víc veřejných map** | V `/unkfox` jich můžeš mít 10, ostatní 2 |
 | **Teleport do claimu** | `/claim tp` a `/claim setspawn`, viz [Claimy](../hrani/claimy.md) |
 
 U pracovních stolů platí: po zavření okna se ti všechno, co v něm zůstalo, vrátí do inventáře. Pece <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> a varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> proto pečou jen, dokud máš okno otevřené. Očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> nemá knihovny <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, takže dává jen nízké úrovně.

@@ -4,15 +4,18 @@ Všechno se kupuje v [`/profil`](../hrani/profil.md). Jak peníze získat, je na
 
 ## Vylepšení
 
-Domov, claim nebo chunk **navíc** nad to, co máš ze své role. Každý další kus je dražší:
+Domov, claim, chunk nebo veřejná mapa **navíc** nad to, co máš ze své role. Každý další kus je dražší:
 
 | Vylepšení | První kus | Každý další o |
 |---|---|---|
 | Domov | $750 | +$250 |
 | Claim | $2 500 | +$1 500 |
 | Chunk | $250 | +$50 |
+| Veřejná mapa v `/unkfox` | $2 000 | +$1 000 |
 
 Koupené kusy máš navždy a zůstanou ti, i když se ti změní role. V `/home` vidíš, kolik domovů máš z role a kolik jsi dokoupil (třeba „3/9 · role 6 + koupeno 3“).
+
+Vlastních map můžeš mít v `/unkfox` veřejné 2, s [VIP](../vip/vyhody.md) 10. Koupené se k tomu přičtou.
 
 ## Pojištění ($500)
 
@@ -70,12 +73,12 @@ Animace kolem tebe, když stojíš.
 
 | Aura | Co vidíš | Cena |
 |---|---|---|
-| Svatozář <img src="../obrazky/ikony/golden_helmet.png" alt="" data-size="line"> | zlatý prstenec nad hlavou | $8 000 |
-| Bouřkový mráček <img src="../obrazky/ikony/water_bucket.png" alt="" data-size="line"> | mráček nad hlavou, ze kterého prší | $10 000 |
-| Planety <img src="../obrazky/ikony/ender_pearl.png" alt="" data-size="line"> | tři barevné oběžnice kolem tebe | $12 000 |
-| Dvojitá šroubovice <img src="../obrazky/ikony/twisting_vines.png" alt="" data-size="line"> | dvě vlákna stoupající kolem těla | $12 000 |
-| Runový kruh <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | kruh na zemi a stoupající runy | $15 000 |
-| Křídla <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> | křídla za zády | $20 000 |
+| Svatozář <img src="../obrazky/ikony/golden_helmet.png" alt="" data-size="line"> | zlatý prstenec nad hlavou s odleskem, který po něm obíhá | $8 000 |
+| Bouřkový mráček <img src="../obrazky/ikony/water_bucket.png" alt="" data-size="line"> | mrak nad hlavou, prší z něj a občas udeří blesk | $10 000 |
+| Planety <img src="../obrazky/ikony/ender_pearl.png" alt="" data-size="line"> | tři planety na vlastních drahách, jedna má prstenec | $12 000 |
+| Dvojitá šroubovice <img src="../obrazky/ikony/twisting_vines.png" alt="" data-size="line"> | modré a růžové vlákno, které se točí kolem těla | $12 000 |
+| Runový kruh <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | kruh s hvězdou na zemi, ze špiček stoupají runy | $15 000 |
+| Křídla <img src="../obrazky/ikony/elytra.png" alt="" data-size="line"> | bílá křídla za zády, která pomalu mávají | $20 000 |
 
 ### Stopy šípů
 
@@ -83,11 +86,11 @@ Efekt za tvými vystřelenými šípy <img src="../obrazky/ikony/arrow.png" alt=
 
 | Stopa šípu | Co vidíš | Cena |
 |---|---|---|
-| Inkoust <img src="../obrazky/ikony/ink_sac.png" alt="" data-size="line"> | černá inkoustová čára | $4 000 |
-| Duhová stopa <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> | duhový pruh | $6 000 |
-| Kruhy <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | kruhy po dráze letu | $6 000 |
-| Spirála <img src="../obrazky/ikony/nautilus_shell.png" alt="" data-size="line"> | dvě barevné spirály | $7 000 |
-| Kometa <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | ohnivý ohon | $8 000 |
+| Inkoust <img src="../obrazky/ikony/ink_sac.png" alt="" data-size="line"> | černý inkoust, ze kterého odkapávají kapky | $4 000 |
+| Duhová stopa <img src="../obrazky/ikony/painting.png" alt="" data-size="line"> | pruh se šesti barvami | $6 000 |
+| Kruhy <img src="../obrazky/ikony/heart_of_the_sea.png" alt="" data-size="line"> | kruhy, které se po dráze letu rozpínají | $6 000 |
+| Spirála <img src="../obrazky/ikony/nautilus_shell.png" alt="" data-size="line"> | tři propletené barevné spirály | $7 000 |
+| Kometa <img src="../obrazky/ikony/fire_charge.png" alt="" data-size="line"> | ohnivý ohon od bílé po červenou | $8 000 |
 
 ### Efekty zabití
 
@@ -95,12 +98,12 @@ Animace na místě, kde někoho zabiješ (nejvýš dvě za sekundu).
 
 | Efekt | Co vidíš | Cena |
 |---|---|---|
-| Duše <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> | duše stoupající vzhůru | $8 000 |
-| Mince <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | fontána zlatých nugetek (nedají se sebrat) | $8 000 |
-| Blesk <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | klikatý blesk, nic nezapálí | $10 000 |
-| Ohňostroj <img src="../obrazky/ikony/firework_rocket.png" alt="" data-size="line"> | rozpínající se barevná koule | $10 000 |
-| Vír <img src="../obrazky/ikony/crying_obsidian.png" alt="" data-size="line"> | fialový vír | $10 000 |
-| Náhrobek <img src="../obrazky/ikony/cobblestone_wall.png" alt="" data-size="line"> | náhrobek s křížem na 3 sekundy | $12 000 |
+| Duše <img src="../obrazky/ikony/soul_sand.png" alt="" data-size="line"> | duch, který se vznese a zmizí | $8 000 |
+| Mince <img src="../obrazky/ikony/gold_nugget.png" alt="" data-size="line"> | zlaté nugety a ingoty se rozskáčou po zemi (nedají se sebrat) | $8 000 |
+| Blesk <img src="../obrazky/ikony/lightning_rod.png" alt="" data-size="line"> | rozvětvený blesk udeří třikrát, nic nezapálí | $10 000 |
+| Ohňostroj <img src="../obrazky/ikony/firework_rocket.png" alt="" data-size="line"> | raketa vyletí a vybuchne ve dvou barvách | $10 000 |
+| Vír <img src="../obrazky/ikony/crying_obsidian.png" alt="" data-size="line"> | fialový vír, který se stáhne do středu a vybuchne | $10 000 |
+| Náhrobek <img src="../obrazky/ikony/cobblestone_wall.png" alt="" data-size="line"> | náhrobek s křížem vyjede ze země a po 3 sekundách zajede | $12 000 |
 
 Nákup je na dva kliky, ať si nic nekoupíš omylem.
 

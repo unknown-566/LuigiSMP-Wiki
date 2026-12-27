@@ -70,5 +70,6 @@ Details: [How to earn money](../ekonomika/jak-vydelat.md).
 | `/narozeniny <day> <month>` | Sets your birthday (once only), you get a gift that day |
 | `/mcpets` | Your [dragons](../custom-mobove/draci.md) |
 | `/isr` | [Item Speedrun](../zabava/item-speedrun.md) |
+| `/unkfox` | A parkour race with traps for 2 to 8 players, you can build your own maps too |
 | `/season`, `/season crops` | The current [season](../itemy-a-mechaniky/rocni-obdobi.md), how fast crops grow |
 | `/noc` | Votes against [skipping the night](../hrani/preskoceni-noci.md) |
