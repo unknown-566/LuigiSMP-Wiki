@@ -39,3 +39,9 @@ Crops that currently grow at 120 % or more sell for **10 % more**. This goes for
 ## Weather
 
 It rains most in autumn and winter, and least in summer.
+
+In winter it snows instead of raining. When winter starts or ends, you'll see the change the next time you join.
+
+Snow <img src="../obrazky/ikony/snow.png" alt="" data-size="line"> stays on the ground and slowly piles up: every 3 days of winter it can grow by one layer, up to 7. Water doesn't freeze. Snow doesn't settle in deserts and other biomes without rain, under a roof, near light, or at spawn. After winter it melts by itself, but snow placed by players stays.
+
+Snow doesn't pile up in claims. The owner can turn it on in the claim settings with **Winter snow**. Turning it off melts the snow that has built up.

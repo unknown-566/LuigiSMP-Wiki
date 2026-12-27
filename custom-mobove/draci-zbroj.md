@@ -28,9 +28,8 @@ Doprostřed patří diamantový kus <img src="../obrazky/ikony/diamond_chestplat
 
 ## Co vydrží
 
-- Brání jako diamantové brnění, tvrdost a výdrž má jako netheritové. Před odhozením nechrání.
+- Brání stejně jako netheritové brnění, má i stejnou výdrž, chrání před odhozením a neshoří v ohni ani v lávě.
 - Opravíš ji diamanty <img src="../obrazky/ikony/diamond.png" alt="" data-size="line">.
-- Kusy Fire a Volcanic neshoří v ohni ani v lávě.
 
 ## Síla celé sady
 

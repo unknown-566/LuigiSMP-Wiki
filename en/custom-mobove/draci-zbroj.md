@@ -28,9 +28,8 @@ The diamond piece <img src="../obrazky/ikony/diamond_chestplate.png" alt="" data
 
 ## How tough it is
 
-- It protects like diamond armor and has the toughness and durability of netherite. It doesn't resist knockback.
+- It protects just like netherite armor, lasts as long, resists knockback, and doesn't burn in fire or lava.
 - You repair it with diamonds <img src="../obrazky/ikony/diamond.png" alt="" data-size="line">.
-- Fire and Volcanic pieces don't burn in fire or lava.
 
 ## Full set powers
 

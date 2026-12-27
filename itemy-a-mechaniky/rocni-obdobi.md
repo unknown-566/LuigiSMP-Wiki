@@ -39,3 +39,9 @@ Plodiny, které právě rostou na 120 % a víc, se vykupují o **10 % dráž**. 
 ## Počasí
 
 Nejčastěji prší na podzim a v zimě, nejméně v létě.
+
+V zimě místo deště sněží. Když zima začne nebo skončí, uvidíš změnu až po dalším připojení.
+
+Sníh <img src="../obrazky/ikony/snow.png" alt="" data-size="line"> zůstává ležet a pomalu se vrství: každé 3 dny zimy může přibýt jedna vrstva, nejvýš jich bude 7. Voda nezamrzá. Sníh neleží v poušti a v dalších biomech, kde neprší, pod střechou, u světla a na spawnu. Po zimě sám odtaje, sníh položený hráči zůstane.
+
+V claimech se sníh nevrství. Majitel to může zapnout v nastavení claimu, položka **Sníh v zimě**. Když ji vypne, napadaný sníh zase odtaje.
