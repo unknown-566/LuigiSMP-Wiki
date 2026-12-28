@@ -25,6 +25,8 @@ If someone took the egg before you, you have to find another cave. At the start 
 
 Each kind has its own compass. Hold it and it leads you to the nearest cave of its kind that still has an egg. If someone hatches that egg in the meantime, the compass switches to the next cave. If the needle just spins, there are no eggs of that kind left, or you're not in the overworld.
 
+When you walk into a cave of its kind that has an egg, the compass shatters. Craft a new one for the next cave.
+
 You craft it from a normal compass <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 amethyst shards <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> and 4 of a material that suits the dragon. All eight recipes are in your recipe book. The compass doesn't show height, so for Dark you have to dig down.
 
 ### Fire: blaze rod
@@ -113,7 +115,7 @@ An adult dragon starts with one star and can have up to five. Each new star take
 
 **It earns XP:**
 - by flying with you on its back, 1 XP for every 50 blocks. Circling in one place and flying back and forth don't count.
-- by killing hostile mobs, 5 XP each. The dragon has to land the last hit, and mobs from spawners don't count.
+- by fighting hostile mobs, 5 XP each. The dragon only has to hit the mob, and the mob has to die within 15 seconds. You can finish it off yourself. Mobs from spawners don't count.
 
 **To feed it**, hold the food and right-click. It only takes as much as it needs. It has to be standing, you can't feed a sitting dragon.
 

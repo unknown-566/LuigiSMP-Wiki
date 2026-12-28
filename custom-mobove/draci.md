@@ -25,6 +25,8 @@ Když vejce někdo vezme před tebou, musíš najít jinou jeskyni. Na začátku
 
 Každý druh má svůj kompas. Drž ho v ruce a ukáže ti cestu k nejbližší jeskyni svého druhu, kde ještě leží vejce. Když se vejce mezitím někomu vylíhne, kompas přeskočí na další jeskyni. Pokud se střelka jen točí, žádné vejce toho druhu už nezbývá, nebo jsi mimo overworld.
 
+Jakmile s kompasem vejdeš do jeskyně jeho druhu, ve které leží vejce, kompas praskne. Na další jeskyni si vyrob nový.
+
 Vyrobíš ho z obyčejného kompasu <img src="../obrazky/ikony/compass.png" alt="" data-size="line">, 4 ametystových střepů <img src="../obrazky/ikony/amethyst_shard.png" alt="" data-size="line"> a 4 kusů suroviny, která k drakovi patří. Všech osm receptů najdeš v knize receptů. Výšku kompas neukazuje, k drakovi Dark se musíš prokopat.
 
 ### Fire: ohnivá hůl
@@ -113,7 +115,7 @@ Dospělý drak začíná na jedné hvězdě a může jich mít pět. Na každou 
 
 **XP získá:**
 - za let s tebou na zádech, 1 XP za každých 50 bloků. Kroužení na místě a lítání tam a zpátky se nepočítá.
-- za zabití nepřátelského moba, 5 XP. Poslední ránu musí dát drak a mobové ze spawneru se nepočítají.
+- za nepřátelského moba, 5 XP. Stačí, když ho drak zasáhne a mob do 15 sekund zemře, dorazit ho můžeš i ty. Mobové ze spawneru se nepočítají.
 
 **Nakrmíš ho** pravým klikem s jídlem v ruce. Vezme si jen tolik, kolik potřebuje. Musí u toho stát, sedícího draka nenakrmíš.
 
