@@ -37,6 +37,24 @@ Až nákup projde, celý server uvidí poděkování a ty dostaneš titulek a ef
 | **Víc veřejných map** | V `/unkfox` jich můžeš mít 10, ostatní 2 |
 | **Teleport do claimu** | `/claim tp` a `/claim setspawn`, viz [Claimy](../hrani/claimy.md) |
 
+Každý stůl má i vlastní příkaz:
+
+| Stůl | Příkaz |
+|---|---|
+| Ponk <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line"> | `/crafting`, `/craft` |
+| Kovadlina <img src="../obrazky/ikony/anvil.png" alt="" data-size="line"> | `/anvil` |
+| Brusný kámen <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line"> | `/grindstone` |
+| Kovářský stůl <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> | `/smithing` |
+| Řezačka kamene <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line"> | `/stonecutter` |
+| Stav <img src="../obrazky/ikony/loom.png" alt="" data-size="line"> | `/loom` |
+| Kartografický stůl <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line"> | `/cartography` |
+| Očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | `/enchanting` |
+| Truhla Enderu <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line"> | `/enderchest`, `/ec` |
+| Pec <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> | `/furnace` |
+| Vysoká pec <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line"> | `/blastfurnace` |
+| Udírna <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> | `/smoker` |
+| Varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> | `/brewing` |
+
 U pracovních stolů platí: po zavření okna se ti všechno, co v něm zůstalo, vrátí do inventáře. Pece <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> a varný stojan <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> proto pečou jen, dokud máš okno otevřené. Očarovací stůl <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> nemá knihovny <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, takže dává jen nízké úrovně.
 
 ### Novinky dřív

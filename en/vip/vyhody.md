@@ -37,6 +37,24 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 | **More public maps** | You can have 10 in `/unkfox`, everyone else 2 |
 | **Teleport to a claim** | `/claim tp` and `/claim setspawn`, see [Claims](../hrani/claimy.md) |
 
+Each workstation also has its own command:
+
+| Workstation | Command |
+|---|---|
+| Crafting table <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line"> | `/crafting`, `/craft` |
+| Anvil <img src="../obrazky/ikony/anvil.png" alt="" data-size="line"> | `/anvil` |
+| Grindstone <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line"> | `/grindstone` |
+| Smithing table <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line"> | `/smithing` |
+| Stonecutter <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line"> | `/stonecutter` |
+| Loom <img src="../obrazky/ikony/loom.png" alt="" data-size="line"> | `/loom` |
+| Cartography table <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line"> | `/cartography` |
+| Enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> | `/enchanting` |
+| Ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line"> | `/enderchest`, `/ec` |
+| Furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> | `/furnace` |
+| Blast furnace <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line"> | `/blastfurnace` |
+| Smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> | `/smoker` |
+| Brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> | `/brewing` |
+
 About workstations: when you close the window, everything left inside goes back to your inventory. That's why the furnaces <img src="../obrazky/ikony/furnace.png" alt="" data-size="line"> and the brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line"> only work while the window is open. The enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line"> has no bookshelves <img src="../obrazky/ikony/bookshelf.png" alt="" data-size="line">, so it only gives low levels.
 
 ### News first
