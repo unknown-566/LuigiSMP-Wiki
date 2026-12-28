@@ -47,3 +47,4 @@ Propojení se ti připomene i přímo v dialogu s jazykem, pokud ještě nejsi p
 | `/playtime` (`/pt`) | Kolik jsi toho odehrál/a |
 | `/pttop` | Top 10 hráčů podle odehraného času a tvoje pořadí |
 | `/web` | Odkaz na web serveru |
+| `/wiki` | Odkaz na tuhle wiki |

@@ -16,6 +16,7 @@ Many commands have a Czech and an English name. They do the same thing, so use w
 | `/mail claimall` | Claims all [mail](../hrani/posta.md) rewards at once |
 | `/playtime`, `/pttop` | Your playtime and the leaderboard |
 | `/web` | Link to the server website |
+| `/wiki` | Link to this wiki |
 
 ## Travel
 

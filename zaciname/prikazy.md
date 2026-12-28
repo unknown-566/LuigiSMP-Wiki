@@ -14,6 +14,7 @@ Všechny příkazy SMP na jednom místě. Skoro všechno z toho najdeš i jako t
 | `/mail claimall` | Vyzvedne naráz všechny odměny z [pošty](../hrani/posta.md) |
 | `/playtime`, `/pttop` | Odehraný čas a žebříček |
 | `/web` | Odkaz na web serveru |
+| `/wiki` | Odkaz na tuhle wiki |
 
 ## Cestování
 

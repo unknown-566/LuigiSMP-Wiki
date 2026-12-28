@@ -47,3 +47,4 @@ The full list is in the [Command list](prikazy.md).
 | `/playtime` (`/pt`) | How long you've played |
 | `/pttop` | Top 10 players by playtime, and your rank |
 | `/web` | Link to the server website |
+| `/wiki` | Link to this wiki |
