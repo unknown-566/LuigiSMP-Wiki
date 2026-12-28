@@ -82,9 +82,22 @@ All your dragons are in `/mcpets`. That's where you call them, and only one can 
 - **Star** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line">: shows its level, health, damage and what it needs for the next star.
 - **Hay bale** <img src="../obrazky/ikony/hay_block.png" alt="" data-size="line">: makes it sit.
 
+### What it does on its own
+
+When you're not going anywhere, your dragon keeps an eye on you and notices what's around:
+
+- It turns its head to people, animals and other dragons. It walks over to greet another dragon and sniffs at animals.
+- When a hostile mob comes after you, it growls and faces it. It stays out of your line of attack.
+- If you hold food it still needs, it comes to you for it.
+- Now and then it flies a few circles around you, only by day, in good weather and under open sky.
+- If you stay in one place for a while, it lies down. It gets up when you leave or something happens.
+- Fire and Volcanic don't like rain and take shelter under a roof if there's one close by.
+
 ### Flying
 
 It works like flying in creative: **Space** takes off and climbs, **Shift** goes down. On the ground, Shift gets you off.
+
+If you disconnect while riding, you'll be back in the saddle when you return. Until your dragon arrives, you hang in place and don't fall.
 
 ### Sitting
 
@@ -96,14 +109,16 @@ In someone else's claim it only sits if you're trusted there. At spawn it doesn'
 
 Hold the rod and right-click to cast. It works on the ground and in the air.
 
+Spells aim themselves. Whoever you are fighting or looking at comes first, then the nearest hostile mobs. The dragon only aims at animals when nothing hostile is around, and at other players only when you are fighting them or looking straight at them.
+
 | Dragon | What the spell does | Cooldown |
 |---|---|---|
 | **Fire** <img src="../obrazky/ikony/nx_fire_dragon_scale.png" alt="" data-size="line"> | fireballs around the dragon shoot at enemies and set them on fire | 5 s |
 | **Volcanic** <img src="../obrazky/ikony/nx_volcanic_dragon_scale.png" alt="" data-size="line"> | small volcanoes burst out of the ground, throw up everything standing on them and set it on fire | 7 s |
 | **Water** <img src="../obrazky/ikony/nx_water_dragon_scale.png" alt="" data-size="line"> | a ring of geysers pulls enemies to the middle and shoots them into the air | 10 s |
 | **Cloud** <img src="../obrazky/ikony/nx_cloud_dragon_scale.png" alt="" data-size="line"> | two tornadoes that carry enemies up | 5 s |
-| **Dark** <img src="../obrazky/ikony/nx_dark_dragon_scale.png" alt="" data-size="line"> | meteors fall from the sky | 7 s |
-| **Night** <img src="../obrazky/ikony/nx_night_dragon_scale.png" alt="" data-size="line"> | the dragon dashes forward and knocks away everything in its path | 5 s |
+| **Dark** <img src="../obrazky/ikony/nx_dark_dragon_scale.png" alt="" data-size="line"> | meteors fall from the sky onto enemies | 7 s |
+| **Night** <img src="../obrazky/ikony/nx_night_dragon_scale.png" alt="" data-size="line"> | the dragon dashes at an enemy, hitting everything in its path, then turns and flies through again. With you in the saddle it dashes only once | 5 s |
 | **Poison** <img src="../obrazky/ikony/nx_poison_dragon_scale.png" alt="" data-size="line"> | poison clouds that hurt and slow | 7 s |
 | **Forest** <img src="../obrazky/ikony/nx_forest_dragon_scale.png" alt="" data-size="line"> | roots grab enemies, hold them in place and crush them | 10 s |
 
@@ -144,7 +159,9 @@ From the third star on, the dragon is faster on the ground and in the air. The f
 
 - If your dragon falls in battle, you can call it again after **10 minutes**. It keeps its stars.
 - In claims and at spawn, a dragon doesn't hurt mobs or animals, not even in your own claim.
-- Spells hurt other players too, except at spawn and in claims with PvP turned off. One hit takes at most 4 hearts <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line"> from a player, and one dragon at most 8 hearts in 5 seconds.
+- Spells hurt other players too, except at spawn and in claims with PvP turned off. One hit takes at most 4 hearts <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line"> from a player, and one dragon at most 8 hearts in 5 seconds. The fall after a spell takes at most 2 hearts.
+- If something attacks your adult dragon, mob or player, it defends itself and answers with its spell. The spell doesn't hit players who aren't in the fight. While you're riding, only you cast spells. A sitting adult doesn't fight back, but nothing can hurt it. Babies can't defend themselves.
+- Your dragon helps you fight mobs with its spell when a mob hits you or when you attack a hostile mob. It doesn't wait for a creeper that's after you and attacks as soon as it gets close. While you hold the rod, it leaves the spells to you. It also holds back when the spell would hit villagers, golems, tamed or named animals or a whole herd, while you're looking at another player, and while you're AFK. It stays out of fights between you and other players until someone attacks the dragon itself.
 - Dragons come with you to the overworld, the Nether and the End. They can't go anywhere else, and when you return, your dragon comes back by itself.
 - If it gets stuck or falls into water, it takes off and flies to you.
 
