@@ -2,6 +2,8 @@
 
 Batoh je truhla <img src="../obrazky/ikony/chest.png" alt="" data-size="line">, kterou nosíš u sebe. Vezmi ho do ruky a otevři pravým klikem.
 
+Co je uvnitř, uvidíš i bez otevření. Najeď na batoh v inventáři kurzorem a ukážou se obrázky věcí s počty a nahoře zaplnění, třeba 18/27. Stejné věci jsou sečtené dohromady.
+
 | Batoh | Místa |
 |---|---|
 | **Small Backpack** <img src="../obrazky/ikony/nx_backpack_small.png" alt="" data-size="line"> | 27, jako truhla <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> |
@@ -29,6 +31,7 @@ Větší batoh se vyrábí z menšího.
 - Před vylepšením batoh vyprázdni. S věcmi uvnitř ho vylepšit nejde.
 - Do batohu nedáš jiný batoh ani shulker box <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 - Obsah patří ke konkrétnímu batohu. Když ho někomu dáš, dostane i věci v něm, a když ho ztratíš, přijdeš o ně.
+- Batoh, který jsi naplnil dřív a teď leží v truhle, ukáže obsah, až ho jednou otevřeš a zavřeš.
 - Jeden batoh může mít otevřený jen jeden hráč.
 
 ## Advancementy

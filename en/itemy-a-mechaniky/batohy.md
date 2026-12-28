@@ -2,6 +2,8 @@
 
 A backpack is a chest <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> you carry with you. Hold it and right-click to open it.
 
+You can check what's inside without opening it. Hover over the backpack in your inventory to see pictures of the items with their counts, and how full it is at the top, like 18/27. Items of the same kind are added together.
+
 | Backpack | Slots |
 |---|---|
 | **Small Backpack** <img src="../obrazky/ikony/nx_backpack_small.png" alt="" data-size="line"> | 27, like a chest <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> |
@@ -29,6 +31,7 @@ Each bigger backpack is crafted from the smaller one.
 - Empty the backpack before you upgrade it. It can't be upgraded with things inside.
 - You can't put another backpack or a shulker box <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> in it.
 - The contents belong to that one backpack. Give it to someone and they get what's inside too. Lose it and your things are gone with it.
+- A backpack you filled earlier and left in a chest shows its contents once you've opened and closed it.
 - Only one player at a time can have a backpack open.
 
 ## Advancements
