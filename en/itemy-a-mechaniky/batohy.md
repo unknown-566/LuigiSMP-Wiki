@@ -28,7 +28,7 @@ Each bigger backpack is crafted from the smaller one.
 
 ## Good to know
 
-- Empty the backpack before you upgrade it. It can't be upgraded with things inside.
+- You can upgrade a full backpack. Everything inside stays in its place, and so does a name from an anvil.
 - You can't put another backpack or a shulker box <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line"> in it.
 - The contents belong to that one backpack. Give it to someone and they get what's inside too. Lose it and your things are gone with it.
 - A backpack you filled earlier and left in a chest shows its contents once you've opened and closed it.

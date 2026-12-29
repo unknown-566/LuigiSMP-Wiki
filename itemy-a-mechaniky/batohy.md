@@ -28,7 +28,7 @@ Větší batoh se vyrábí z menšího.
 
 ## Dobré vědět
 
-- Před vylepšením batoh vyprázdni. S věcmi uvnitř ho vylepšit nejde.
+- Batoh můžeš vylepšit i plný. Věci v něm zůstanou na svých místech, stejně tak jméno z kovadliny.
 - Do batohu nedáš jiný batoh ani shulker box <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.
 - Obsah patří ke konkrétnímu batohu. Když ho někomu dáš, dostane i věci v něm, a když ho ztratíš, přijdeš o ně.
 - Batoh, který jsi naplnil dřív a teď leží v truhle, ukáže obsah, až ho jednou otevřeš a zavřeš.
