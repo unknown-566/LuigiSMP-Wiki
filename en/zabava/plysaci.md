@@ -71,7 +71,7 @@ Kill a **charged creeper** (one that was hit by lightning). Sometimes it leaves 
 
 ### Herobrine
 
-Build a ritual: **netherrack on a gold block** <img src="../obrazky/ikony/netherrack.png" alt="" data-size="line"> <img src="../obrazky/ikony/gold_block.png" alt="" data-size="line">, in the middle of a complete 3×3 base of gold blocks, with **4 redstone torches** <img src="../obrazky/ikony/redstone_torch.png" alt="" data-size="line"> on the corner gold blocks (one block higher). Light the netherrack with flint and steel <img src="../obrazky/ikony/flint_and_steel.png" alt="" data-size="line">. It works only **once per player**, ever. <img src="../obrazky/ikony/nx_herobrine_plysak.png" alt="" data-size="line">
+Build a ritual: **netherrack on a gold block** <img src="../obrazky/ikony/netherrack.png" alt="" data-size="line"> <img src="../obrazky/ikony/gold_block.png" alt="" data-size="line">, in the middle of a complete 3×3 base of gold blocks, with **4 redstone torches** <img src="../obrazky/ikony/redstone_torch.png" alt="" data-size="line"> on the middle gold block of each side (one block higher, right next to the netherrack). Leave the corners empty. Light the netherrack with flint and steel <img src="../obrazky/ikony/flint_and_steel.png" alt="" data-size="line">. It works only **once per player**, ever. <img src="../obrazky/ikony/nx_herobrine_plysak.png" alt="" data-size="line">
 
 ### Hollow Knight
 
@@ -90,7 +90,7 @@ Cure a zombie villager with a golden apple <img src="../obrazky/ikony/golden_app
 
 ### Meat Boy
 
-A small chance when you die (you need a high enough level). The reward arrives in your mail after you respawn. <img src="../obrazky/ikony/nx_meatboy_plysak.png" alt="" data-size="line">
+A small chance when you die with at least 5 experience levels. The plushie goes straight to your inventory when you respawn. <img src="../obrazky/ikony/nx_meatboy_plysak.png" alt="" data-size="line">
 
 ## Bonus advancements for builds
 

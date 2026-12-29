@@ -17,6 +17,11 @@ Many commands have a Czech and an English name. They do the same thing, so use w
 | `/playtime`, `/pttop` | Your playtime and the leaderboard |
 | `/web` | Link to the server website |
 | `/wiki` | Link to this wiki |
+| `/msg <player> <message>` (`/tell`, `/w`) | Private message |
+| `/changelog` | What's new, shown in the game |
+| `/vip` | [VIP](../vip/vyhody.md) perks and buying them |
+| `/doublejump` | Turns Double Jump on or off (VIP only) |
+| `/workstations` (`/stoly`) | [Workstations](../vip/vyhody.md) anywhere (VIP only) |
 
 ## Travel
 
@@ -53,12 +58,12 @@ Details: [How to earn money](../ekonomika/jak-vydelat.md).
 
 | Command | What it does |
 |---|---|
-| `/balance [player]`, `/balancetop` | Balance and leaderboard |
+| `/balance [player]` (`/money`), `/balancetop` | Balance and leaderboard |
 | `/send <player> <amount>` | Sends money to a player |
 | `/quests` (`/ukoly`) | Daily quests |
 | `/buyer` (`/vykup`), `/value` | Selling items, and the price of the item in your hand |
 | `/order` | [Orders](../ekonomika/jak-vydelat.md): trading between players |
-| `/checklist` | [Starter tasks](../ekonomika/jak-vydelat.md) |
+| `/checklist` (`/zacatky`) | [Starter tasks](../ekonomika/jak-vydelat.md) |
 
 ## Other
 

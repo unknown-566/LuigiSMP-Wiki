@@ -25,7 +25,15 @@ If you close the wheel, you keep your item and get the same one next time.
 
 ### Reroll
 
-Don't like the item? Get a different one: left-click the wheel, or type `/isr reroll`. You have **5 rerolls** for each run, or unlimited ones with [VIP](../vip/vyhody.md). They refill as soon as a run starts. There are no rerolls in a versus match.
+Don't like the item? Get a different one: left-click the wheel, or type `/isr reroll`. You have at least **5 rerolls** for each run, and more with a higher [activity role](../zaciname/odmeny-za-aktivitu.md). They refill as soon as a run starts. There are no rerolls in a versus match.
+
+| Role | Rerolls per run |
+|---|---|
+| Hráč, Aktivní hráč, Hodně aktivní hráč | 5 |
+| Hraje hodně často, Je u mě v mrazáku | 10 |
+| Pro Luigiho by vraždil, Luigiho osobní hitman | 25 |
+| Král/ovna psaní, VÁŽNĚ VELKEJ FANOUŠEK | 50 |
+| [VIP](../vip/vyhody.md) | unlimited |
 
 ## Rules
 
@@ -33,7 +41,7 @@ Don't like the item? Get a different one: left-click the wheel, or type `/isr re
 - **Dying ends the run.** You don't lose anything of yours.
 - If you disconnect, the run ends and you'll be home when you come back.
 - During a run only `/isr` and private messages work. You can't open an ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">.
-- Whatever you collect stays in the speedrun world. After a successful run you can take home one of the item you were looking for, with the **[CLAIM]** button or `/isr claim`. Do it before your next run, or it's gone.
+- Whatever you collect stays in the speedrun world. After a successful run you can take home one piece of the item you were looking for, with the **[CLAIM]** button or `/isr claim`. It waits for you until your next successful run, then the new item replaces it.
 
 ## Versus
 
@@ -51,7 +59,7 @@ Don't like the item? Get a different one: left-click the wheel, or type `/isr re
 |---|---|
 | `/isr` | The item wheel |
 | `/isr start`, `/isr cancel` | Starts a run, ends a run or closes the wheel |
-| `/isr reroll` | Picks a different item (5× per run, unlimited with VIP) |
+| `/isr reroll` | Picks a different item (how many per run depends on your role, unlimited with VIP) |
 | `/isr versus <player>`, `/isr accept` | Sends an invite, accepts an invite |
 | `/isr claim` | Claims the item from your last run |
 | `/isr top` | Players ranked by how many records they hold |

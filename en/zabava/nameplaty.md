@@ -15,6 +15,7 @@ Opens a menu with all the nameplates:
 * **Banner**: costs $10,000.
 * **Oak Sign** <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line">: costs $50,000.
 * **Donator**: VIP only. When your VIP ends, the nameplate comes off by itself.
+* **Halloween**: it was sold for 1,000 Candies in the [Halloween shop](../halloween/obchod.md). The event ended on 2 November 2026, so you can't buy it now. If you have it, you keep it.
 
 VIPs who picked a name color (`/profile` > Cosmetics > Name color) have that color on the name in the nameplate too, whichever nameplate they use. See [VIP](../vip/vyhody.md).
 

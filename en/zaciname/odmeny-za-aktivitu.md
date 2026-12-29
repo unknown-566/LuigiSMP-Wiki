@@ -1,12 +1,12 @@
 # Activity rewards (Discord ⇄ Minecraft)
 
-The more you write on our Discord, the higher your level there, and your Minecraft account is **automatically** upgraded to match your role. All you need is a linked account (`/link`).
+The more you write on our Discord or in the server chat, the higher your Discord level, and your Minecraft account is **automatically** upgraded to match your role. All you need is a linked account (`/link`).
 
 VIP has nothing to do with this ladder, see [VIP](../vip/vyhody.md).
 
 ## How it works
 
-1. You write on Discord.
+1. You write on Discord or in the server chat. From the server only the number of characters counts, even if you turned off Discord chat in the settings. Private messages and commands don't count.
 2. You gain levels.
 3. You get a role for your level.
 4. The role sets your Minecraft rank by itself. You don't have to do anything.
@@ -29,8 +29,8 @@ Role names are in Czech on Discord and in the game, so here they are with a tran
 
 **"Chunks in total"** is the sum across all your [claims](../hrani/claimy.md). Split them between your areas however you like.
 
-From the "Hraje hodně často" tier up you can also edit blocks right next to spawn (spawn is protected otherwise).
+From the "Hraje hodně často" tier up you can also edit blocks right next to spawn (spawn is protected otherwise) and you get more rerolls in [Item Speedrun](../zabava/item-speedrun.md).
 
 ## Not linked with Discord?
 
-Use `/link` in the game. Without it your roles won't sync.
+Use `/link` in the game. Without it your roles won't sync and your server chat won't count.

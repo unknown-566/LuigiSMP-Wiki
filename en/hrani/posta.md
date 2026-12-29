@@ -20,3 +20,5 @@ Chat lists everything you got and how many rewards are waiting elsewhere. If you
 ## Archive
 
 You can tidy up with the small square to the right of a message. It moves the message to the archive, and the same square in the archive moves it back. The square at the very top switches between your inbox and the archive. Nothing gets deleted.
+
+A message with an unclaimed reward can't be archived, claim the reward first.

@@ -44,7 +44,7 @@ Chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> that hold 
 | **Gold**<br>![Gold](../obrazky/recepty/chest_upgrade_gold.png) | **Diamond**<br>![Diamond](../obrazky/recepty/chest_upgrade_diamond.png) |
 | **Obsidian**<br>![Obsidian](../obrazky/recepty/chest_upgrade_obsidian.png) |  |
 
-The Obsidian module needs a **Netherite Nugget** <img src="../obrazky/ikony/nx_netherite_nugget.png" alt="" data-size="line">. You make it from a Netherite Ingot <img src="../obrazky/ikony/netherite_ingot.png" alt="" data-size="line">, and you can turn nuggets back into an ingot:
+Every module needs a **[Magic Core](emeraldova-vybava.md#magic-core)** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line">. The Obsidian one also needs a **Netherite Nugget** <img src="../obrazky/ikony/nx_netherite_nugget.png" alt="" data-size="line">. You make it from a Netherite Ingot <img src="../obrazky/ikony/netherite_ingot.png" alt="" data-size="line">, and you can turn nuggets back into an ingot:
 
 | | |
 |---|---|
@@ -60,6 +60,8 @@ The Obsidian module needs a **Netherite Nugget** <img src="../obrazky/ikony/nx_n
 <img src="../obrazky/ikony/redstone_lamp_on.png" alt="idea" data-size="line"> *Community idea.*
 
 A historical firearm you load in two steps (first a Powder Pouch <img src="../obrazky/ikony/nx_powder_pouch.png" alt="" data-size="line">, then a Musket Ball <img src="../obrazky/ikony/nx_musket_ball.png" alt="" data-size="line">) and fire with a right click. It deals decent damage, but the cooldown between shots is long and it wears out. In the game the items have Czech names: *Mušketa* (musket), *Prachový pytlík* (powder pouch) and *Kulička do muškety* (musket ball).
+
+The musket also needs a **[Magic Core](emeraldova-vybava.md#magic-core)** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line">.
 
 **Recipes (crafting table):** <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">
 

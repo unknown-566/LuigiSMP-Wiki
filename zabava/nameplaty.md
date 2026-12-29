@@ -15,6 +15,7 @@ Otevře menu se všemi nameplaty:
 * **Banner**: koupíš za $10 000.
 * **Oak Sign** <img src="../obrazky/ikony/oak_sign.png" alt="" data-size="line">: koupíš za $50 000.
 * **Donator**: jen pro VIP. Když VIP skončí, jmenovka se sama sundá.
+* **Halloween**: prodávala se za 1 000 Bonbónů v [Halloween obchodě](../halloween/obchod.md). Event skončil 2. 11. 2026, takže ji teď koupit nejde. Kdo ji má, tomu zůstala.
 
 VIP s vybranou barvou jména (`/profil` > Kosmetika > Barva jména) má tu barvu i na jménu v jmenovce, bez ohledu na to, jakou jmenovku má. Viz [VIP](../vip/vyhody.md).
 

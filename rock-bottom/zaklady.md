@@ -28,11 +28,11 @@ Oboje je nezničitelné a koupíš ho u **Kováře** (`/miningshop`). Když si p
 
 ## Kyslík
 
-V dole ti postupně ubývá kyslík, rychleji čím hlouběji jsi. Na povrchu se doplňuje samo. Dojde-li kyslík úplně, začneš dostávat poškození. **Kyslíková stanice** v dole ti umožní doplnit kyslík za peníze.
+V dole ti postupně ubývá kyslík, rychleji čím hlouběji jsi. Na povrchu se doplňuje samo. Dojde-li kyslík úplně, začneš dostávat poškození.
 
 ## Smrt v dole
 
-Ať už tě zabije mob, dojde ti kyslík, nebo cokoliv jiného, vždycky tě to vrátí zpátky na povrchový spawn s plným zdravím a kyslíkem. Nevytěžená ruda se ale ztratí, takže než sejdeš moc hluboko, radši ji doprodej.
+Ať už tě zabije mob, dojde ti kyslík, nebo cokoliv jiného, vždycky tě to vrátí zpátky na povrchový spawn s plným zdravím a kyslíkem. O vytěženou rudu, kterou jsi ještě neprodal, ale přijdeš, takže ji prodej, než sejdeš moc hluboko.
 
 ## Kdo tě obslouží
 

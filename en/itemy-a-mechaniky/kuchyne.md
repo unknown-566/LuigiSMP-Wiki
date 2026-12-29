@@ -98,7 +98,7 @@ You plant the onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="l
 
 | Source | Cabbage | Onion |
 |---|---|---|
-| **The coast** | grass or ferns near sand or water, at sea level: a chance for Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
+| **The coast** | grass or ferns at Y 60 to 72, within 6 blocks of sand or water: an 8% chance for Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
 | **Allium** <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> | | picking an Allium flower (onions <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> belong to the same genus) sometimes gives an onion too |
 | **Tilling with a hoe** <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line"> | | when you turn grass <img src="../obrazky/ikony/grass_block.png" alt="" data-size="line"> or dirt <img src="../obrazky/ikony/dirt.png" alt="" data-size="line"> into farmland in a meadow, plains or forest, you sometimes dig up a wild onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
 | **Chests** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | shipwreck supplies, village houses | village houses |
@@ -116,6 +116,8 @@ You plant the onion <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="l
 | Milk Bucket → **Cheese**, furnace, smoker, <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line"> 2.5<br>![Milk Bucket](../obrazky/recepty/smelt_cheese.png) |  |
 
 When you make cheese <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line">, the empty bucket <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> stays in the furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">.
+
+**Raw Chicken Cuts** give you Hunger for 30 seconds with a 30% chance, so cook them first.
 
 ## Cooking pot
 

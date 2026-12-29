@@ -98,7 +98,7 @@ Cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> se sáz
 
 | Zdroj | Zelí | Cibule |
 |---|---|---|
-| **Pobřeží** | tráva nebo kapradí u písku či vody, v úrovni moře: šance na Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
+| **Pobřeží** | tráva nebo kapradí ve výšce Y 60 až 72, do 6 bloků od písku nebo vody: 8% šance na Cabbage Seeds <img src="../obrazky/ikony/nx_cabbage_seeds.png" alt="" data-size="line"> | |
 | **Allium** <img src="../obrazky/ikony/allium.png" alt="" data-size="line"> | | utržená květina Allium (cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> je stejný rod) občas dá i cibuli |
 | **Kypření motykou** <img src="../obrazky/ikony/iron_hoe.png" alt="" data-size="line"> | | když v louce, pláni nebo lese uděláš ze trávy <img src="../obrazky/ikony/grass_block.png" alt="" data-size="line"> nebo hlíny <img src="../obrazky/ikony/dirt.png" alt="" data-size="line"> záhon, občas vyhrabeš divokou cibuli <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> |
 | **Truhly** <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> | zásoby vraků lodí, domy ve vesnicích | domy ve vesnicích |
@@ -116,6 +116,8 @@ Cibule <img src="../obrazky/ikony/nx_onion.png" alt="" data-size="line"> se sáz
 | Milk Bucket → **Cheese** · pec, udírna · <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> 2,5<br>![Milk Bucket](../obrazky/recepty/smelt_cheese.png) |  |
 
 U sýra <img src="../obrazky/ikony/nx_cheese.png" alt="" data-size="line"> zůstane prázdný kbelík <img src="../obrazky/ikony/bucket.png" alt="" data-size="line"> v peci <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">.
+
+**Raw Chicken Cuts** ti s 30% šancí dají na 30 vteřin Hlad, takže je nejdřív upeč.
 
 ## Hrnec
 

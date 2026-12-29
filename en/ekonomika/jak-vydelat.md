@@ -61,7 +61,8 @@ The Buyer takes almost everything you can get in survival: raw materials, blocks
 
 **Prices:**
 - Raw materials (ores, wood, flowers <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, farmed food...) have a fixed price. Ores mined with Silk Touch cost as much as what they would have dropped.
-- Oxidized and waxed copper costs the same as plain copper, and concrete <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> the same as concrete powder.
+- Oxidized and waxed copper usually pays more than plain copper. A copper chest is $15.6, a waxed one $16.6 and an oxidized one $19.6, the other prices are in the [price list](cenik-vykupu.md).
+- Concrete <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> pays the same as concrete powder.
 - Crafted items are priced by the materials in their recipe, always the **cheapest** recipe. So you can't make money just by crafting.
 - Tools <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> and armor <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line">: the more worn, the cheaper.
 - The Buyer **doesn't take** named items, enchanted items, custom items, potions <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchanted books <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> or filled shulker boxes <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.

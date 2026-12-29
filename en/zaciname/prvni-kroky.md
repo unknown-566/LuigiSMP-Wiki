@@ -27,7 +27,7 @@ If you're on our Discord, link your account:
 ```
 /link
 ```
-The language dialog also reminds you if you aren't linked yet. Is it worth it? Have a look at [Activity rewards](odmeny-za-aktivitu.md): the more you write on Discord, the better your perks on the server (more homes, more claims...).
+The language dialog also reminds you if you aren't linked yet. Is it worth it? Have a look at [Activity rewards](odmeny-za-aktivitu.md): the more you write on Discord or in the server chat, the better your perks on the server (more homes, more claims...).
 
 ## 5. What now?
 

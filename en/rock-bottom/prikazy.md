@@ -5,6 +5,8 @@
 | `/miningspawn` (`/mspawn`, `/miningjoin`) | Teleport to the Rock Bottom spawn |
 | `/miningpoints` | Your Rock Bottom money |
 | `/miningshop` | Buy pickaxes <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> and swords <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (Blacksmith) |
+| `/miningsell` (`/sell`) | Sell ore, you have to stand within 5 blocks of the Banker |
+| `/miningblackmarket` | Sell ore for three times the price, you have to stand within 5 blocks of the Black Market. There's a 40% chance they rob you and you get nothing |
 | `/miningmarket` | Buy food (Cook) |
 | `/miningupgrades` | Upgrade menu |
 | `/miningrebirth` | Rebirth |

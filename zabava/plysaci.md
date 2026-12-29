@@ -71,7 +71,7 @@ Zabij **nabitého creepera** (toho, kterého zasáhl blesk). Občas po něm zůs
 
 ### Herobrine
 
-Postav rituál: **netherrack na zlatém bloku** <img src="../obrazky/ikony/netherrack.png" alt="" data-size="line"> <img src="../obrazky/ikony/gold_block.png" alt="" data-size="line">, uprostřed kompletní 3×3 základny ze zlatých bloků, se **4 redstone pochodněmi** <img src="../obrazky/ikony/redstone_torch.png" alt="" data-size="line"> na rohových zlatých blocích (o blok výš). Zapal netherrack křesadlem <img src="../obrazky/ikony/flint_and_steel.png" alt="" data-size="line">. Funguje jen **jednou za hráče** navždy. <img src="../obrazky/ikony/nx_herobrine_plysak.png" alt="" data-size="line">
+Postav rituál: **netherrack na zlatém bloku** <img src="../obrazky/ikony/netherrack.png" alt="" data-size="line"> <img src="../obrazky/ikony/gold_block.png" alt="" data-size="line">, uprostřed kompletní 3×3 základny ze zlatých bloků, se **4 redstone pochodněmi** <img src="../obrazky/ikony/redstone_torch.png" alt="" data-size="line"> na prostředním zlatém bloku každé strany (o blok výš, hned vedle netherracku). Rohy zůstanou volné. Zapal netherrack křesadlem <img src="../obrazky/ikony/flint_and_steel.png" alt="" data-size="line">. Funguje jen **jednou za hráče** navždy. <img src="../obrazky/ikony/nx_herobrine_plysak.png" alt="" data-size="line">
 
 ### Hollow Knight
 
@@ -90,7 +90,7 @@ Vylič zombie vesničana zlatým jablkem <img src="../obrazky/ikony/golden_apple
 
 ### Meat Boy
 
-Malá šance po smrti (musíš mít dostatečný level), odměna přijde poštou po respawnu. <img src="../obrazky/ikony/nx_meatboy_plysak.png" alt="" data-size="line">
+Malá šance po smrti, musíš mít aspoň 5 levelů zkušeností. Plyšáka dostaneš rovnou do inventáře, jakmile se respawneš. <img src="../obrazky/ikony/nx_meatboy_plysak.png" alt="" data-size="line">
 
 ## Bonusové advancementy za stavby
 

@@ -5,6 +5,8 @@
 | `/miningspawn` (`/mspawn`, `/miningjoin`) | Teleport na Rock Bottom spawn |
 | `/miningpoints` | Zůstatek peněz Rock Bottomu |
 | `/miningshop` | Nákup krumpáčů <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line">/mečů <img src="../obrazky/ikony/iron_sword.png" alt="" data-size="line"> (Kovář) |
+| `/miningsell` (`/sell`) | Prodej rudy, musíš stát do 5 bloků od Bankéře |
+| `/miningblackmarket` | Prodej rudy za trojnásobek, musíš stát do 5 bloků od Black Marketu. Se 40% šancí tě okradou a nedostaneš nic |
 | `/miningmarket` | Nákup jídla (Kuchař) |
 | `/miningupgrades` | Menu upgradů |
 | `/miningrebirth` | Znovuzrození |

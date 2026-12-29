@@ -44,7 +44,7 @@ Truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> s mnohem v
 | **Zlato**<br>![Zlato](../obrazky/recepty/chest_upgrade_gold.png) | **Diamant**<br>![Diamant](../obrazky/recepty/chest_upgrade_diamond.png) |
 | **Obsidián**<br>![Obsidián](../obrazky/recepty/chest_upgrade_obsidian.png) |  |
 
-Do Obsidiánového modulu potřebuješ **Netherite Nugget** <img src="../obrazky/ikony/nx_netherite_nugget.png" alt="" data-size="line">. Vyrobíš ho z Netherite Ingotu <img src="../obrazky/ikony/netherite_ingot.png" alt="" data-size="line"> a zpátky ho z nuggetů složíš:
+Do každého modulu patří **[Magic Core](emeraldova-vybava.md#magic-core)** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line">. Do Obsidiánového navíc potřebuješ **Netherite Nugget** <img src="../obrazky/ikony/nx_netherite_nugget.png" alt="" data-size="line">. Vyrobíš ho z Netherite Ingotu <img src="../obrazky/ikony/netherite_ingot.png" alt="" data-size="line"> a zpátky ho z nuggetů složíš:
 
 | | |
 |---|---|
@@ -60,6 +60,8 @@ Do Obsidiánového modulu potřebuješ **Netherite Nugget** <img src="../obrazky
 <img src="../obrazky/ikony/redstone_lamp_on.png" alt="nápad" data-size="line"> *Komunitní nápad.*
 
 Historická palná zbraň, nabíjí se ve dvou krocích (nejdřív Prachový pytlík <img src="../obrazky/ikony/nx_powder_pouch.png" alt="" data-size="line">, pak Kulička <img src="../obrazky/ikony/nx_musket_ball.png" alt="" data-size="line">), pak vystřelíš pravým klikem. Slušné poškození, ale dlouhý cooldown mezi výstřely a omezená výdrž.
+
+Na mušketu potřebuješ i **[Magic Core](emeraldova-vybava.md#magic-core)** <img src="../obrazky/ikony/nx_magic_core.png" alt="" data-size="line">.
 
 **Recepty (crafting table):** <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">
 

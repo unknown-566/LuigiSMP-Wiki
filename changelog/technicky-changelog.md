@@ -2,7 +2,41 @@
 
 Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na Discordu, tady je seznam všeho menšího, co se změnilo.
 
-**Verze** `2.8.XXXX`: `2.8` je hlavní verze serveru, `XXXX` číslo buildu (každý zápis sem = +1). Buildy do 2.8.0004b byly beta (`b` na konci), od 2.8.0005 je verze vydaná. Od updatu 2.9b je hlavní verze `2.9b`.
+**Verze** `2.8.XXXX`: `2.8` je hlavní verze serveru, `XXXX` číslo buildu (každý zápis sem = +1). Buildy do 2.8.0004b byly beta (`b` na konci), od 2.8.0005 je verze vydaná. Od updatu 2.9b je hlavní verze `2.9b`, buildy se číslují od `2.9b.0001`.
+
+---
+
+## 2.9b.0001 · 29. 12. 2026
+
+### Nové
+* **Zimní sníh:** v zimě zůstává ležet a pomalu se vrství, po zimě sám odtaje. V claimech se nevrství, dokud to majitel nezapne v `/claim settings` položkou Sníh v zimě.
+* **Batohy:** v popisku batohu vidíš, co v něm je a kolik toho je.
+* **Draci:** od jednoho druhu můžeš mít až 5 draků. Jejich jména a hvězdy vidíš v `/mcpets`.
+* **Draci, obrana:** když na dospělého draka někdo zaútočí, ubrání se. Pomáhá ti i v boji s moby a hlídá tě, i když jsi AFK.
+* **Draci, chování:** venku se rozhlížejí, toulají se kolem tebe, žebrají o jídlo a zdraví se s ostatními draky.
+* **Chat na serveru** se počítá do levelu na Discordu, když máš propojený účet.
+* **`/profil`:** hlava ukazuje aktuální období a kdy skončí. V pauze (Esc) je tlačítko **Profil** s rychlou nabídkou.
+* **`/wiki`:** odkaz na tuhle wiki ve tvém jazyce.
+* **VIP:** každý pracovní stůl má vlastní příkaz, třeba `/crafting` nebo `/enderchest`.
+* **Seznam serverů a tab** mají nový vzhled.
+
+### Změny
+* **Dračí zbroj** je silná jako netheritová: má odolnost proti odhození, dobře se enchantuje a neshoří.
+* **Dračí kompas** praskne, jakmile dojdeš do jeskyně jeho druhu, ve které leží vejce.
+* **Dračí kouzla** míří na cíl a jejich síla je mezi druhy vyrovnaná. Water a Night útočí mnohem rychleji.
+* **Dračí XP:** drak je dostane i za moba, kterého trefil on a dorazíš ho ty.
+* **`/rtp`** hledá místo několikrát rychleji.
+* **Pošta:** tlačítko Vyzvednout vše je nahoře v seznamu.
+* **Jukebox Collection** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> počítá i disk Blossoming <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+
+### Opravy
+* **`/rtp`** tě občas dalo do jeskyně.
+* **Draci** se dusili v blocích a ve vzduchu občas měli animaci chůze.
+* **Odpojení na drakovi:** po návratu jsi mohl spadnout, teď tě drak zase posadí do sedla.
+* **Provázek** <img src="../obrazky/ikony/string.png" alt="" data-size="line"> byl neviditelný a nástražné pasti nespínaly.
+* **Dračí kompasy** se neukazovaly v knize receptů.
+
+Viz [Draci](../custom-mobove/draci.md), [Dračí zbroj](../custom-mobove/draci-zbroj.md), [Roční období](../itemy-a-mechaniky/rocni-obdobi.md), [Claimy](../hrani/claimy.md), [Batohy](../itemy-a-mechaniky/batohy.md), [Profil](../hrani/profil.md), [Odměny za aktivitu](../zaciname/odmeny-za-aktivitu.md) a [VIP](../vip/vyhody.md).
 
 ---
 

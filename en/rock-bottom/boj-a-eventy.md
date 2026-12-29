@@ -56,10 +56,10 @@ The tier of the ore you mined last puts you in one of four zones. The numbers ar
 
 | Zone | Tiers | Mobs and chances |
 |---|---|---|
-| **Old Mine** (Starý důl) | 1–2 | Spider 40 %, Skeleton 35 %, Trapper Spider 25 % |
-| **Giant Cave** (Gigantická jeskyně) | 3–4 | Poison Spider 25 %, Skeleton Archer 25 %, Skeleton Mage 20 %, Goblin Warrior 20 %, Spider 10 % |
-| **Deeper Cave** (Hlubší jeskyně) | 5–6 | Goblin Assassin 25 %, Goblin Archer 25 %, Skeleton Mage 20 %, Poison Spider 15 %, Elite Spider 15 % |
-| **Crystal Core** (Krystalové jádro) | 7–9 | Goblin Shaman 25 %, Goblin Warrior 20 %, Goblin Assassin 20 %, Elite Skeleton 20 %, Elite Spider 15 % |
+| **Old Mine** | 1–2 | Spider 40 %, Skeleton 35 %, Trapper Spider 25 % |
+| **Giant Cave** | 3–4 | Poison Spider 25 %, Skeleton Archer 25 %, Skeleton Mage 20 %, Goblin Warrior 20 %, Spider 10 % |
+| **Deeper Cave** | 5–6 | Goblin Assassin 25 %, Goblin Archer 25 %, Skeleton Mage 20 %, Poison Spider 15 %, Elite Spider 15 % |
+| **Crystal Core** | 7–9 | Goblin Shaman 25 %, Goblin Warrior 20 %, Goblin Assassin 20 %, Elite Skeleton 20 %, Elite Spider 15 % |
 
 So that it isn't always the same ones:
 

@@ -24,7 +24,7 @@ Only creators picked by an admin get announcements. If you make content and want
 
 `/tvurce` is the same command.
 
-Your profile shows up on the website by itself, in the creators section: channels, LuigiSMP videos, stream recordings, and a live label (**● Živě**) while you're streaming.
+Your profile shows up on the website by itself, in the creators section: channels, LuigiSMP videos, stream recordings, and a **LIVE** label while you're streaming.
 
 **Only content about the server is announced.** The video or stream must have the word **LuigiSMP** in its title, description or tags ("Luigi SMP" works too, upper or lower case doesn't matter). Other videos and streams aren't announced and LIVE doesn't show after your name.
 

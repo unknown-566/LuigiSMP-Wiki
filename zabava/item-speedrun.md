@@ -25,7 +25,15 @@ Když kolo zavřeš, item ti zůstane a příště dostaneš stejný.
 
 ### Reroll
 
-Když se ti item nelíbí, vylosuj si jiný. Klikni na kolo levým, nebo napiš `/isr reroll`. Na každý běh máš **5 rerollů**, s [VIP](../vip/vyhody.md) neomezeně. Znovu se doplní, jakmile běh začne. V souboji reroll není.
+Když se ti item nelíbí, vylosuj si jiný. Klikni na kolo levým, nebo napiš `/isr reroll`. Na každý běh máš aspoň **5 rerollů**, s vyšší [rolí za aktivitu](../zaciname/odmeny-za-aktivitu.md) víc. Znovu se doplní, jakmile běh začne. V souboji reroll není.
+
+| Role | Rerolly na běh |
+|---|---|
+| Hráč, Aktivní hráč, Hodně aktivní hráč | 5 |
+| Hraje hodně často, Je u mě v mrazáku | 10 |
+| Pro Luigiho by vraždil, Luigiho osobní hitman | 25 |
+| Král/ovna psaní, VÁŽNĚ VELKEJ FANOUŠEK | 50 |
+| [VIP](../vip/vyhody.md) | neomezeně |
 
 ## Pravidla
 
@@ -33,7 +41,7 @@ Když se ti item nelíbí, vylosuj si jiný. Klikni na kolo levým, nebo napiš 
 - **Smrt ukončí běh.** O nic ze svého nepřijdeš.
 - Když se odpojíš, běh skončí a po připojení budeš zase doma.
 - Během běhu funguje jen `/isr` a soukromé zprávy. Ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line"> otevřít nejde.
-- Co během běhu získáš, zůstane ve světě speedrunu. Po úspěšném běhu si můžeš jeden kus vylosovaného itemu odnést tlačítkem **[VYZVEDNOUT]** nebo přes `/isr claim`. Vyzvedni si ho před dalším během, jinak o něj přijdeš.
+- Co během běhu získáš, zůstane ve světě speedrunu. Po úspěšném běhu si můžeš jeden kus vylosovaného itemu odnést tlačítkem **[VYZVEDNOUT]** nebo přes `/isr claim`. Čeká na tebe, dokud neuspěješ v dalším běhu, pak ho nahradí nový item.
 
 ## Souboj
 
@@ -51,7 +59,7 @@ Když se ti item nelíbí, vylosuj si jiný. Klikni na kolo levým, nebo napiš 
 |---|---|
 | `/isr` | Kolo s itemem |
 | `/isr start`, `/isr cancel` | Spustí běh, zruší běh nebo zavře kolo |
-| `/isr reroll` | Vylosuje jiný item (5× na běh, VIP neomezeně) |
+| `/isr reroll` | Vylosuje jiný item (počet na běh je podle role, VIP neomezeně) |
 | `/isr versus <hráč>`, `/isr accept` | Pozve na souboj, přijme pozvánku |
 | `/isr claim` | Vyzvedne item z posledního běhu |
 | `/isr top` | Žebříček hráčů podle počtu rekordů |

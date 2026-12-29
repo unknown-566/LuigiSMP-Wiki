@@ -20,3 +20,5 @@ Do chatu ti přijde seznam všeho, co jsi dostal, i kolik odměn čeká jinde. K
 ## Archiv
 
 Zprávy si můžeš uklidit čtverečkem vpravo vedle zprávy. Přesune ji do archivu, a tam ji stejný čtvereček zase vrátí. Mezi doručenými zprávami a archivem přepínáš čtverečkem úplně nahoře. Zprávy se tím nemažou.
+
+Zprávu s nevyzvednutou odměnou do archivu dát nejde, nejdřív si odměnu vyzvedni.

@@ -8,7 +8,7 @@
 - money: send it to a player, right click for the leaderboard;
 - claims;
 - **Upgrades**: an extra home, claim, chunk or public map;
-- **Cosmetics**: walking trails, auras, arrow trails, kill effects, your size, and with VIP also your name color in chat and tab;
+- **Cosmetics**: walking trails, auras, arrow trails, kill effects, your size, and with VIP also your name color, your own join message and the prefix switch;
 - daily quests, the sell value of an item, leaderboards, nameplates.
 
 **Other:** mail, settings, language, [VIP](../vip/vyhody.md), linking Discord, news and birthdays.

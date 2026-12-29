@@ -23,6 +23,8 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 | **Custom name color** | In `/profile` > Cosmetics > Name color, pick one of 11 colors or enter your own hex (for example `#FF8800`). It applies in chat, in tab and on the name above your head |
 | **Donator nameplate** | A VIP-only nameplate in [`/plates`](../zabava/nameplaty.md) |
 | **Joining** | A special join message and an effect around you |
+| **Your own join message** | Write your own text in `/profile` > Cosmetics > Join message, up to 40 characters. Your name goes wherever you put `<player>` |
+| **Prefix switch** | In `/profile` > Cosmetics > Prefix, swap the VIP badge for your regular prefix and back whenever you like |
 
 ### Comfort
 
@@ -31,11 +33,13 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 | **Workstations anywhere** | In `/profile` or through `/workstations`: crafting table <img src="../obrazky/ikony/crafting_table.png" alt="" data-size="line">, anvil <img src="../obrazky/ikony/anvil.png" alt="" data-size="line">, grindstone <img src="../obrazky/ikony/grindstone.png" alt="" data-size="line">, smithing table <img src="../obrazky/ikony/smithing_table.png" alt="" data-size="line">, stonecutter <img src="../obrazky/ikony/stonecutter.png" alt="" data-size="line">, loom <img src="../obrazky/ikony/loom.png" alt="" data-size="line">, cartography table <img src="../obrazky/ikony/cartography_table.png" alt="" data-size="line">, enchanting table <img src="../obrazky/ikony/enchanting_table.png" alt="" data-size="line">, ender chest <img src="../obrazky/ikony/ender_chest.png" alt="" data-size="line">, furnace <img src="../obrazky/ikony/furnace.png" alt="" data-size="line">, blast furnace <img src="../obrazky/ikony/blast_furnace.png" alt="" data-size="line">, smoker <img src="../obrazky/ikony/smoker.png" alt="" data-size="line"> and brewing stand <img src="../obrazky/ikony/brewing_stand.png" alt="" data-size="line">. Works in the SMP worlds |
 | **Unlimited homes** | `/sethome` without a limit |
 | **Fast teleport** | You wait 1 s for a teleport instead of 4 (home, spawn, `/rtp`, `/tpa`, `/back`) |
-| **Unlimited rerolls** | Pick a new item in [Item Speedrun](../zabava/item-speedrun.md) as often as you want. Everyone else has 5 per run |
+| **Unlimited rerolls** | Pick a new item in [Item Speedrun](../zabava/item-speedrun.md) as often as you want. Everyone else has 5 to 50 per run, depending on their role |
 | **Shorter `/rtp` cooldown** | Random teleport every 30 s instead of 60 |
 | **More claims** | 10 claims and 600 chunks |
 | **More public maps** | You can have 10 in `/unkfox`, everyone else 2 |
 | **Teleport to a claim** | `/claim tp` and `/claim setspawn`, see [Claims](../hrani/claimy.md) |
+| **Flying in claims** | `/claim fly`, in your own claims and where you're trusted |
+| **Double Jump** | Press space twice to jump once more in mid-air. Turn it off with `/doublejump` or in the [settings](../zaciname/nastaveni.md) |
 
 Each workstation also has its own command:
 

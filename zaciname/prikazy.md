@@ -15,6 +15,11 @@ Všechny příkazy SMP na jednom místě. Skoro všechno z toho najdeš i jako t
 | `/playtime`, `/pttop` | Odehraný čas a žebříček |
 | `/web` | Odkaz na web serveru |
 | `/wiki` | Odkaz na tuhle wiki |
+| `/msg <hráč> <zpráva>` (`/tell`, `/w`) | Soukromá zpráva |
+| `/changelog` | Novinky ve hře |
+| `/vip` | Výhody [VIP](../vip/vyhody.md) a jejich koupě |
+| `/doublejump` | Zapne nebo vypne Double Jump (jen VIP) |
+| `/stoly` | [Pracovní stoly](../vip/vyhody.md) kdekoliv (jen VIP) |
 
 ## Cestování
 
@@ -51,12 +56,12 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 
 | Příkaz | Co dělá |
 |---|---|
-| `/balance [hráč]`, `/balancetop` | Zůstatek a žebříček |
+| `/balance [hráč]` (`/money`, `/penize`), `/balancetop` | Zůstatek a žebříček |
 | `/send <hráč> <částka>` | Pošle peníze hráči |
-| `/ukoly` | Denní úkoly |
+| `/ukoly` (`/quests`) | Denní úkoly |
 | `/vykup`, `/value` | Výkup věcí a cena itemu v ruce |
 | `/order` | [Objednávky](../ekonomika/jak-vydelat.md): nákup a prodej mezi hráči |
-| `/checklist` | [Úkoly pro začátek](../ekonomika/jak-vydelat.md) |
+| `/checklist` (`/zacatky`) | [Úkoly pro začátek](../ekonomika/jak-vydelat.md) |
 
 ## Ostatní
 

@@ -61,7 +61,8 @@ Výkupčí bere skoro všechno, co jde v survivalu získat: suroviny, bloky, ros
 
 **Ceny:**
 - Suroviny (rudy, dřevo, květiny <img src="../obrazky/ikony/poppy.png" alt="" data-size="line">, jídlo z farem…) mají pevnou cenu. Rudy vytěžené se Silk Touch stojí tolik jako to, co by z nich padlo.
-- Zoxidovaná a voskovaná měď stojí stejně jako obyčejná, beton <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> stejně jako betonový prášek.
+- Zoxidovaná a voskovaná měď stojí většinou víc než obyčejná. Měděná truhla je třeba za $15,6, voskovaná za $16,6 a zoxidovaná za $19,6, ostatní ceny jsou v [ceníku](cenik-vykupu.md).
+- Beton <img src="../obrazky/ikony/white_concrete.png" alt="" data-size="line"> stojí stejně jako betonový prášek.
 - Vyrobené věci mají cenu podle surovin z receptu, vždy podle **nejlevnějšího** receptu. Craftěním se tedy vydělat nedá.
 - Nástroje <img src="../obrazky/ikony/iron_pickaxe.png" alt="" data-size="line"> a brnění <img src="../obrazky/ikony/iron_chestplate.png" alt="" data-size="line">: čím víc opotřebené, tím levnější.
 - Výkupčí **nebere** věci se jménem, s enchanty, custom itemy, lektvary <img src="../obrazky/ikony/potion.png" alt="" data-size="line">, enchantované knihy <img src="../obrazky/ikony/enchanted_book.png" alt="" data-size="line"> ani plné shulkery <img src="../obrazky/ikony/shulker_box.png" alt="" data-size="line">.

@@ -25,8 +25,8 @@ A higher step only unlocks after the lower one.
 | **Depth Hunter** | Kill 200 mobs | 3★ fragment set |
 | **Bloody Mine** | Kill 1,000 mobs | 300 money |
 | **Mine Beast** | Kill 5,000 mobs | 800 money |
-| **Sharpshooter** | Kill 50 mobs from a distance | the **Abyss Spark** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> Ability |
-| **Tunnel Sniper** | Kill 250 mobs from a distance | 250 money |
+| **Sharpshooter** | Kill 50 mobs with the Abyss Spark Ability (bows don't count) | the **Abyss Spark** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> Ability |
+| **Tunnel Sniper** | Kill 250 mobs with the Abyss Spark Ability (bows don't count) | 250 money |
 | **Raid Survivor** | Defeat 5 mobs in one trip without going back up | 300 money |
 | **Trophy Collector** | Get bonus ore from mobs 20× | 200 money |
 | **Trophy Room** | Get bonus ore from mobs 100× | 200 money |

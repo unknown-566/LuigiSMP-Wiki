@@ -2,7 +2,41 @@
 
 Small server changes, build by build. Big news is announced on Discord, this is the list of all the smaller things that changed.
 
-**Version** `2.8.XXXX`: `2.8` is the server's main version, `XXXX` is the build number (each entry here = +1). Builds up to 2.8.0004b were beta (`b` at the end), from 2.8.0005 the version is released. Since update 2.9b the main version is `2.9b`.
+**Version** `2.8.XXXX`: `2.8` is the server's main version, `XXXX` is the build number (each entry here = +1). Builds up to 2.8.0004b were beta (`b` at the end), from 2.8.0005 the version is released. Since update 2.9b the main version is `2.9b`, with builds counted from `2.9b.0001`.
+
+---
+
+## 2.9b.0001, 29 December 2026
+
+### New
+* **Winter snow:** in winter it stays on the ground and slowly builds up, and it melts by itself afterwards. It doesn't build up in claims until the owner turns it on in `/claim settings` under Winter snow.
+* **Backpacks:** the item description shows what's inside and how much of it.
+* **Dragons:** you can have up to 5 of each kind. `/mcpets` shows their names and stars.
+* **Dragons, defense:** an adult dragon fights back when something attacks it. It also helps you against mobs and guards you while you're AFK.
+* **Dragons, behavior:** when they're out they look around, wander near you, beg for food and greet other dragons.
+* **Server chat** counts towards your Discord level if your account is linked.
+* **`/profile`:** your head shows the current season and when it ends. The pause menu (Esc) has a **Profile** button with shortcuts.
+* **`/wiki`:** a link to this wiki in your language.
+* **VIP:** each workstation has its own command, for example `/crafting` or `/enderchest`.
+* **The server list and tab** have a new look.
+
+### Changes
+* **Dragon armor** is as strong as netherite: it has knockback resistance, takes enchantments well and doesn't burn.
+* **Dragon compass** shatters when you reach a cave of its kind that has an egg.
+* **Dragon spells** aim at their target and the kinds are balanced against each other. Water and Night attack much faster.
+* **Dragon XP:** a dragon also gets it for a mob it hit and you finished off.
+* **`/rtp`** finds a place several times faster.
+* **Mail:** the Claim all button is at the top of the list.
+* **Jukebox Collection** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> also counts the Blossoming disc <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+
+### Fixes
+* **`/rtp`** sometimes put you in a cave.
+* **Dragons** suffocated in blocks and sometimes played the walking animation in the air.
+* **Disconnecting on a dragon:** you could fall when you came back, now the dragon puts you back in the saddle.
+* **String** <img src="../obrazky/ikony/string.png" alt="" data-size="line"> was invisible and tripwire traps didn't go off.
+* **Dragon compasses** didn't show up in the recipe book.
+
+See [Dragons](../custom-mobove/draci.md), [Dragon armor](../custom-mobove/draci-zbroj.md), [Seasons](../itemy-a-mechaniky/rocni-obdobi.md), [Claims](../hrani/claimy.md), [Backpacks](../itemy-a-mechaniky/batohy.md), [Profile](../hrani/profil.md), [Activity rewards](../zaciname/odmeny-za-aktivitu.md) and [VIP](../vip/vyhody.md).
 
 ---
 

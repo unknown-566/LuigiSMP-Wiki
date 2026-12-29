@@ -28,7 +28,7 @@ Both are unbreakable, and you buy them from the **Blacksmith** (`/miningshop`). 
 
 ## Oxygen
 
-You slowly run out of oxygen in the mine, faster the deeper you are. On the surface it refills by itself. If you run out completely, you start taking damage. An **oxygen station** in the mine refills your oxygen for money.
+You slowly run out of oxygen in the mine, faster the deeper you are. On the surface it refills by itself. If you run out completely, you start taking damage.
 
 ## Dying in the mine
 

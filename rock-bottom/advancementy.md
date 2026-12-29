@@ -25,8 +25,8 @@ Vyšší stupeň se odemkne až po nižším.
 | **Depth Hunter** | Zabij 200 mobů | sada úlomků 3★ |
 | **Bloody Mine** | Zabij 1 000 mobů | 300 peněz |
 | **Mine Beast** | Zabij 5 000 mobů | 800 peněz |
-| **Sharpshooter** | Zabij 50 mobů na dálku | Schopnost **Jiskra hlubin** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> |
-| **Tunnel Sniper** | Zabij 250 mobů na dálku | 250 peněz |
+| **Sharpshooter** | Zabij 50 mobů Schopností Jiskra hlubin (luk se nepočítá) | Schopnost **Jiskra hlubin** <img src="../obrazky/ikony/blaze_powder.png" alt="" data-size="line"> |
+| **Tunnel Sniper** | Zabij 250 mobů Schopností Jiskra hlubin (luk se nepočítá) | 250 peněz |
 | **Raid Survivor** | Poraz 5 mobů v jedné výpravě bez návratu na povrch | 300 peněz |
 | **Trophy Collector** | Získej 20× bonusovou rudu z mobů | 200 peněz |
 | **Trophy Room** | Získej 100× bonusovou rudu z mobů | 200 peněz |

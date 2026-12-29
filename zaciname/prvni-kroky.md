@@ -27,7 +27,7 @@ Pokud jsi na našem Discordu, propoj si účet příkazem:
 ```
 /link
 ```
-Propojení se ti připomene i přímo v dialogu s jazykem, pokud ještě nejsi propojený. Proč se to vyplatí? Podívej se na [Odměny za aktivitu](odmeny-za-aktivitu.md): čím víc píšeš na Discordu, tím lepší výhody na serveru dostáváš (víc domovů, víc claimů...).
+Propojení se ti připomene i přímo v dialogu s jazykem, pokud ještě nejsi propojený. Proč se to vyplatí? Podívej se na [Odměny za aktivitu](odmeny-za-aktivitu.md): čím víc píšeš na Discordu nebo v chatu na serveru, tím lepší výhody na serveru dostáváš (víc domovů, víc claimů...).
 
 ## 5. Co dál?
 

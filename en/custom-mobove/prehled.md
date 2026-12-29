@@ -6,8 +6,6 @@ Besides vanilla mobs, the SMP has our own mobs with their own models, behaviour 
 
 | Category | What's in it |
 |---|---|
-| [Animals](zvirata.md) | bears, crocodiles, rats, squirrels, ducks, crabs, fireflies. You can tame most of them, and ride bears and crocodiles. |
+| [Animals](zvirata.md) | bears, crocodiles, rats, squirrels, ducks, crabs, fireflies. You can tame most of them, and ride bears, pandas and crocodiles. |
 | [Dragons](draci.md) | eight kinds of dragons you can fly on. You find the eggs in caves. |
 | [Dragon armor](draci-zbroj.md) | eight sets made from dragon scales, a full set has a power that depends on the dragon. |
-
-More mobs will be added.

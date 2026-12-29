@@ -8,7 +8,7 @@
 - peníze: poslat hráči, pravým klikem žebříček;
 - claimy;
 - **Vylepšení**: domov, claim, chunk nebo veřejná mapa navíc;
-- **Kosmetika**: stopy při chůzi, aury, stopy šípů, efekty zabití, velikost postavy a s VIP i barva jména v chatu a tabu;
+- **Kosmetika**: stopy při chůzi, aury, stopy šípů, efekty zabití, velikost postavy a s VIP i barva jména, vlastní hláška při připojení a přepínání prefixu;
 - denní úkoly, hodnota itemu ve výkupu, žebříčky, jmenovky.
 
 **Ostatní:** pošta, nastavení, jazyk, [VIP](../vip/vyhody.md), propojení s Discordem, novinky a narozeniny.
