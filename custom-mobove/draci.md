@@ -75,10 +75,11 @@ Od každého druhu můžeš mít **až 5 draků**. Každý má svoje hvězdy a j
 
 Všechny svoje draky najdeš v `/mcpets`. Odtud je přivoláš, venku s tebou může být vždy jen jeden. Když na draka klikneš pravým, otevře se jeho menu:
 
+- **Papír** <img src="../obrazky/ikony/paper.png" alt="" data-size="line">: vrátí tě do seznamu všech draků.
 - **Jmenovka** <img src="../obrazky/ikony/name_tag.png" alt="" data-size="line">: přejmenuješ ho, jméno napíšeš do chatu.
 - **Bariéra** <img src="../obrazky/ikony/barrier.png" alt="" data-size="line">: pošleš ho pryč.
 - **Sedlo** <img src="../obrazky/ikony/saddle.png" alt="" data-size="line">: nasedneš.
-- **Hůl** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line">: dostaneš hůl na kouzla.
+- **Hůl** <img src="../obrazky/ikony/hul_fire.png" alt="" data-size="line">: dostaneš hůl na kouzla. Každý druh má svou: <img src="../obrazky/ikony/hul_fire.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_volcanic.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_water.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_cloud.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_dark.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_night.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_poison.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_forest.png" alt="" data-size="line">
 - **Hvězda** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line">: ukáže level, životy, útok a co chybí k další hvězdě.
 - **Balík sena** <img src="../obrazky/ikony/hay_block.png" alt="" data-size="line">: posadíš ho.
 

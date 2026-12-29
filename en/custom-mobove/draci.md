@@ -75,10 +75,11 @@ You can have **up to 5 dragons of each kind**. Each has its own stars and name, 
 
 All your dragons are in `/mcpets`. That's where you call them, and only one can be out at a time. Right-click your dragon to open its menu:
 
+- **Paper** <img src="../obrazky/ikony/paper.png" alt="" data-size="line">: takes you back to the list of all your dragons.
 - **Name tag** <img src="../obrazky/ikony/name_tag.png" alt="" data-size="line">: renames it, you type the name in chat.
 - **Barrier** <img src="../obrazky/ikony/barrier.png" alt="" data-size="line">: sends it away.
 - **Saddle** <img src="../obrazky/ikony/saddle.png" alt="" data-size="line">: gets you on its back.
-- **Rod** <img src="../obrazky/ikony/blaze_rod.png" alt="" data-size="line">: gives you the rod for casting spells.
+- **Staff** <img src="../obrazky/ikony/hul_fire.png" alt="" data-size="line">: gives you the staff for casting spells. Each kind has its own: <img src="../obrazky/ikony/hul_fire.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_volcanic.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_water.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_cloud.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_dark.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_night.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_poison.png" alt="" data-size="line"> <img src="../obrazky/ikony/hul_forest.png" alt="" data-size="line">
 - **Star** <img src="../obrazky/ikony/nether_star.png" alt="" data-size="line">: shows its level, health, damage and what it needs for the next star.
 - **Hay bale** <img src="../obrazky/ikony/hay_block.png" alt="" data-size="line">: makes it sit.
 
@@ -107,7 +108,7 @@ In someone else's claim it only sits if you're trusted there. At spawn it doesn'
 
 ## Spells
 
-Hold the rod and right-click to cast. It works on the ground and in the air.
+Hold the staff and right-click to cast. It works on the ground and in the air.
 
 Spells aim themselves. Whoever you are fighting or looking at comes first, then the nearest hostile mobs. The dragon only aims at animals when nothing hostile is around, and at other players only when you are fighting them or looking straight at them.
 
@@ -161,7 +162,7 @@ From the third star on, the dragon is faster on the ground and in the air. The f
 - In claims and at spawn, a dragon doesn't hurt mobs or animals, not even in your own claim.
 - Spells hurt other players too, except at spawn and in claims with PvP turned off. One hit takes at most 4 hearts <img src="../obrazky/ikony/hud_heart.png" alt="" data-size="line"> from a player, and one dragon at most 8 hearts in 5 seconds. The fall after a spell takes at most 2 hearts.
 - If something attacks your adult dragon, mob or player, it defends itself and answers with its spell. The spell doesn't hit players who aren't in the fight. While you're riding, only you cast spells. A sitting adult doesn't fight back, but nothing can hurt it. Babies can't defend themselves.
-- Your dragon helps you fight mobs with its spell when a mob hits you or when you attack a hostile mob. It doesn't wait for a creeper that's after you and attacks as soon as it gets close. While you hold the rod, it leaves the spells to you. It also holds back when the spell would hit villagers, golems, tamed or named animals or a whole herd, and while you're looking at another player. It defends you while you're AFK too, but earns no XP for it. It stays out of fights between you and other players until someone attacks the dragon itself.
+- Your dragon helps you fight mobs with its spell when a mob hits you or when you attack a hostile mob. It doesn't wait for a creeper that's after you and attacks as soon as it gets close. While you hold the staff, it leaves the spells to you. It also holds back when the spell would hit villagers, golems, tamed or named animals or a whole herd, and while you're looking at another player. It defends you while you're AFK too, but earns no XP for it. It stays out of fights between you and other players until someone attacks the dragon itself.
 - Dragons come with you to the overworld, the Nether and the End. They can't go anywhere else, and when you return, your dragon comes back by itself.
 - If it gets stuck or falls into water, it takes off and flies to you.
 
