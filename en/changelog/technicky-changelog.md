@@ -28,6 +28,7 @@ Small server changes, build by build. Big news is announced on Discord, this is 
 * **`/rtp`** finds a place several times faster.
 * **Mail:** the Claim all button is at the top of the list.
 * **Jukebox Collection** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> also counts the Blossoming disc <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+* **Starry Sky nameplate:** you no longer need the Trick or Treat disc <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line">, because you could only get it at Halloween.
 
 ### Fixes
 * **`/rtp`** sometimes put you in a cave.

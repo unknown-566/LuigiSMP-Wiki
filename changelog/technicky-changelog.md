@@ -28,6 +28,7 @@ Drobné změny serveru po jednotlivých buildech. Velké novinky se oznamují na
 * **`/rtp`** hledá místo několikrát rychleji.
 * **Pošta:** tlačítko Vyzvednout vše je nahoře v seznamu.
 * **Jukebox Collection** <img src="../obrazky/ikony/jukebox.png" alt="" data-size="line"> počítá i disk Blossoming <img src="../obrazky/ikony/nx_blossoming_disc.png" alt="" data-size="line">.
+* **Nameplate Starry Sky:** disk Trick or Treat <img src="../obrazky/ikony/nx_trick_or_treat_disc.png" alt="" data-size="line"> už k němu nepotřebuješ, protože se dal získat jen na Halloweenu.
 
 ### Opravy
 * **`/rtp`** tě občas dalo do jeskyně.
