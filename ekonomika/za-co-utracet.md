@@ -21,7 +21,7 @@ Vlastních map můžeš mít v `/unkfox` veřejné 2, s [VIP](../vip/vyhody.md) 
 
 Zachrání tě při **příští smrti** v SMP: místo smrti se objevíš s plným zdravím na svém spawnu (postel <img src="../obrazky/ikony/red_bed.png" alt="" data-size="line"> nebo kotva <img src="../obrazky/ikony/respawn_anchor.png" alt="" data-size="line">, jinak spawn serveru) a **věci i XP ti zůstanou**. Platí na jednu smrt, pak si ho kup znovu.
 
-- Když máš v ruce **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, zachrání tě totem a pojištění ti zůstane.
+- Když máš v ruce **totem** <img src="../obrazky/ikony/totem_of_undying.png" alt="" data-size="line">, zachrání tě totem a pojištění ti zůstane. Ve voidu totem nefunguje, tam tě zachrání pojištění.
 - Do chatu ti přijde svět a souřadnice místa „smrti“ a můžeš se tam vrátit přes `/back` (za $300).
 
 ## Veřejné warpy ($100 za den)
