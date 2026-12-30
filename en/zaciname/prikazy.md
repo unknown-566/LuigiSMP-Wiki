@@ -18,6 +18,7 @@ Many commands have a Czech and an English name. They do the same thing, so use w
 | `/web` | Link to the server website |
 | `/wiki` | Link to this wiki |
 | `/msg <player> <message>` (`/tell`, `/w`) | Private message |
+| `/msgr <message>` (`/tellr`, `/wr`) | Private message to the last player you talked to |
 | `/changelog` | What's new, shown in the game |
 | `/vip` | [VIP](../vip/vyhody.md) perks and buying them |
 | `/doublejump` | Turns Double Jump on or off (VIP only) |

@@ -16,6 +16,7 @@ Všechny příkazy SMP na jednom místě. Skoro všechno z toho najdeš i jako t
 | `/web` | Odkaz na web serveru |
 | `/wiki` | Odkaz na tuhle wiki |
 | `/msg <hráč> <zpráva>` (`/tell`, `/w`) | Soukromá zpráva |
+| `/msgr <zpráva>` (`/tellr`, `/wr`) | Soukromá zpráva tomu, s kým sis psal naposledy |
 | `/changelog` | Novinky ve hře |
 | `/vip` | Výhody [VIP](../vip/vyhody.md) a jejich koupě |
 | `/doublejump` | Zapne nebo vypne Double Jump (jen VIP) |
