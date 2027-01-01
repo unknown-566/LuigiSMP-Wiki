@@ -38,6 +38,7 @@ When the purchase goes through, the whole server sees a thank you and you get a 
 | **More claims** | 10 claims and 600 chunks |
 | **More public maps** | You can have 10 in `/unkfox`, everyone else 2 |
 | **Teleport to a claim** | `/claim tp` and `/claim setspawn`, see [Claims](../hrani/claimy.md) |
+| **Editing spawn** | You can build and break blocks at spawn, others need the "Hraje hodně často" role or higher |
 | **Flying in claims** | `/claim fly`, in your own claims and where you're trusted |
 | **Double Jump** | Press space twice to jump once more in mid-air. Turn it off with `/doublejump` or in the [settings](../zaciname/nastaveni.md) |
 

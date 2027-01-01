@@ -38,6 +38,7 @@ Až nákup projde, celý server uvidí poděkování a ty dostaneš titulek a ef
 | **Víc claimů** | 10 claimů a 600 chunků |
 | **Víc veřejných map** | V `/unkfox` jich můžeš mít 10, ostatní 2 |
 | **Teleport do claimu** | `/claim tp` a `/claim setspawn`, viz [Claimy](../hrani/claimy.md) |
+| **Úpravy spawnu** | Můžeš stavět a bourat na spawnu, ostatní to mají až od role Hraje hodně často |
 | **Létání v claimu** | `/claim fly`, ve tvých claimech a tam, kde jsi trusted |
 | **Double Jump** | Dvakrát zmáčkni mezerník a skočíš ještě jednou ve vzduchu. Vypneš ho přes `/doublejump` nebo v [nastavení](../zaciname/nastaveni.md) |
 
