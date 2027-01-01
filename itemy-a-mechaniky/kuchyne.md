@@ -1,5 +1,7 @@
 # Kuchyně
 
+> Kuchyně ze hry časem zmizí. Její věci můžeš už teď vyměnit přes [`/outdated`](zastarale-veci.md).
+
 Vlastní jídla ve stylu Farmer's Delight: pěstuješ rajčata <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, krájíš nožem <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, pečeš, vaříš v hrnci <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> a skládáš burgery. Názvy itemů na téhle stránce jsou stejné jako ve hře. Nasycení je ve stehýnkách <img src="../obrazky/ikony/hud_food.png" alt="stehýnka" data-size="line"> jako v liště hladu.
 
 Malá jídla (syrová i opečená slanina <img src="../obrazky/ikony/nx_cooked_bacon.png" alt="" data-size="line"> a plátky masa, vejce <img src="../obrazky/ikony/egg.png" alt="" data-size="line">, zelenina, sušenky <img src="../obrazky/ikony/cookie.png" alt="" data-size="line">, plátky dortů <img src="../obrazky/ikony/nx_cake_slice.png" alt="" data-size="line"> a koláčů) sníš dvakrát rychleji než ostatní.

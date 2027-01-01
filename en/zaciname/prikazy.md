@@ -63,6 +63,7 @@ Details: [How to earn money](../ekonomika/jak-vydelat.md).
 | `/send <player> <amount>` | Sends money to a player |
 | `/quests` (`/ukoly`) | Daily quests |
 | `/buyer` (`/vykup`), `/value` | Selling items, and the price of the item in your hand |
+| `/outdated` | Swapping [outdated items](../itemy-a-mechaniky/zastarale-veci.md) |
 | `/order` | [Orders](../ekonomika/jak-vydelat.md): trading between players |
 | `/checklist` (`/zacatky`) | [Starter tasks](../ekonomika/jak-vydelat.md) |
 

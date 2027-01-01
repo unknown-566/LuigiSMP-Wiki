@@ -32,6 +32,7 @@
 * [Scythe and hammer](itemy-a-mechaniky/kosa-a-kladivo.md)
 * [Backpacks](itemy-a-mechaniky/batohy.md)
 * [Seasons](itemy-a-mechaniky/rocni-obdobi.md)
+* [Outdated items](itemy-a-mechaniky/zastarale-veci.md)
 
 ## Custom mobs
 * [Overview](custom-mobove/prehled.md)

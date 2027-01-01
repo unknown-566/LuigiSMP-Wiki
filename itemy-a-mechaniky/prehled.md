@@ -9,6 +9,7 @@ Vlastní itemy, bloky a mechaniky, které v čisté vanille nenajdeš. Vypadají
 * [Kosa a kladivo](kosa-a-kladivo.md): sklizeň celého pole, točivý útok a těžba 3x3
 * [Batohy](batohy.md): přenosné truhly <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> na 27, 36 a 54 míst
 * [Roční období](rocni-obdobi.md): jaro, léto, podzim a zima mění růst plodin, ceny a počasí
+* [Zastaralé věci](zastarale-veci.md): co ze hry zmizí a co za to dostaneš
 
 ## Komunitní nápady
 

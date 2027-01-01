@@ -32,6 +32,7 @@
 * [Kosa a kladivo](itemy-a-mechaniky/kosa-a-kladivo.md)
 * [Batohy](itemy-a-mechaniky/batohy.md)
 * [Roční období](itemy-a-mechaniky/rocni-obdobi.md)
+* [Zastaralé věci](itemy-a-mechaniky/zastarale-veci.md)
 
 ## Custom mobové
 * [Přehled](custom-mobove/prehled.md)

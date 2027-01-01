@@ -1,5 +1,7 @@
 # Kitchen
 
+> The kitchen will be removed from the game. You can already swap its items through [`/outdated`](zastarale-veci.md).
+
 Custom food in the style of Farmer's Delight: you grow tomatoes <img src="../obrazky/ikony/nx_tomato.png" alt="" data-size="line">, cut with a knife <img src="../obrazky/ikony/nx_iron_knife.png" alt="" data-size="line">, bake, cook in a pot <img src="../obrazky/ikony/nx_cooking_pot.png" alt="" data-size="line"> and put burgers together. Item names on this page are the same as in the game. Hunger is counted in drumsticks <img src="../obrazky/ikony/hud_food.png" alt="hunger" data-size="line">, like in the hunger bar.
 
 You eat small foods (raw and cooked bacon <img src="../obrazky/ikony/nx_cooked_bacon.png" alt="" data-size="line"> and meat slices, eggs <img src="../obrazky/ikony/egg.png" alt="" data-size="line">, vegetables, cookies <img src="../obrazky/ikony/cookie.png" alt="" data-size="line">, slices of cake <img src="../obrazky/ikony/nx_cake_slice.png" alt="" data-size="line"> and pie) twice as fast as the rest.

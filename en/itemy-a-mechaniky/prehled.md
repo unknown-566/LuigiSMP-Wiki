@@ -9,6 +9,7 @@ Custom items, blocks and mechanics you won't find in plain vanilla. They look an
 * [Scythe and hammer](kosa-a-kladivo.md): harvesting a whole field, a spin attack and 3x3 mining
 * [Backpacks](batohy.md): portable chests <img src="../obrazky/ikony/chest.png" alt="" data-size="line"> with 27, 36 and 54 slots
 * [Seasons](rocni-obdobi.md): spring, summer, autumn and winter change crop growth, prices and weather
+* [Outdated items](zastarale-veci.md): what will be removed from the game and what you get for it
 
 ## Community ideas
 

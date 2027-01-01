@@ -61,6 +61,7 @@ Podrobnosti: [Jak vydělat](../ekonomika/jak-vydelat.md).
 | `/send <hráč> <částka>` | Pošle peníze hráči |
 | `/ukoly` (`/quests`) | Denní úkoly |
 | `/vykup`, `/value` | Výkup věcí a cena itemu v ruce |
+| `/outdated` | Výměna [zastaralých věcí](../itemy-a-mechaniky/zastarale-veci.md) |
 | `/order` | [Objednávky](../ekonomika/jak-vydelat.md): nákup a prodej mezi hráči |
 | `/checklist` (`/zacatky`) | [Úkoly pro začátek](../ekonomika/jak-vydelat.md) |
 
